@@ -1,0 +1,2699 @@
+/* Init */
+
+var prmOm = {};
+if (typeof kaspersky !== "object" || kaspersky === null ) {
+  var kaspersky = {};
+}
+
+/* TODO MANUALLY SET THESE DEFAULTS */
+
+prmOm.defaultPlatformName = "NextGen";
+prmOm.sCodeName = "s_code_single_suite.js";
+
+/* SAME CODE BELOW THIS LINE */
+
+prmOm.sCodeVersion = "20240819";
+prmOm.sCodeBuild = "318";
+
+/* prmOm settings */
+
+if (
+  /^www\.kaspersky\.(cz|ua|gr|ro|hu|rs|bg)$/i.test(document.location.hostname)
+)
+  prmOm.defaultPlatformName = "Avangate Websites";
+prmOm.isStaging =
+  kaspersky.isStaging === 0 ||
+  kaspersky.isStaging === "0" ||
+  kaspersky.testmode === 0 ||
+  kaspersky.testmode === "0"
+    ? (prmOm.isStaging = 0)
+    : (prmOm.isStaging = 1);
+prmOm.pageCharset = kaspersky.pageCharset || kaspersky.pagecharset || "UTF-8";
+prmOm.platformName = kaspersky.platformName || prmOm.defaultPlatformName;
+// Why do we not track Micro Sites?
+//if (kaspersky.platformName == 'Micro Site') kaspersky.trackPageViewOnLoad = 0;
+
+var omPlatformsSettings = {
+  NextGen: "ng",
+  corpSites: "ng",
+  CorpSites: "ng",
+  "Landing Pages": "ng",
+  "Avangate Websites": "aw",
+  "Digital River": "dr",
+  Avangate: "av",
+  Nexway: "nw",
+  Cleverbridge: "cb",
+  Element5: "ef",
+  Allsoft: "as",
+  "Partner Portal": "pp",
+  "Avangate Partner Control Panel": "ap",
+  "Kaspersky Daily Blog": "bl",
+  "Kaspersky Motorsport": "ms",
+  "Earth 2050": "ea",
+  OldGen: "og",
+  "OldGen Proxied": "po",
+  "Micro Site": "mi",
+  "Press Center": "pc",
+  Marketo: "ma",
+  Kaba365: "kb",
+  Cloud: "ng",
+  Other: "ot",
+};
+
+if (
+  prmOm.platformName == "NextGen" ||
+  prmOm.platformName == "corpSites" ||
+  prmOm.platformName == "CorpSites"
+) {
+  prmOm.siteClass = "Websites";
+} else if (prmOm.platformName == "Landing Pages") {
+  prmOm.siteClass = "Landing Pages";
+} else if (prmOm.platformName == "Avangate Websites") {
+  prmOm.siteClass = "Websites";
+} else if (prmOm.platformName == "Digital River") {
+  prmOm.isECommProvider = true;
+  prmOm.eCommProviderChars = "DR";
+  prmOm.eCommProvider = "Digital River";
+  prmOm.siteClass = "Shopping Cart";
+} else if (prmOm.platformName == "Avangate") {
+  prmOm.isECommProvider = true;
+  prmOm.eCommProviderChars = "AV";
+  prmOm.eCommProvider = "Avangate";
+  prmOm.siteClass = "Shopping Cart";
+} else if (prmOm.platformName == "Nexway") {
+  prmOm.isECommProvider = true;
+  prmOm.eCommProviderChars = "NW";
+  prmOm.eCommProvider = "Nexway";
+  prmOm.siteClass = "Shopping Cart";
+} else if (prmOm.platformName == "Cleverbridge") {
+  prmOm.isECommProvider = true;
+  prmOm.eCommProviderChars = "CB";
+  prmOm.eCommProvider = "Cleverbridge";
+  prmOm.siteClass = "Shopping Cart";
+} else if (prmOm.platformName == "Element5") {
+  prmOm.isECommProvider = true;
+  prmOm.eCommProviderChars = "EF";
+  prmOm.eCommProvider = "Element5";
+  prmOm.siteClass = "Shopping Cart";
+} else if (prmOm.platformName == "Allsoft") {
+  prmOm.isECommProvider = true;
+  prmOm.eCommProviderChars = "AS";
+  prmOm.eCommProvider = "Allsoft";
+  prmOm.siteClass = "Shopping Cart";
+} else if (prmOm.platformName == "Partner Portal") {
+  prmOm.siteClass = "Partner Portal";
+} else if (prmOm.platformName == "Avangate Partner Control Panel") {
+  prmOm.isECommProvider = true;
+  prmOm.eCommProviderChars = "AP";
+  prmOm.eCommProvider = "Avangate Partner Control Panel";
+  prmOm.siteClass = "Avangate Partner Control Panel";
+} else if (prmOm.platformName == "Kaspersky Daily Blog") {
+  prmOm.siteClass = prmOm.platformName;
+} else if (prmOm.platformName == "Kaspersky Motorsport") {
+  prmOm.siteClass = prmOm.platformName;
+  prmOm.siteRegexp = /kms\.racing|kasperskymotorsport\.com/i;
+} else if (prmOm.platformName == "Earth 2050") {
+  prmOm.siteClass = prmOm.platformName;
+  prmOm.siteRegexp = /2050\.earth/i;
+  prmOm.siteRegion = "[N/A]";
+} else if (prmOm.platformName == "OldGen") {
+  prmOm.siteClass = kaspersky.siteClass || "Websites";
+} else if (prmOm.platformName == "OldGen Proxied") {
+  prmOm.siteClass = kaspersky.siteClass || "Websites";
+} else if (prmOm.platformName == "Micro Site") {
+  prmOm.siteClass = kaspersky.siteClass || "Micro Sites";
+} else if (prmOm.platformName == "Press Center") {
+  prmOm.siteClass = kaspersky.siteClass || "Press Center";
+} else if (prmOm.platformName == "Marketo") {
+  prmOm.siteClass = kaspersky.siteClass || "Marketo";
+} else if (prmOm.platformName == "Kaba365") {
+  prmOm.siteClass = kaspersky.siteClass || "Kaba365";
+} else if (prmOm.platformName == "Cloud") {
+  prmOm.siteClass = kaspersky.siteClass || "Kes Cloud";
+} else if (prmOm.platformName == "Default") {
+  prmOm.siteClass = kaspersky.siteClass || "Other";
+} else {
+  prmOm.pn = ""; // Traffic will be dropped completely for unknown platform
+}
+// redefining siteClass by Page Path
+if (
+  document.location.pathname.toLowerCase().indexOf("/lp/") != -1 ||
+  document.location.pathname.toLowerCase().indexOf("/acq/") != -1
+) {
+  prmOm.siteClass = "Landing Pages";
+}
+prmOm.isECommProvider = prmOm.isECommProvider || false;
+prmOm.eCommProviderChars = prmOm.eCommProviderChars || "XX";
+prmOm.eCommProvider = prmOm.eCommProvider || "[NULL]";
+prmOm.pn = omPlatformsSettings[prmOm.platformName] || "";
+prmOm.trackPageViewOnLoadCalled = prmOm.trackPageViewOnLoadCalled || false;
+
+if (prmOm.pn == "") {
+  prmOm.sAccountLive = "kaspersky-single-suite";
+  prmOm.sAccountStaging = "kaspersky-single-suite-dev";
+} else if (prmOm.pn != "pp" && prmOm.pn != "ap") {
+  if (prmOm.pn != "ea" && prmOm.pn != "ms") {
+    prmOm.siteRegexp =
+      /kaspersky|mysecuritycloud|securelist|digitalriver|klstore|kas\.pr|klamericas\.secure\.footprint\.net|secure\.avangate\.com|secure\.element5\.com|ccc\.element5\.com|esd\.element5\.com|klcolombia\.nexway\.com|bnlitaly\.nexway\.com|shop\.allsoft\.ru|kaba365\.com|kl-racing\.com|klracing\.co\.za/i;
+  }
+  prmOm.downloadRegexp =
+    /.+\.kaspersky-labs\.com|klamericas\.secure\.footprint\.net|media\.kaspersky\.com|(download|lm)\.kaba365\.com|data\.kaspersky\.co\.jp|(^|lim|(pdc[1-6]\.(fra5|trt|pa2)))(\.)?pdc\.kaspersky\.com/i;
+  prmOm.downloadHrefRegexp =
+    /^(https?:\/\/(go|usa)\.kaspersky\.com\/files\/.+)|(https?:\/\/advanced\.kaspersky\.ru\/files\/.+)|(^|lim|(pdc[1-6]\.(fra5|trt|pa2)))(\.)?pdc\.kaspersky\.com/i;
+  prmOm.saleButtonRegexp =
+    /^(https?:\/\/((((((store\.kaspersky\.([^\/]+))|(gc\.digitalriver\.com)|(home\.kaspersky\.co\.jp))\/store\/kasper.+\/buy\/.+)|((store|secure|carrello)\.([a-z]{2,3}\.)?(kaspersky|avangate|2checkout)\.([^\/]+)\/order\/checkout\.php\?(.+\&))|(carrello\.kaspersky\.[a-z]{2}\/order\/trial\.php))\?PRODS(\[[^]]+\]|\d*)\=.+)|((boutique|eloja|store|tienda)(-ipp)?.kaspersky.([^\/]+)\/qte(_mvt)?.html\?(.+\&)?R\=.+)|(allsoft\.kaspersky\.[a-z]{2}\/basket\/add\/.+)|(softkey\.kaspersky\.[a-z]{2}\/\?(.+\&)?prodid\=.+)|((esd|secure)\.element5\.com\/(esales\/)?cart\.html\?(.+\&)?PRODUCT(\[|%5b)[^]]+(\]|%5d)\=.+)|(order\.shareit\.com\/cart\/add\?(.+\&)?PRODUCT\[[^]]+\]\=.+)|(kasperskystore\.pl\/addtocart\?(.+\&)?sku\=.+)))|(\/_svc\/price\.svc\/..-..\/route\.axd\?d\=.+)|(kaba365\.com\/mod\/(buy|cart)\.asp\?(parID|act)\=.+)|(\/mod\/(buy|cart)\.asp\?(parID|act)\=.+)|(kasperskyestore\.co\.kr\/mall\/products\/.+)|((shop|cart)\.kaspersky\.(.*))|(shop\.(usa|sea|me|africa|afrique)\.kaspersky\.com)|((shop-lt|shop-mx).latam.kaspersky.com)|(shop\.xtraining\.kaspersky\.(.*)|(store\.kaspersky\.(.*)))/i;
+  prmOm.scRegexp =
+    /(store|boutique|tienda|eloja)\.kaspersky\.com?\..{2}|(store|boutique|tienda|eloja)\.kaspersky\..{2,3}|(store|boutique|tienda|eloja)(-ipp)?\.[a-z]{2,3}\.kaspersky\.com|secure\.avangate\.com|store\.digitalriver\.com|gc\.digitalriver\.com|secure\.element5\.com|ccc\.element5\.com|esd\.element5\.com|kaspersky\.nexway\.ch|klcolombia\.nexway\.com|bnlitaly\.nexway\.com|kaspersky\.softk\.kz|kaspersky\.softkey\.ru|kaspersky\.softkey\.ua|kaspersky\.allsoft\.ru|shop\.allsoft\.ru|sh\.kaba365\.com|passport\.pcstars\.com|kasperskyestore\.co\.kr|shop\.kaspersky\.([^\/]+)/i;
+  if (
+    kaspersky.ipp == 1 ||
+    kaspersky.sectiontype == "IPP" ||
+    kaspersky.sectionType == "IPP" ||
+    kaspersky.sectiontype == "ipp" ||
+    kaspersky.sectionType == "ipp"
+  ) {
+    // Legacy
+    prmOm.siteType = "IPP";
+  } else if (
+    kaspersky.theme == "29825400" ||
+    kaspersky.theme == "30272800" ||
+    kaspersky.sectiontype == "mobile"
+  ) {
+    prmOm.siteType = "Mobile";
+  } else if (kaspersky.section == "IFrame") {
+    prmOm.siteType = "IFrame";
+  } else {
+    prmOm.siteType = kaspersky.siteType || kaspersky.sitetype || "Default";
+  }
+  prmOm.sAccountLive = "kaspersky-single-suite";
+  prmOm.sAccountStaging = "kaspersky-single-suite-dev";
+} else if (prmOm.pn == "pp" || prmOm.pn == "ap") {
+  prmOm.downloadRegexp = /.{10000}/i;
+  prmOm.downloadHrefRegexp = /.{10000}/i;
+  prmOm.siteRegexp =
+    /kasperskyhub\.com|kaspersky-partners\.ru|kasperskypartner\.de|kasperskypartners\.eu|portal\.kasperskyamericas\.com|kaspersky\.portal\.relayware\.com|kasperskypartners\.com|kasperskypartners\.ru|empartner\.kaspersky\.com|kasperskylab\.portal\.relayware\.com|secure\.avangate\.com/i;
+  prmOm.siteType = "Default";
+  prmOm.saleButtonRegexp = /.{10000}/i;
+  prmOm.scRegexp = /secure\.avangate\.com/i;
+  prmOm.sAccountLive = "kaspersky-single-suite,kaspersky-partnerportal";
+  prmOm.sAccountStaging = "kaspersky-single-suite-dev";
+} else {
+  prmOm.sAccountLive = "kaspersky-single-suite";
+  prmOm.sAccountStaging = "kaspersky-single-suite-dev";
+}
+
+prmOm.storeRegexp =
+  /app\.appsflyer\.com|itunes\.apple\.com|play\.google\.com|go\.onelink\.me|windowsphone\.com|softonic\.com/i;
+prmOm.stagingRegexp =
+  /master-|staging|developer([-\d])|drhadmin|hqcms|stg-|drh-|msk\d-|fr\d-|tridi|appdev|ws\.us|upaldev|stage\.|stage-|legacy-|\.kaspersky-labs\.com|\.drextenv\.net|\inactive\.digit|dev-|gc2-/i;
+
+prmOm.cookieDomain = omChooseCookieDomain();
+prmOm.cookieDomainPeriods = prmOm.cookieDomain.split(".").length - 1;
+
+prmOm.prevUrl =
+  omGetQueryParam("maxymiserref") || document.location.href.toLowerCase();
+
+if (
+  ((typeof kaspersky.isStaging == "undefined" &&
+    typeof kaspersky.testmode == "undefined") ||
+    ((typeof kaspersky.isStaging != "undefined" ||
+      typeof kaspersky.testmode != "undefined") &&
+      prmOm.isStaging == 0) ||
+    (typeof kaspersky.hotfixLrcProxy != "undefined" &&
+      kaspersky.hotfixLrcProxy == 1)) &&
+  document.location.hostname &&
+  document.location.hostname.search(prmOm.stagingRegexp) == -1
+) {
+  prmOm.account = prmOm.sAccountLive; // TODO Safe condition
+} else {
+  prmOm.account = prmOm.sAccountStaging;
+}
+
+prmOm.formsInitialized = ":";
+prmOm.paymentErrorFunctionCount = 0;
+prmOm.isWindowLoaded = false;
+prmOm.isTrackPageViewCalled = false;
+
+// property to check current url is kaspersky web-dev site
+prmOm.webdevSites =
+  /(www|usa|latam|africa|me|me-en|free|kaspersky)\.kaspersky\.(com.(tr|au|br|cn))|com$|ru|de|fr|it|es|nl|be|se|dk|no|fi|(co\.(za|jp|in|uk))/i;
+
+prmOm.hostToCNAME = {
+  ".kaspersky.com": "otr.kaspersky.com",
+  ".kaspersky.es": "otr.kaspersky.es",
+  ".kaspersky.com.au": "otr.kaspersky.com.au",
+  ".kaspersky.com.br": "otr.kaspersky.com.br",
+  ".kaspersky.de": "otr.kaspersky.de",
+  ".kaspersky.fr": "otr.kaspersky.fr",
+  ".kaspersky.it": "otr.kaspersky.it",
+  ".kaspersky.co.jp": "otr.kaspersky.co.jp",
+  ".kaspersky.co.uk": "otr.kaspersky.co.uk",
+  ".kaspersky.com.tr": "otr.kaspersky.com.tr",
+  ".kaspersky.co.za": "otr.kaspersky.co.za",
+  ".kaspersky.nl": "otr.kaspersky.nl",
+  ".kaspersky.ca": "otr.kaspersky.ca",
+  ".kaspersky.pt": "otr.kaspersky.pt",
+  ".kaspersky.se": "otr.kaspersky.se",
+};
+
+// trackingServer
+if (prmOm.cookieDomain in prmOm.hostToCNAME) {
+  prmOm.trackingServer = prmOm.hostToCNAME[prmOm.cookieDomain];
+  prmOm.trackingServerSecure = prmOm.hostToCNAME[prmOm.cookieDomain];
+} else {
+  prmOm.trackingServer = "kaspersky.d3.sc.omtrdc.net";
+  prmOm.trackingServerSecure = "kaspersky.d3.sc.omtrdc.net";
+}
+
+// erros log
+prmOm.errorsLog = "[NULL]";
+
+/* Legacy Tracking */
+function trackKLReferrer() {}
+function trackTrialSubmit() {}
+function trackFraud() {}
+function getFilename(url) {}
+function trackFile() {}
+function trackTrial() {}
+function trackTrialKMS() {}
+function trackPU() {}
+function trackPU2() {}
+function trackDoc() {}
+function trackBeta() {}
+function trackDBUpdate() {}
+function trackDRFile() {}
+function trackLink() {}
+function trackCountrySelector() {}
+function trackLRC() {}
+
+function trackIPP(screen) {
+  var tmpOm = {};
+  // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackIPP', ' > ', 0)
+  trackPage(screen);
+}
+
+function trackPage(screen) {
+  var tmpOm = {};
+  var tmppagename;
+  // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackPage', ' > ', 0)
+  tmppagename = kaspersky.pages[screen] ? kaspersky.pages[screen] : screen;
+  trackPageView(tmppagename);
+}
+
+// LRC Fallback Verdict
+function trackLRCFallback() {
+  var tmpOm = {};
+  var omIframe = {};
+  // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackLRCFallback', ' > ', 0)
+  var tmpContext = omSetContext(omIframe);
+  tmpOm = omSetOmnitureParameters(tmpOm, "p", tmpContext);
+  omPushTrackingObjectToDataLayer("lrc_fallback", tmpOm);
+  tmpOm.pageName = "Vrtual PageView Track LRC Fallback Event";
+  // sng.t(tmpOm)
+}
+
+// Maximiser
+function trackMaxymiser(t) {
+  var tmpOm = {};
+  var omIframe = {};
+  tmpOm.eVar37 = t;
+  // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackMaxymiser', ' > ', 0)
+  var tmpContext = omSetContext(omIframe);
+  tmpOm = omSetOmnitureParameters(tmpOm, "o", tmpContext);
+  tmpOm.referrer =
+    omGetQueryParam("maxymiserref") || tmpContext.referrer || document.referrer;
+  tmpOm.campaign = tmpContext.campaign;
+  omPushTrackingObjectToDataLayer("maxymiser_event", tmpOm);
+  tmpOm.pageName = "Vrtual PageView Track Maxymiser Event";
+  // sng.t(tmpOm)
+
+  // for AU launch AA
+  if (typeof KLTrackMaxymiser === "function") {
+    KLTrackMaxymiser(t);
+  }
+}
+
+/* Tracking */
+
+function checkReturningVisitorAndTimestamp() {
+  // create returning visitor timestamp
+  var currentDate = new Date();
+  var timestamp = currentDate.getTime();
+
+  // check omCampaign cookie conditions, get params for campaign, refferer
+  var omCampaignCookie = omReadCookie("omCampaign");
+  var campaign =
+    omGetQueryParam("campaign") ||
+    omGetQueryParam("affiliate") ||
+    omGetQueryParam("reseller") ||
+    omGetQueryParam("typnews") ||
+    omGetQueryParam("ADDITIONAL_reseller") ||
+    omGetQueryParam("cid") ||
+    omGetQueryParam("c_id") ||
+    omGetQueryParam("referer2") ||
+    omGetQueryParam("salesFlag") ||
+    omGetQueryParam("salesflag") ||
+    "";
+
+  var omCampaignRegexp =
+    /(^EMA|^MD_)|(.*(_inp_|ipm(_|-|\.)|_emm_|Email|_myk_).*)/i;
+  var emailReferrerRegexp =
+    /.*(gmail\.com|outlook\.live\.com|yopmail\.com|mail\.|webmail\.|email|web\.mail\.).*/i;
+
+  if (omCampaignCookie && omCampaignCookie.search(omCampaignRegexp) !== -1) {
+    var omCampaignCookieVisitor = true;
+  } else if (campaign && campaign.search(omCampaignRegexp) !== -1) {
+    var omCampaignParamVisitor = true;
+  } else if (
+    typeof document.referrer !== "undefined" &&
+    document.referrer > 0
+  ) {
+    var emailReferrer = document.referrer.search(emailReferrerRegexp);
+  } else if (
+    document.location.pathname.search("renewal") !== -1 &&
+    omGetQueryParam("serial")
+  ) {
+    var LRCSerial = true;
+  }
+
+  var eVar69 = omGetQueryParam("acmid");
+
+  // check products
+  if (typeof kaspersky.products === "object" && kaspersky.products.length > 0) {
+    for (i = 0; i < kaspersky.products.length; i++) {
+      if (
+        kaspersky.products[i].licenseType == "renew" ||
+        kaspersky.products[i].licenseType == "Renew"
+      ) {
+        var renewProduct = true;
+      }
+    }
+  }
+
+  if (
+    typeof omCampaignCookieVisitor !== "undefined" ||
+    typeof omCampaignParamVisitor !== "undefined" ||
+    typeof emailReferrer !== "undefined" ||
+    eVar69 ||
+    LRCSerial ||
+    document.location.host === "saasnews.kaspersky.com" ||
+    renewProduct
+  ) {
+    if (typeof omReadCookie("returningVisitorTimestamp") !== "string") {
+      omSetCookie("returningVisitorTimestamp", timestamp, 1000);
+    }
+  }
+}
+
+// TO DO
+function trackAuditories(vendorName, groups) {
+  var tmpOm = {};
+  // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackAuditories', ' > ', 0)
+  tmpOm.eVar78 = vendorName + ":" + groups;
+  trackEvent("Set User Auditories", null, tmpOm);
+}
+
+function trackCroSegment(segmentName) {
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = {};
+    tmpOm.eVar37 = segmentName;
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackCroSegment', ' > ', 0)
+    trackEvent("CRO Segment", null, tmpOm);
+
+    // for AU launch AA
+    if (typeof KLTrackCroSegment === "function") {
+      KLTrackCroSegment(segmentName);
+    }
+  }
+}
+
+function trackCta(ctaHref, ctaName, clickType, tmpOm, omIframe) {
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = tmpOm || {};
+    var omIframe = omIframe || {};
+    var tmpContext = {};
+    clickType = clickType || "[NULL]";
+    tmpOm.prop68 = ctaName;
+    tmpOm.eVar68 = "D=c68";
+    tmpOm.eVar71 = 'v1:CTA:{"ct":' + clickType + "}";
+    tmpOm.eVar80 = omRemoveUrlParameter(ctaHref, "_ga");
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackCta', ' > ', 0)
+    tmpContext = omSetContext(omIframe);
+    tmpOm = omSetOmnitureParameters(tmpOm, "o", tmpContext);
+    omPushTrackingObjectToDataLayer("call_to_action_click", tmpOm);
+    // sng.tl(true, 'o', 'CTA Click', tmpOm)
+  } else {
+    if (typeof JSON == "object" && typeof JSON.stringify == "function") {
+      var omPostMessage = {};
+      var myKasperskyId = "";
+      if (
+        typeof window.dataLayer != "undefined" &&
+        typeof window.dataLayer[0] != "undefined" &&
+        typeof window.dataLayer[0].userID != "undefined"
+      )
+        myKasperskyId = window.dataLayer[0].userID;
+      omPostMessage.pageName = "Vrtual PageView Track CTA Event";
+      omPostMessage.ctaHref = ctaHref || "[NULL]";
+      omPostMessage.ctaName = ctaName || "[NULL]";
+      omPostMessage.clickType = clickType || "[NULL]";
+      omPostMessage.myKasperskyId =
+        kaspersky.myKasperskyId || myKasperskyId || "";
+      omPostMessage.sender = "Omniture";
+      omPostMessage.eventKey = "trackCta";
+      omPostMessage.debugTrace = "trackCta";
+      top.postMessage(JSON.stringify(omPostMessage), "*");
+    }
+  }
+}
+
+function trackDownload(
+  downloadHref,
+  downloadType,
+  clickType,
+  tmpOm,
+  omIframe,
+  appIds
+) {
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = tmpOm || {};
+    var omIframe = omIframe || {};
+    var tmpContext = {};
+    downloadHref = removeHashFromString(
+      omRemoveAllUrlParametersForDownloads(downloadHref)
+    );
+    clickType = clickType || "[NULL]";
+    downloadType = downloadType || "[NULL]";
+    tmpOm.eVar7 = downloadHref;
+    tmpOm.eVar6 = appIds;
+    tmpOm.eVar71 =
+      'v1:Download:{"ct":' + clickType + '}{"dt":' + downloadType + "}";
+    tmpOm.eVar80 = downloadHref;
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackDownload', ' > ', 0)
+    tmpContext = omSetContext(omIframe);
+    tmpOm = omSetOmnitureParameters(tmpOm, "d", tmpContext);
+    omPushTrackingObjectToDataLayer("download_click", tmpOm);
+    tmpOm.pageName = "Vrtual PageView Track Download Event";
+    // sng.t(tmpOm)
+  } else {
+    if (typeof JSON == "object" && typeof JSON.stringify == "function") {
+      var omPostMessage = {};
+      var myKasperskyId = "";
+      if (
+        typeof window.dataLayer != "undefined" &&
+        typeof window.dataLayer[0] != "undefined" &&
+        typeof window.dataLayer[0].userID != "undefined"
+      )
+        myKasperskyId = window.dataLayer[0].userID;
+      omPostMessage.pageName = "Vrtual PageView Track Download Event";
+      omPostMessage.downloadHref = downloadHref || "[NULL]";
+      omPostMessage.downloadType = downloadType || "[NULL]";
+      omPostMessage.clickType = clickType || "[NULL]";
+      omPostMessage.myKasperskyId =
+        kaspersky.myKasperskyId || myKasperskyId || "";
+      omPostMessage.sender = "Omniture";
+      omPostMessage.eventKey = "trackDownload";
+      omPostMessage.debugTrace = "trackDownload";
+      top.postMessage(JSON.stringify(omPostMessage), "*");
+    }
+  }
+}
+
+function trackEvent(name, parametersObj, tmpOm, omIframe) {
+  if (prmOm.paymentErrorFunctionCount != 0) {
+    return;
+  }
+  if (name == "Payment Error") {
+    prmOm.paymentErrorFunctionCount = prmOm.paymentErrorFunctionCount + 1;
+  }
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = tmpOm || {};
+    var omIframe = omIframe || {};
+    var tmpContext = {};
+    parametersObj = parametersObj || {};
+    if (typeof JSON == "object" && typeof JSON.stringify == "function") {
+      tmpOm.eVar71 = "v1:" + name + ":" + JSON.stringify(parametersObj);
+    } else {
+      tmpOm.eVar71 = "v1:" + name + ":[ERROR]";
+    }
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackEvent', ' > ', 0)
+    tmpContext = omSetContext(omIframe);
+    tmpOm = omSetOmnitureParameters(tmpOm, "o", tmpContext);
+    if ("eventCategory" in parametersObj) {
+      var eventParams = omCreateEventParamsObj(
+        parametersObj.eventCategory,
+        parametersObj.eventAction,
+        parametersObj.eventLabel
+      );
+      omPushEventToDataLayer("autoEvent", eventParams);
+      tmpOm.eVar109 =
+        name +
+        ":" +
+        parametersObj.eventCategory +
+        ":" +
+        parametersObj.eventAction +
+        ":" +
+        parametersObj.eventLabel;
+    }
+    omPushTrackingObjectToDataLayer("custom_event", tmpOm);
+    // sng.tl(true, 'o', 'Custom Event', tmpOm)
+  } else {
+    // TODO
+  }
+}
+
+function trackExit(exitHref, clickType, tmpOm, omIframe) {
+  if (prmOm.siteType != "IFrame") {
+    if (typeof exitHref != "object") {
+      var tmpOm = tmpOm || {};
+      var omIframe = omIframe || {};
+      var tmpContext = {};
+      var processedHref = "";
+      var exitHost = omGetHostName(exitHref);
+      clickType = clickType || "[NULL]";
+      tmpOm.eVar71 = 'v1:Exit:{"ct":' + clickType + "}";
+      tmpOm.eVar80 = omRemoveUrlParameter(exitHref, "_ga");
+      if (
+        exitHost &&
+        exitHost.search(prmOm.siteRegexp) == -1 &&
+        exitHost.search(prmOm.storeRegexp) != -1
+      ) {
+        processedHref = removeHashFromString(
+          omRemoveUrlParameter(
+            omRemoveUrlParameter(omRemoveUrlParameter(exitHref, "pid"), "c"),
+            "_ga"
+          )
+        );
+        tmpOm.productName =
+          tmpOm.dataOmnitureProductName || processedHref || "[NULL]";
+      }
+      // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackExit', ' > ', 0)
+      tmpContext = omSetContext(omIframe);
+      tmpOm = omSetOmnitureParameters(tmpOm, "e", tmpContext);
+      omPushTrackingObjectToDataLayer("outbound_click", tmpOm);
+      tmpOm.pageName = "Vrtual PageView Track Exit Event";
+      // sng.t(tmpOm)
+    }
+  } else {
+    if (typeof JSON == "object" && typeof JSON.stringify == "function") {
+      var omPostMessage = {};
+      var myKasperskyId = "";
+      if (
+        typeof window.dataLayer != "undefined" &&
+        typeof window.dataLayer[0] != "undefined" &&
+        typeof window.dataLayer[0].userID != "undefined"
+      )
+        myKasperskyId = window.dataLayer[0].userID;
+      omPostMessage.pageName = "Vrtual PageView Track Exit Event";
+      omPostMessage.exitHref = exitHref || "[NULL]";
+      omPostMessage.clickType = clickType || "[NULL]";
+      omPostMessage.myKasperskyId =
+        kaspersky.myKasperskyId || myKasperskyId || "";
+      omPostMessage.sender = "Omniture";
+      omPostMessage.eventKey = "trackExit";
+      omPostMessage.debugTrace = "trackExit";
+      top.postMessage(JSON.stringify(omPostMessage), "*");
+    }
+  }
+}
+
+function trackForm(formName, eventName, inputName) {
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = tmpOm || {};
+    var omIframe = omIframe || {};
+    var tmpContext = {};
+    if (eventName.toLowerCase() == "input") {
+      if (prmOm.formsInitialized.indexOf(":" + formName + ":") == -1) {
+        prmOm.formsInitialized = prmOm.formsInitialized + formName + ":";
+        trackForm(formName, "Initialization");
+      }
+    }
+    tmpOm.eVar71 = "v1:Forms > " + (eventName || "[NULL]") + ":[NULL]";
+    tmpOm.eVar110 = formName || "[NULL]";
+    tmpOm.eVar111 = eventName || "[NULL]";
+    tmpOm.eVar112 = inputName || "[NULL]";
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackForm', ' > ', 0)
+    tmpContext = omSetContext(omIframe);
+    tmpOm = omSetOmnitureParameters(tmpOm, "o", tmpContext);
+    omPushTrackingObjectToDataLayer("checkout_form_interaction", tmpOm);
+    tmpOm.pageName = "Vrtual PageView Track Form Event";
+    // sng.t(tmpOm)
+  } else {
+    // TODO
+  }
+}
+
+function trackGoToPayment(paymentMethod) {
+  var tmpOm = {};
+  var paymentMethod = paymentMethod || "[NULL]";
+  // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackGoToPayment', ' > ', 0)
+  trackEvent("Go To Payment", { pm: paymentMethod }, tmpOm);
+}
+
+function trackChangePaymentMethod(paymentMethod) {
+  var tmpOm = {};
+  paymentMethod = paymentMethod ? paymentMethod : "[NULL]";
+  // tmpOm.debugTrace = sng.apl(
+  //   tmpOm.debugTrace,
+  //   'trackChangePaymentMethod',
+  //   ' > ',
+  //   0
+  // )
+  trackEvent("Change Payment Method", { pm: paymentMethod }, tmpOm);
+}
+
+function trackLena(type, value) {
+  var tmpOm = {};
+  if (type == "open") {
+    tmpOm.eVar58 = value;
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackLena', ' > ', 0)
+    trackEvent("Virtual Agent > Lena Chat Open", null, tmpOm);
+  } else if (type == "maximize") {
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackLena', ' > ', 0)
+    trackEvent("Virtual Agent > Lena Chat Maximize", null, tmpOm);
+  } else if (type == "question") {
+    // if (sng.getValOnce(1, 'event37', 1) == '1') {
+    //   // sng.events = 'event37'; // TODO CHECK
+    //   tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackLena', ' > ', 0)
+    //   trackEvent('Virtual Agent > Lena Chat Asking', null, tmpOm)
+    // }
+  }
+}
+
+function trackMarketLincGroup(value) {
+  var tmpOm = {};
+  tmpOm.eVar50 = value;
+  // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackMarketLincGroup', ' > ', 0)
+  trackEvent("MarketLinc > Set Group", null, tmpOm);
+}
+
+function trackMarketLincVisitor(value) {
+  var tmpOm = {};
+  tmpOm.eVar49 = value;
+  // tmpOm.debugTrace = sng.apl(
+  //   tmpOm.debugTrace,
+  //   'trackMarketLincVisitor',
+  //   ' > ',
+  //   0
+  // )
+  trackEvent("MarketLinc > Set Visitor", null, tmpOm);
+}
+
+function trackPageView(pageName) {
+  // the function supports the legacy scenarious with outer web dev calls and outer calls in iframe from mykaspersky
+  if (prmOm.siteType != "IFrame") {
+    if (prmOm.isWindowLoaded) {
+      if (prmOm.isTrackPageViewCalled) {
+        console.log("outer trackPageView call");
+      } else {
+        trackPageViewOnLoad(pageName);
+      }
+    }
+  } else {
+    // the outer call in iframe from mykaspersky
+    trackPageViewOnLoad(pageName);
+  }
+}
+
+function trackPageViewOnLoad(pageName, tmpOm, omIframe) {
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = tmpOm || {};
+    var omIframe = omIframe || {};
+    var tmpContext = {};
+    checkReturningVisitorAndTimestamp();
+
+    tmpOm.eVar11 = omReadCookie("returningVisitorTimestamp");
+    tmpContext = omSetContext(omIframe);
+    tmpOm = omSetOmnitureParameters(tmpOm, "p", tmpContext);
+    omPushTrackingObjectToDataLayer("page_view", tmpOm);
+
+    if (prmOm.trackPageViewOnLoadCalled == false) {
+      // sng.t(tmpOm)
+      prmOm.trackPageViewOnLoadCalled = true;
+    }
+    if (
+      tmpContext.orderId &&
+      tmpContext.omNewOrders != tmpContext.omCurrentOrders
+    ) {
+      omSetCookie("omOrders", tmpContext.omNewOrders, 1000);
+      // omSetCookie('omAdobeTriggers', 'yes', 3)
+    }
+  } else {
+    if (typeof JSON == "object" && typeof JSON.stringify == "function") {
+      var omPostMessage = {};
+      var myKasperskyId = "";
+      if (
+        typeof window.dataLayer != "undefined" &&
+        typeof window.dataLayer[0] != "undefined" &&
+        typeof window.dataLayer[0].userID != "undefined"
+      )
+        myKasperskyId = window.dataLayer[0].userID;
+      omPostMessage.trackPageViewPageName = omGetPageNameFromPath();
+      omPostMessage.myKasperskyId =
+        kaspersky.myKasperskyId || myKasperskyId || "";
+      omPostMessage.sender = "Omniture";
+      omPostMessage.eventKey = "trackPageView";
+      omPostMessage.debugTrace = "trackPageView";
+      top.postMessage(JSON.stringify(omPostMessage), "*");
+    }
+  }
+}
+
+function trackPartnerLocatorSearchEvent(gaEventObj, appliedFiltersArray) {
+  var tmpOm = {};
+  tmpOm.list1 = appliedFiltersArray.join();
+  // tmpOm.debugTrace = sng.apl(
+  //   tmpOm.debugTrace,
+  //   'trackPartnerLocatorSearchEvent',
+  //   ' > ',
+  //   0
+  // )
+  trackEvent("Partner Locator Search", gaEventObj, tmpOm);
+}
+
+function trackProductView(productData) {
+  var tmpOm = {};
+  var omIframe = omIframe || {};
+  tmpOm.products = omPrepareProductsString(productData.sku);
+  tmpOm.events = "prodView";
+  // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackProductView', ' > ', 0)
+  var tmpContext = omSetContext(omIframe);
+  tmpOm = omSetOmnitureParameters(tmpOm, "o", tmpContext);
+  // passing data to Google Tag Manager
+  var gtmEventObj = {};
+  gtmEventObj.productDataViewed = productData;
+  gtmEventObj.tmpOm = tmpOm;
+  omPushEventToDataLayer("product_view", gtmEventObj);
+  // passing data to Adobe Analytics
+  tmpOm.pageName = "Vrtual PageView Track Product Event";
+  // sng.t(tmpOm)
+}
+
+function trackRegistration(type, tmpOm, omIframe) {
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = tmpOm || {};
+    var omIframe = omIframe || {};
+    var tmpContext = {};
+    tmpOm.eVar71 = 'v1:Registration:{"st":' + type + "}";
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackRegistration', ' > ', 0)
+    tmpContext = omSetContext(omIframe);
+    tmpOm = omSetOmnitureParameters(tmpOm, "o", tmpContext);
+    omPushTrackingObjectToDataLayer("registration", tmpOm);
+    tmpOm.pageName = "Vrtual PageView Track Registration Event";
+    // sng.t(tmpOm)
+  } else {
+    if (typeof JSON == "object" && typeof JSON.stringify == "function") {
+      var omPostMessage = {};
+      var myKasperskyId = "";
+      if (
+        typeof window.dataLayer != "undefined" &&
+        typeof window.dataLayer[0] != "undefined" &&
+        typeof window.dataLayer[0].userID != "undefined"
+      )
+        myKasperskyId = window.dataLayer[0].userID;
+      omPostMessage.pageName = "Vrtual PageView Track Registration Event";
+      omPostMessage.type = type || "[NULL]";
+      omPostMessage.myKasperskyId =
+        kaspersky.myKasperskyId || myKasperskyId || "";
+      omPostMessage.sender = "Omniture";
+      omPostMessage.eventKey = "trackRegistration";
+      omPostMessage.debugTrace = "trackRegistration";
+      top.postMessage(JSON.stringify(omPostMessage), "*");
+    }
+  }
+}
+
+function trackSaleButton(saleButtonHref, saleButtonName, clickType, tmpOm) {
+  // to avoid function calls on cart pages
+  if (kaspersky.cartId || kaspersky.cartid) {
+    return;
+  }
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = tmpOm || {};
+    var omIframe = omIframe || {};
+    var tmpContext = {};
+    var saleButtonHost = omGetHostName(saleButtonHref);
+    clickType = clickType || "[NULL]";
+    saleButtonHref = omRemoveUrlParameter(saleButtonHref, "_ga");
+    if (
+      saleButtonName ||
+      (saleButtonHref &&
+        saleButtonHost &&
+        saleButtonHref.search(prmOm.saleButtonRegexp) != -1)
+    ) {
+      if (saleButtonName == "") saleButtonName = "[NULL]";
+      tmpOm.eVar71 =
+        'v1:Transition To Shopping Cart:{"ct":' +
+        clickType +
+        '}{"sbt":' +
+        saleButtonName +
+        "}";
+      tmpOm.eVar80 = saleButtonHref || "[NULL]";
+      tmpOm.productName = tmpOm.dataOmnitureProductName || "[NULL]";
+      // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackSaleButton', ' > ', 0)
+      tmpContext = omSetContext(omIframe);
+      tmpOm = omSetOmnitureParameters(tmpOm, "o", tmpContext);
+      omPushTrackingObjectToDataLayer("sale_button_click", tmpOm);
+      tmpOm.pageName = "Vrtual PageView Track Sale Button Event";
+      // sng.t(tmpOm)
+    }
+  } else {
+    // TODO
+  }
+}
+
+function trackSignin(type) {
+  // TODO Remove legacy
+  trackSignIn(type);
+}
+
+function trackSignIn(type, tmpOm, omIframe) {
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = tmpOm || {};
+    var omIframe = omIframe || {};
+    var tmpContext = {};
+    tmpOm.eVar71 = 'v1:Sign In:{"st":' + type + "}";
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackSignIn', ' > ', 0)
+    tmpContext = omSetContext(omIframe);
+    tmpOm = omSetOmnitureParameters(tmpOm, "o", tmpContext);
+    omPushTrackingObjectToDataLayer("sign_in", tmpOm);
+    tmpOm.pageName = "Vrtual PageView Track Sign In Event";
+    // sng.t(tmpOm)
+  } else {
+    if (typeof JSON == "object" && typeof JSON.stringify == "function") {
+      var omPostMessage = {};
+      var myKasperskyId = "";
+      if (
+        typeof window.dataLayer != "undefined" &&
+        typeof window.dataLayer[0] != "undefined" &&
+        typeof window.dataLayer[0].userID != "undefined"
+      )
+        myKasperskyId = window.dataLayer[0].userID;
+      omPostMessage.pageName = "Vrtual PageView Track Sign In Event";
+      omPostMessage.type = type || "[NULL]";
+      omPostMessage.myKasperskyId =
+        kaspersky.myKasperskyId || myKasperskyId || "";
+      omPostMessage.sender = "Omniture";
+      omPostMessage.eventKey = "trackSignIn";
+      omPostMessage.debugTrace = "trackSignIn";
+      top.postMessage(JSON.stringify(omPostMessage), "*");
+    }
+  }
+}
+
+function trackUpsellPage(upsellValue) {
+  if (prmOm.siteType != "IFrame") {
+    var tmpOm = {};
+    tmpOm.prop12 = upsellValue;
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'trackUpsellPage', ' > ', 0)
+    trackEvent("Upsell > Accepted", "{ups:" + upsellValue + "}", null, tmpOm);
+  } else {
+    // TODO Not need?
+  }
+}
+
+function removeEmailFromURL() {
+  var urlVal = window.location.href;
+  var queryStr = urlVal.split("?")[1] || "";
+  var q = queryStr.length ? "&" + queryStr : "";
+  q = decodeURIComponent(q);
+  var newQ = q.length ? "?" + q.replace(/&[^&@]+@[^&]+/g, "").substring(1) : "";
+  var endQ = newQ.length <= 1 ? "" : newQ;
+  return omRemoveUrlParameter(
+    omRemoveUrlParameter(
+      window.location.protocol +
+        "//" +
+        window.location.hostname +
+        window.location.pathname +
+        endQ,
+      "_ga"
+    ),
+    "mkt_tok"
+  );
+}
+
+/* Object */
+
+function omSetContext(omIframe) {
+  var object = {};
+  var productsOnlyArray = [];
+  var productsArrayParsed = [];
+  var productsArrayFixed = [];
+  var productsString = "";
+  var omIframe = omIframe || {};
+  var tmpCampaign;
+  var tmpCampaignArray;
+
+  object.omIframeSender = omIframe.sender || "";
+
+  // Init
+
+  if (kaspersky._isProxying) {
+    object._isProxying = true;
+    kaspersky._isProxying = false;
+  }
+
+  object.account = kaspersky.account || "";
+  object.cartId = kaspersky.cartId || kaspersky.cartid || "";
+  object.couponCode = kaspersky.couponCode || kaspersky.couponcode || "";
+  object.currencyCode = kaspersky.currency || "USD";
+  object.errorCode = kaspersky.errorCode || kaspersky.error || "";
+  object.events = kaspersky.events || "";
+  object.hmcTool = kaspersky.hmcTool || "";
+  object.locale = kaspersky.locale || ""; // TODO Remove Legacy
+  object.microStore = kaspersky.microStore || kaspersky.microstore || "";
+  object.myKasperskyId =
+    omIframe.myKasperskyId || kaspersky.myKasperskyId || "";
+  object.offerId = kaspersky.offerId || kaspersky.offerid || "";
+  object.orderId = kaspersky.orderId || kaspersky.orderid || "";
+  object.orderLevelDiscount =
+    kaspersky.orderLevelDiscount || kaspersky.orderleveldiscount || "";
+  // object.pageName = kaspersky.pageName || kaspersky.pagename || '[NULL]';
+  object.pageCharset =
+    kaspersky.pageCharset || kaspersky.pagecharset || "[NULL]";
+  object.pageLocale = kaspersky.pageLocale || "";
+  object.pageType = kaspersky.pageType || "";
+  object.partnerId = kaspersky.partnerId || "";
+  object.paymentMethod =
+    kaspersky.paymentMethod || kaspersky.paymentmethod || "";
+  object.platformVersion =
+    kaspersky.version && kaspersky.version.rev
+      ? kaspersky.version.rev || "[NULL]"
+      : kaspersky.version || kaspersky.platformVersion || "[NULL]";
+
+  // products and events (at Japan Cart only)
+  if (typeof kaspersky.products == "string" && kaspersky.products != "") {
+    object.productsString = kaspersky.products || "";
+  } else if (
+    typeof kaspersky.products == "object" &&
+    kaspersky.products[0] &&
+    kaspersky.products[0].id
+  ) {
+    object.productsArray = kaspersky.products || "";
+  } else {
+    object.products = "";
+  }
+
+  object.serialNumber = kaspersky.serialNumber || "";
+  object.verdictLicenseProduct = kaspersky.verdictLicenseProduct || "";
+  object.verdictLicenseType = kaspersky.verdictLicenseType || "[NULL]";
+  object.verdictSite = kaspersky.verdictSite || "";
+  object.verdictString = kaspersky.verdictString || "";
+  object.searchQuery = kaspersky.searchQuery || "";
+  if (kaspersky.searchTotalResults === 0) {
+    object.searchTotalResults = "No results";
+  } else if (object.searchQuery != "") {
+    object.searchTotalResults = kaspersky.searchTotalResults || "[NULL]";
+  } else {
+    object.searchTotalResults = "";
+  }
+  object.siteLocale = (kaspersky.siteLocale || "").toLowerCase();
+  object.siteRegion = prmOm.siteRegion || kaspersky.siteRegion || "";
+  object.state = kaspersky.state || "";
+  object.themeId =
+    kaspersky.themeId || kaspersky.theme || kaspersky.designtemplate || "";
+  object.totalOrderAmountWoVat = kaspersky.totalorderamountwovat || "";
+  object.totalOrderAmount = kaspersky.totalorderamount || "";
+  object.vatAmount = kaspersky.vatamount || "";
+  object.referrer = kaspersky.referrer || ""; // TODO Add parsing of the URL
+  object.zip = kaspersky.zip || "";
+
+  // eComm
+
+  if (prmOm.isECommProvider) {
+    object.account = kaspersky.account || "[NULL]";
+    if (object.cartId != "") {
+      object.cartId = prmOm.eCommProviderChars + "-" + object.cartId;
+    } else {
+      object.cartId = "[NULL]";
+    }
+  }
+
+  // Purchase fixes and deduplication (at Japan Cart only)
+
+  object.timestamp = kaspersky.timestamp || "[NULL]";
+  object.isDuplicatedOrder =
+    kaspersky.isDuplicatedOrder == 1 || kaspersky.isDuplicatedOrder == "1"
+      ? true
+      : false;
+
+  if (object.orderId || object.events == "purchase") {
+    object.isOrder = true;
+    object.omCurrentOrders = omReadCookie("omOrders") || "";
+    if (object.orderId != "") {
+      object.orderId = prmOm.eCommProviderChars + "-" + object.orderId;
+    } else {
+      object.orderId = prmOm.eCommProviderChars + "-[NULL]";
+    }
+    if (object.orderId)
+      if (object.omNewOrders != object.omCurrentOrders) {
+        // object.omNewOrders = sng.apl(
+        //   object.omCurrentOrders,
+        //   object.orderId,
+        //   ',',
+        //   1
+        // )
+        object.isDuplicatedOrder = false;
+        if (object.events != "purchase")
+          object.prop20 = '[ERROR] events is not equal to "purchase"';
+        object.offerId = kaspersky.offerId || kaspersky.offerid || "";
+        object.paymentMethod =
+          kaspersky.paymentMethod || kaspersky.paymentmethod || "[NULL]";
+      } else {
+        object.isOrder = false;
+        object.cartId = "";
+        object.isDuplicatedOrder = true;
+        object.events = "";
+        object.orderId = "";
+        object.paymentMethod = "";
+        object.products = "";
+        object.offerId = "";
+        object.couponCode = "";
+        object.zip = "";
+        object.state = "";
+      }
+  } else {
+    object.isOrder = false;
+  }
+
+  if (prmOm.pn == "dr" || prmOm.pn == "nw") {
+    object.siteLocale =
+      object.siteLocale || object.locale.replace("_", "-") || "[NULL]"; // TODO Legacy
+  } else if (prmOm.pn == "av" || prmOm.pn == "aw") {
+    object.siteLocale = object.siteLocale || object.locale || "[NULL]"; // TODO Legacy;
+  } else if (prmOm.pn == "as") {
+    object.siteLocale = object.locale || "[NULL]"; // TODO Legacy;
+  } else {
+    object.siteLocale = object.siteLocale || "[NULL]";
+  }
+
+  if (prmOm.isECommProvider) {
+    object.themeId = object.themeId || "[NULL]";
+  }
+
+  // Products on Japanese Cart Pages and Product Pages
+
+  if (object.productsString) {
+    // FIX FOR OLD IMPLEMENTATIONS
+    object.productsString = object.productsString.replace(" ", "");
+    productsArrayParsed = object.productsString.split(",");
+    for (var i = 0; i < productsArrayParsed.length; i++) {
+      productsOnlyArray.push(
+        productsArrayParsed[i].replace(
+          /^[^;]*;([^;]+);.+$/,
+          prmOm.eCommProviderChars + "-$1"
+        )
+      );
+      productsArrayFixed.push(
+        productsArrayParsed[i].replace(
+          /^([^;]*);([^;]+);(.+)$/,
+          "$1;" + prmOm.eCommProviderChars + "-$2;$3"
+        )
+      );
+    }
+    object.productsOnlyString = productsOnlyArray.join(",");
+    object.productsString = productsArrayFixed.join(",");
+    object.products = object.productsString;
+  } else if (object.productsArray) {
+    for (var i = 0; i < object.productsArray.length; i++) {
+      object.productsOnlyString = "," + object.productsArray[i].id;
+      productsString +=
+        "," +
+        ";" +
+        prmOm.eCommProviderChars +
+        "-" +
+        object.productsArray[i].id +
+        ";" +
+        object.productsArray[i].quantity;
+      if (object.isOrder) {
+        productsString +=
+          ";" +
+          object.productsArray[i].sumWoVat +
+          ";event58=" +
+          object.productsArray[i].sum;
+      }
+    }
+    object.productsOnlyString = object.productsOnlyString.substr(1);
+    object.products = productsString.substr(1);
+  } else if (
+    (kaspersky.pageType == "Product" || kaspersky.pageType == "product") &&
+    kaspersky.sku != undefined
+  ) {
+    // product pages scenario
+    object.products = omPrepareProductsString(kaspersky.sku);
+    object.events = "prodView";
+  } else {
+    object.productsOnlyString = "";
+    object.products = "";
+  }
+
+  // Get Parameters
+
+  object.inpev = omGetQueryParam("inpev") || "";
+
+  object.prevInp = decodeURIComponent(omGetQueryParam("prev-inp") || "");
+
+  object.bid = decodeURIComponent(omGetQueryParam("bid") || "");
+  object.aid = decodeURIComponent(omGetQueryParam("aid") || "");
+  object.pid = decodeURIComponent(omGetQueryParam("pid") || "");
+
+  object.gpWithSpage = decodeURIComponent(
+    omGetQueryParam("spage") ||
+      omGetQueryParam("ADDITIONAL_spage") ||
+      omGetQueryParam("referer6") ||
+      ""
+  )
+    ? true
+    : false;
+
+  tmpCampaign =
+    omGetQueryParam("campaign") ||
+    omGetQueryParam("affiliate") ||
+    omGetQueryParam("reseller") ||
+    omGetQueryParam("typnews") ||
+    omGetQueryParam("ADDITIONAL_reseller") ||
+    omGetQueryParam("cid") ||
+    omGetQueryParam("c_id") ||
+    omGetQueryParam("referer2") ||
+    omGetQueryParam("salesFlag") ||
+    omGetQueryParam("salesflag") ||
+    "";
+
+  object.isTcidCampaign = tmpCampaign.indexOf("tcid_") == 0 ? true : false;
+
+  if (tmpCampaign != "") {
+    omSetCookie("omCampaign", tmpCampaign, 1000);
+  }
+  // do not define campaign if 'spage' param in url, because in this case we can rewrite the origin campaign value which was defined when user came to site
+  if (!object.gpWithSpage) {
+    object.campaign = tmpCampaign;
+    object.campaignArray = object.campaign.split("_");
+
+    if (object.campaign == "") {
+      object.kenshooProfileId = decodeURIComponent(
+        omGetQueryParam("ksprof_id") || ""
+      );
+      object.kenshooKeyword = decodeURIComponent(
+        omGetQueryParam("ksaffcode") || ""
+      );
+      object.kenshooDevice = decodeURIComponent(
+        omGetQueryParam("ksdevice") || ""
+      );
+      object.kenshooClickId = decodeURIComponent(omGetQueryParam("ksid") || "");
+      object.kenshooAdId = decodeURIComponent(
+        omGetQueryParam("kschadid") || ""
+      );
+      object.kenshooChannelName = decodeURIComponent(
+        omGetQueryParam("kschname") || ""
+      );
+      if (
+        object.kenshooProfileId != "" ||
+        object.kenshooKeyword != "" ||
+        object.kenshooDevice != "" ||
+        object.kenshooClickId != "" ||
+        object.kenshooAdId != "" ||
+        object.kenshooChannelName != ""
+      ) {
+        object.campaign =
+          "KSHOO_" +
+          object.kenshooProfileId +
+          "_" +
+          object.kenshooKeyword +
+          "_" +
+          object.kenshooDevice +
+          "_" +
+          object.kenshooAdId +
+          "_" +
+          object.kenshooChannelName;
+      }
+    }
+
+    object.gpAffiliate = omGetQueryParam("affiliate") || "";
+    object.gpReseller = omGetQueryParam("reseller") || "";
+    object.gpTypnews = omGetQueryParam("typnews") || "";
+    object.gpCjPid = decodeURIComponent(omGetQueryParam("CJ_PID") || "");
+    object.gpOndAffiliateId = decodeURIComponent(
+      omGetQueryParam("ond_affiliate_id") || ""
+    );
+    object.gpAvgAffiliate = decodeURIComponent(
+      omGetQueryParam("avgaffiliate") || ""
+    );
+
+    if (object.isTcidCampaign) {
+      if (
+        object.campaign.search(
+          /tcid_(admitad|actionpay|vivnetworks|conversant)_/
+        ) == 0
+      ) {
+        object.isAffiliate = true;
+      }
+    } else if (
+      object.gpAffiliate == "oND_NAM" ||
+      object.gpAffiliate == "oND" ||
+      object.gpReseller == "oND_NAM" ||
+      object.gpReseller == "oND" ||
+      object.gpAffiliate.indexOf("DRaff_oND_") == 0 ||
+      object.gpReseller.indexOf("DRaff_oND_") == 0
+    ) {
+      object.isAffiliate = true;
+      object.affiliateName = "oND";
+      object.aid = object.gpOndAffiliateId || object.aid || "[NULL]";
+      object.pid = object.pid || "[NULL]";
+    } else if (
+      object.gpReseller.indexOf("Affiliation_CJ_") == 0 ||
+      object.gpTypnews.indexOf("Affiliation_CJ_") == 0 ||
+      object.gpReseller.indexOf("DRAff_CJ_") == 0 ||
+      object.gpAffiliate.indexOf("DRAff_CJ_") == 0 ||
+      object.gpAffiliate == "CJ_COM" ||
+      object.gpAffiliate == "CJ_NAM" ||
+      object.gpTypnews == "CJ_COM" ||
+      object.gpTypnews == "CJ_NAM" ||
+      object.gpCjPid != ""
+    ) {
+      object.isAffiliate = true;
+      object.affiliateName = "CJ";
+      object.pid = object.pid || object.gpCjPid || "[NULL]";
+    } else if (object.gpAvgAffiliate != "") {
+      object.isAffiliate = true;
+      object.affiliateName = "Avangate";
+      object.pid = object.gpAvgAffiliate;
+    } else {
+      object.isAffiliate = false;
+    }
+  } else {
+    object.campaign = "";
+    object.isAffiliate = false;
+  }
+
+  object.gpUtmSource = decodeURIComponent(omGetQueryParam("utm_source") || "");
+  object.gpUtmMedium = decodeURIComponent(omGetQueryParam("utm_medium") || "");
+  object.gpUtmCampaign = decodeURIComponent(
+    omGetQueryParam("utm_campaign") || ""
+  );
+  object.gpUtmTerm = decodeURIComponent(omGetQueryParam("utm_term") || "");
+  object.gpUtmContent = omGetQueryParam("utm_content") || "";
+
+  if (
+    object.gpUtmSource ||
+    object.gpUtmMedium ||
+    object.gpUtmCampaign ||
+    object.gpUtmTerm ||
+    object.gpUtmContent
+  ) {
+    object.hasUtm = true;
+    object.gpUtmSource = object.gpUtmSource || "[NULL]";
+    object.gpUtmMedium = object.gpUtmMedium || "[NULL]";
+    object.gpUtmCampaign = object.gpUtmCampaign || "[NULL]";
+    object.gpUtmTerm = object.gpUtmTerm || "[NULL]";
+    object.gpUtmContent = object.gpUtmContent || "[NULL]";
+  } else {
+    object.hasUtm = false;
+  }
+
+  object.croSegmentStr =
+    decodeURIComponent(object.croSegment1 || omGetQueryParam("klab1") || "") +
+    ":" +
+    decodeURIComponent(object.croSegment2 || omGetQueryParam("klab2") || "") +
+    ":" +
+    decodeURIComponent(object.croSegment3 || omGetQueryParam("klab3") || "") +
+    ":" +
+    decodeURIComponent(object.croSegment4 || omGetQueryParam("klab4") || "") +
+    ":" +
+    decodeURIComponent(object.croSegment5 || omGetQueryParam("klab5") || "");
+
+  // LRC
+
+  if (
+    kaspersky.hotfixLrcProxy == 1 &&
+    kaspersky.verdictString == "" &&
+    kaspersky.serialNumber != ""
+  ) {
+    object.isLrcOrAtt = true;
+    object.verdict = "[NULL]";
+    object.prop20 = "hotfixLrcProxy";
+    object.verdictSite = "LRC";
+  } else if (kaspersky.hotfixLrcProxy == 1 && kaspersky.verdictString != "") {
+    object.isLrcOrAtt = true;
+    var verdictUsaArray =
+      /^([^_]+)_([^_]+)_([^_]+)_([^_]+)_([^_]+)_([0-9]+)[^_]+_([0-9]+)[^_]+_([^_]+)$/gi.exec(
+        kaspersky.verdictString
+      );
+    object.verdictRegion = verdictUsaArray[1];
+    object.verdictSite = verdictUsaArray[2];
+    if (verdictUsaArray[4].indexOf("Undefined") != -1) {
+      object.verdictPartner = "[NULL]";
+    } else {
+      object.verdictPartner = verdictUsaArray[4];
+    }
+    if (verdictUsaArray[3].indexOf("Undefined") != -1) {
+      object.verdictChannel = "[NULL]";
+    } else {
+      object.verdictChannel = verdictUsaArray[3];
+    }
+    if (verdictUsaArray[5].indexOf("Undefined") != -1) {
+      object.verdictLicenseProduct = "[NULL]";
+    } else {
+      object.verdictLicenseProduct = verdictUsaArray[5];
+    }
+    object.verdictDevices = verdictUsaArray[6];
+    object.verdictTerm = verdictUsaArray[7];
+    object.verdictSourceCase =
+      decodeURIComponent(omGetQueryParam("uni") || "") == ""
+        ? "REGULAR"
+        : "UNINSTALL";
+    object.verdictLicenseStatus = verdictUsaArray[8].toUpperCase();
+    object.eCommProvider = "Digital River";
+    object.serialNumber =
+      object.serialNumber || omGetQueryParam("serial") || "[NULL]";
+    object.serialNumber = object.serialNumber.toUpperCase() || "[NULL]";
+    object.verdict = (
+      object.verdictRegion +
+      "_" +
+      object.verdictSite +
+      "_" +
+      object.verdictPartner +
+      "_" +
+      object.verdictChannel +
+      "_" +
+      object.verdictLicenseProduct +
+      "_" +
+      object.verdictDevices +
+      "_" +
+      object.verdictTerm +
+      "_" +
+      object.verdictLicenseStatus +
+      "_" +
+      object.verdictSourceCase
+    ).toUpperCase();
+    object.prop20 = "hotfixLrcProxy";
+  } else if (
+    object.verdictLicenseProduct &&
+    object.verdictLicenseProduct != "" &&
+    object.verdictLicenseProduct != "[NULL]"
+  ) {
+    object.isLrcOrAtt = true;
+    object.serialNumber =
+      object.serialNumber || omGetQueryParam("serial") || "[NULL]";
+    object.serialNumber = object.serialNumber.toUpperCase() || "[NULL]";
+    if (
+      object.verdictLicenseType.toUpperCase().indexOf("TRIAL") == -1 &&
+      object.verdictLicenseProduct.search(/^.+_T$/i) == -1
+    ) {
+      object.verdictSite = kaspersky.verdictSite || "LRC";
+    } else {
+      object.verdictSite = "ATT";
+    }
+    object.verdictPartNumber = kaspersky.verdictPartNumber || "[NULL]";
+    if (
+      typeof kaspersky.verdictRegion != "undefined" &&
+      kaspersky.verdictRegion != "" &&
+      kaspersky.verdictRegion != "[NULL]"
+    ) {
+      object.verdictRegion = kaspersky.verdictRegion;
+      object.prop20 = object.prop20 + "[verdictRegion exists]";
+    } else if (object.siteLocale == "en-global") {
+      object.verdictRegion = "GL";
+    } else if (object.siteLocale == "ru-ru") {
+      object.verdictRegion = "RU";
+    } else if (object.siteLocale == "en-us") {
+      object.verdictRegion = "US";
+    } else if (object.siteLocale == "en-gb") {
+      object.verdictRegion = "UK";
+    } else if (object.siteLocale == "pt-br") {
+      object.verdictRegion = "BR";
+    } else if (object.siteLocale == "fr-fr") {
+      object.verdictRegion = "FR";
+    } else if (object.siteLocale == "de-de") {
+      object.verdictRegion = "DE";
+    } else if (object.siteLocale == "it-it") {
+      object.verdictRegion = "IT";
+    } else if (object.siteLocale == "es-es") {
+      object.verdictRegion = "ES";
+    } else if (object.siteLocale == "nl-nl") {
+      object.verdictRegion = "NL";
+    } else if (object.siteLocale == "en-au") {
+      object.verdictRegion = "AU";
+    } else if (object.siteLocale == "en-ae") {
+      object.verdictRegion = "ME";
+    } else if (object.siteLocale == "ar-ae") {
+      object.verdictRegion = "ME";
+    } else if (object.siteLocale == "ja-jp") {
+      object.verdictRegion = "JP";
+    } else if (object.siteLocale == "en-in") {
+      object.verdictRegion = "IN";
+    } else if (object.siteLocale == "en-za") {
+      object.verdictRegion = "ZA";
+    } else if (object.siteLocale == "zh-cn") {
+      object.verdictRegion = "CN";
+    } else if (object.siteLocale == "tr-tr") {
+      object.verdictRegion = "TR";
+    } else if (object.siteLocale == "es-mx") {
+      object.verdictRegion = "LA";
+    } else if (object.siteLocale == "sv-se") {
+      object.verdictRegion = "SE";
+    } else if (object.siteLocale == "da-dk") {
+      object.verdictRegion = "DK";
+    } else if (object.siteLocale == "nb-no") {
+      object.verdictRegion = "NO";
+    } else if (object.siteLocale == "pl-pl") {
+      object.verdictRegion = "PL";
+    } else if (typeof object.siteLocale == "string") {
+      object.verdictRegion = object.siteLocale.split("-")[0];
+    } else {
+      object.verdictRegion = "[NULL]";
+    }
+    object.verdictRegion = object.verdictRegion || "[NULL]";
+    object.verdictChannel = kaspersky.verdictChannel || "[NULL]";
+    // if (object.verdictChannel != 'Online' && object.verdictChannel != 'Retail') object.verdictChannel = '[NULL]';
+    object.verdictPartner =
+      kaspersky.verdictPartner || kaspersky.verdictPartnerId || "[NULL]";
+    // lrc fallback verdict case
+    if (
+      typeof kaspersky.verdictLicenseProduct == "string" &&
+      kaspersky.verdictLicenseProduct.toLowerCase().indexOf("fallback") !== -1
+    ) {
+      object.verdictLicenseProduct = "FALLBACK";
+    } else {
+      object.verdictLicenseProduct =
+        kaspersky.verdictLicenseProduct.split("_")[0] || "[NULL]";
+    }
+    object.verdictDevices = kaspersky.verdictDevices || "[NULL]";
+    object.verdictTerm =
+      kaspersky.verdictTerm === 0 ? 0 : kaspersky.verdictTerm || "[NULL]";
+    object.verdictSourceCase =
+      decodeURIComponent(omGetQueryParam("uni") || "") == ""
+        ? "REGULAR"
+        : "UNINSTALL";
+    object.verdictDaysExpired = kaspersky.verdictDaysExpired || "[NULL]";
+    if (kaspersky.verdictDaysExpired <= 0) {
+      object.verdictLicenseStatus = "ACTIVE";
+    } else {
+      object.verdictLicenseStatus = "EXPIRED";
+    }
+    object.verdictLicenseStatus =
+      kaspersky.verdictLicenseStatus || object.verdictLicenseStatus;
+    object.verdict = (
+      object.verdictRegion +
+      "_" +
+      object.verdictSite +
+      "_" +
+      object.verdictPartner +
+      "_" +
+      object.verdictChannel +
+      "_" +
+      object.verdictLicenseProduct +
+      "_" +
+      object.verdictDevices +
+      "_" +
+      object.verdictTerm +
+      "_" +
+      object.verdictLicenseStatus +
+      "_" +
+      object.verdictSourceCase +
+      "_" +
+      object.verdictDaysExpired +
+      "_" +
+      object.verdictLicenseType +
+      "_" +
+      object.verdictPartNumber
+    ).toUpperCase();
+  }
+
+  // Other Legacy & Hotfixes
+
+  object.eVar37 = window.kaspersky_testid || kaspersky.eVar37 || "";
+
+  if (prmOm.pn == "pp" || prmOm.pn == "ap") {
+    object.siteRegion = object.siteRegion || "[NULL]";
+  }
+
+  return object;
+}
+
+function omSetOmnitureParameters(tmpOm, instanceType, tmpContext) {
+  // sng.linkTrackVars = '' // HOTFIX
+
+  // if (tmpContext._isProxying)
+  //   tmpOm.debugTrace = 'sng.t Proxied > ' + tmpOm.debugTrace // HOTFIX Proxying
+
+  tmpOm.currencyCode = tmpContext.currencyCode;
+
+  tmpOm.pageNameReal = omGetPageNameFromPath();
+  // HOTFIX
+  if (prmOm.pn == "dr" || prmOm.pn == "av" || prmOm.pn == "nw") {
+    if (
+      kaspersky.ipp == 1 ||
+      kaspersky.sectiontype == "IPP" ||
+      kaspersky.sectionType == "IPP" ||
+      kaspersky.sectiontype == "ipp" ||
+      kaspersky.sectionType == "ipp"
+    ) {
+      tmpOm.pageNameReal = "IPP > " + tmpOm.pageNameReal;
+    } else {
+      if (
+        (prmOm.pn == "dr" &&
+          kaspersky.account != "kasper" &&
+          kaspersky.account != "kasperin") ||
+        prmOm.pn == "av"
+      )
+        tmpOm.pageNameReal = "Shopping Cart > " + tmpOm.pageNameReal;
+    }
+    if (tmpOm.pageNameReal == "ThreePgCheckoutAddressPaymentInfoPage")
+      tmpOm.pageNameReal = "Shopping Cart > Billing Details";
+    if (kaspersky.sectiontype && kaspersky.sectiontype == "marketplace") {
+      tmpOm.pageNameReal = "Private Store > " + tmpOm.pageNameReal;
+    }
+  }
+  tmpOm.pageNameReal = tmpOm.pageNameReal.replace(
+    "Shopping Cart > Shopping Cart > ",
+    "Shopping Cart > "
+  );
+  tmpOm.pageNameReal = tmpOm.pageNameReal.replace(
+    "Shopping Cart > IPP > ",
+    "IPP > "
+  );
+
+  // /HOTFIX
+  if (
+    (tmpOm.pageNameReal.indexOf("Error") != -1 &&
+      tmpOm.pageNameReal.indexOf("404") != -1) ||
+    tmpContext.pageType == "errorPage" ||
+    tmpContext.errorCode == 404
+  ) {
+    tmpOm.pageName = "";
+    tmpOm.pageType = "errorPage";
+    tmpOm.pageNameReal =
+      tmpOm.pageNameReal != "[NULL]" ? tmpOm.pageNameReal : "Error Pages > 404";
+  } else if (tmpContext.errorCode) {
+    tmpOm.pageNameReal = "Error Pages > " + tmpContext.errorCode;
+  } else {
+    tmpOm.pageName = tmpOm.pageNameReal;
+  }
+  tmpOm.pageNameArray = tmpOm.pageNameReal.split(" > ");
+  tmpOm.channel = tmpOm.pageNameArray[0];
+
+  tmpOm.pageURL = document.location.href;
+  if (/o|e|d/.test(instanceType)) {
+    // Current instance is sng.tl
+    if (tmpOm.isSalePage) tmpOm.eVar59 = tmpOm.pageNameReal;
+    tmpOm.instanceType = instanceType;
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'sng.tl', ' > ', 0)
+  } else if (instanceType == "p") {
+    // Current instance is sng.t or Click Map (not in use)
+    tmpOm.products = tmpContext.products || "";
+    if (tmpOm.pageURL.toLowerCase() != prmOm.prevUrl) {
+      tmpOm.referrer =
+        prmOm.prevUrl || tmpContext.referrer || document.referrer;
+      prmOm.prevUrl = tmpOm.pageURL.toLowerCase();
+    } else {
+      tmpOm.referrer = tmpContext.referrer || document.referrer;
+    }
+    tmpOm.campaign = tmpContext.campaign;
+    tmpOm.prop5 = tmpContext.searchQuery;
+    tmpOm.prop6 = tmpContext.searchTotalResults;
+    if (tmpContext.isLrcOrAtt && tmpContext.verdictSite == "LRC") {
+      tmpOm.prop14 = tmpContext.verdict;
+      tmpOm.prop15 = tmpContext.serialNumber;
+      tmpOm.prop16 = 'D=c14+": "+c15';
+    }
+    if (tmpOm.campaign) tmpOm.prop17 = "D=v0";
+    if (tmpContext.isLrcOrAtt && tmpContext.verdictSite == "ATT") {
+      tmpOm.prop55 = tmpContext.verdict;
+      tmpOm.prop61 = tmpContext.serialNumber;
+    }
+    tmpOm.eVar4 = omGetQueryParam("icid");
+    if (tmpOm.prop5) tmpOm.eVar5 = "D=c5";
+    tmpOm.eVar8 = omGetQueryParam("bid") || "";
+    if (tmpContext.isAffiliate) {
+      if (tmpContext.isTcidCampaign) {
+        tmpOm.eVar13 = "D=v0";
+      } else {
+        tmpOm.eVar13 = '{"af":' + tmpContext.affiliateName + "}";
+        if (tmpContext.pid)
+          tmpOm.eVar13 = tmpOm.eVar13 + '{"pid":' + tmpContext.pid + "}";
+        if (tmpContext.aid)
+          tmpOm.eVar13 = tmpOm.eVar13 + '{"aid":' + tmpContext.aid + "}";
+      }
+    }
+    if (tmpContext.isLrcOrAtt && tmpContext.verdictSite == "LRC") {
+      tmpOm.eVar14 = "D=c14";
+      tmpOm.eVar15 = "D=c15";
+      tmpOm.eVar16 = 'D=c14+": "+c15';
+    }
+    if (tmpOm.prop12) tmpOm.eVar18 = "D=c12";
+    if (!tmpOm.gpHasSpage) {
+      tmpOm.eVar23 = decodeURIComponent(
+        (kaspersky["qs"] && kaspersky["qs"]["aclid"]) ||
+          omGetQueryParam("aclid") ||
+          ""
+      );
+      tmpOm.eVar24 = decodeURIComponent(
+        (kaspersky["qs"] && kaspersky["qs"]["acregion"]) ||
+          omGetQueryParam("acregion") ||
+          ""
+      );
+      tmpOm.eVar25 = decodeURIComponent(
+        (kaspersky["qs"] && kaspersky["qs"]["acaid"]) ||
+          omGetQueryParam("acaid") ||
+          ""
+      );
+      tmpOm.eVar26 = decodeURIComponent(
+        (kaspersky["qs"] && kaspersky["qs"]["acipmccid"]) ||
+          omGetQueryParam("acipmccid") ||
+          ""
+      );
+      tmpOm.eVar27 = decodeURIComponent(
+        (kaspersky["qs"] && kaspersky["qs"]["acaiid"]) ||
+          omGetQueryParam("acaiid") ||
+          ""
+      );
+    }
+    tmpOm.eVar35 = omRemoveUrlParameter(
+      omRemoveUrlParameter(
+        omRemoveUrlParameter(
+          omRemoveUrlParameter(decodeURIComponent(tmpOm.referrer), "_ga"),
+          "mkt_tok"
+        ),
+        "em"
+      ),
+      "email"
+    ); // Due to filtering Referrer by internal filters
+    tmpOm.eVar44 = "D=v3";
+    // tmpOm.eVar49
+    // tmpOm.eVar50
+    if (tmpContext.isLrcOrAtt && tmpContext.verdictSite == "ATT") {
+      tmpOm.eVar55 = "D=c55";
+      tmpOm.eVar61 = "D=c61";
+    }
+    tmpOm.eVar64 = tmpContext.hmcTool;
+    if (typeof ClickTaleGetUID == "function") {
+      tmpOm.eVar60 = ClickTaleGetUID();
+    }
+    tmpOm.eVar67 = tmpContext.microStore;
+    if (!tmpOm.gpHasSpage) {
+      tmpOm.eVar69 = decodeURIComponent(
+        (kaspersky["qs"] && kaspersky["qs"]["acmid"]) ||
+          omGetQueryParam("acmid") ||
+          ""
+      );
+      tmpOm.eVar70 = decodeURIComponent(
+        (kaspersky["qs"] && kaspersky["qs"]["acbid"]) ||
+          omGetQueryParam("acbid") ||
+          ""
+      );
+    }
+    tmpOm.eVar71 = "v1:Page View:[NULL]";
+    if (tmpOm.campaign) tmpOm.eVar73 = "D=v0";
+    if (tmpOm.campaign) tmpOm.eVar74 = "D=v0";
+    if (tmpContext.hasUtm)
+      tmpOm.eVar86 =
+        "v1:" +
+        tmpContext.gpUtmSource +
+        ":" +
+        tmpContext.gpUtmMedium +
+        ":" +
+        tmpContext.gpUtmCampaign +
+        ":" +
+        tmpContext.gpUtmTerm +
+        ":" +
+        tmpContext.gpUtmContent;
+    tmpOm.instanceType = instanceType;
+    // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'sng.t', ' > ', 0)
+    tmpOm = omSetInp(tmpOm);
+    tmpOm.eVar117 = omGetQueryParam("leeloo_account_id");
+    tmpOm.eVar118 = omGetQueryParam("act-insttype");
+    tmpOm.eVar119 = omGetQueryParam("tracking-id");
+    tmpOm.eVar120 = omGetQueryParam("sn");
+    tmpOm.eVar123 = omGetQueryParam("ltsid");
+    tmpOm.eVar124 = tmpOm.campaign;
+    tmpOm.eVar126 = tmpOm.campaign;
+    tmpOm.eVar128 = omGetQueryParam("emcSubmissionId");
+
+    // events (at Japan Cart and Product Pages only)
+    // sng.events = tmpContext.events
+    // sng.events = sng.getCartOpen('scOpen')
+    // tmpOm.events = sng.resetGetCartOpen('scOpen')
+    // sng.events = ''
+    // purchaseID
+    if (tmpContext.orderId) {
+      tmpOm.purchaseID = tmpContext.orderId;
+    }
+    if (tmpContext.orderId && tmpContext.omIframeSender != "Omniture") {
+      // Exclude commercial data from iFrame instances due to allocating revenue to each hit so multiplying it
+      tmpOm.eVar2 = tmpContext.paymentMethod;
+      tmpOm.eVar12 = tmpContext.orderId;
+      tmpOm.eVar53 = tmpContext.couponCode;
+      tmpOm.eVar54 = tmpContext.offerId;
+      tmpOm.eVar85 = tmpContext.currencyCode;
+      tmpOm.state = tmpContext.state;
+      tmpOm.zip = tmpContext.zip;
+      // tmpOm.events = sng.apl(tmpOm.events, 'event58', ',', 1)
+    } else if (tmpContext.orderId && tmpContext.omIframeSender == "Omniture") {
+      tmpOm.events = "";
+      tmpOm.eVar2 = "";
+      tmpOm.eVar12 = "";
+      tmpOm.eVar53 = "";
+      tmpOm.eVar54 = "";
+      tmpOm.eVar85 = "";
+      tmpOm.state = "";
+      tmpOm.zip = "";
+    }
+  } else {
+    tmpOm.instanceType = "[NULL]";
+  }
+
+  tmpOm.server = window.location.hostname;
+  if (tmpContext.cartId) tmpOm.prop1 = tmpContext.cartId;
+  // tmpOm.prop20
+  tmpOm.prop29 =
+    "v1:" + prmOm.sCodeName + ":" + tmpOm.debugTrace + ":" + tmpOm.instanceType;
+  tmpOm.prop30 =
+    "v1:" +
+    prmOm.sCodeVersion +
+    ":" +
+    prmOm.sCodeBuild +
+    ":" +
+    prmOm.platformName +
+    ":" +
+    tmpContext.platformVersion;
+  tmpOm.prop31 = removeHashFromString(
+    omRemoveAllUrlParameters(document.location.href)
+  );
+  tmpOm.prop37 = tmpOm.eVar37 || tmpContext.eVar37;
+  tmpOm.prop47 = prmOm.siteType;
+  if (prmOm.isECommProvider) {
+    tmpOm.prop48 =
+      "v1:" +
+      prmOm.eCommProvider +
+      ":" +
+      tmpContext.account +
+      ":" +
+      tmpContext.themeId;
+  }
+  if (
+    tmpOm.pageNameArray[0] == "Landing Pages" ||
+    (tmpOm.pageNameArray[0] == "Other Pages" &&
+      tmpOm.pageNameArray[1] == "Custom HTML")
+  ) {
+    tmpOm.prop51 = "Landing Pages"; // TODO Hotifx
+  } else {
+    tmpOm.prop51 = prmOm.siteClass;
+  }
+  tmpOm.prop56 = tmpContext.pageLocale;
+  if (prmOm.pn == "pp" || prmOm.pn == "ap" || prmOm.pn == "ea") {
+    tmpOm.prop57 = tmpContext.siteRegion || "[NULL]";
+  } else if (
+    prmOm.pn == "ng" ||
+    prmOm.pn == "bl" ||
+    prmOm.pn == "ms" ||
+    prmOm.pn == "og" ||
+    prmOm.pn == "po" ||
+    prmOm.pn == "mi" ||
+    prmOm.pn == "pc" ||
+    prmOm.pn == "ma" ||
+    prmOm.pn == "kb" ||
+    prmOm.pn == "ot"
+  ) {
+    tmpOm.prop57 = tmpContext.siteLocale;
+  } else if (prmOm.isECommProvider || prmOm.pn == "aw") {
+    tmpOm.prop57 = tmpContext.siteLocale + ":" + tmpContext.account;
+  } else {
+    tmpOm.prop57 = tmpContext.siteLocale || "[NULL]";
+  }
+  tmpOm.prop58 = document.title;
+  if (prmOm.pn == "pp" || prmOm.pn == "ap") tmpOm.prop59 = tmpContext.partnerId;
+  if (prmOm.pn == "dr" && tmpContext.myKasperskyId)
+    tmpOm.prop75 = tmpContext.myKasperskyId;
+  if (tmpContext.cartId) tmpOm.eVar1 = "D=c1";
+  //evar was empty
+  //tmpOm.eVar3 = tmpOm.pageNameReal;
+  tmpOm.eVar9 = removeEmailFromURL();
+  if (tmpOm.prop37) tmpOm.eVar37 = "D=c37";
+  tmpOm.eVar45 = tmpContext.prevInp;
+  tmpOm.eVar47 = "D=c47";
+  if (prmOm.isECommProvider) {
+    tmpOm.eVar48 = "D=c48";
+  }
+  tmpOm.eVar57 = "D=c57";
+  // save locale in global prop
+  prmOm.siteLocale = tmpOm.prop57;
+  // TODO tmpOm.eVar72
+  if ((prmOm.pn != "pp" || prmOm.pn == "ap") && tmpContext.myKasperskyId)
+    tmpOm.eVar75 = "D=c75";
+  tmpOm.eVar77 = tmpOm.customProperties;
+  // tmpOm.eVar78
+  //get visitor ID's
+  // tmpOm.eVar113 = sng.visitor._fields.MCMID || '[NULL]'
+  tmpOm.eVar116 = omGetGoogleAnalyticsClientId() || "[NULL]";
+  //ab test NexWay parameter
+  tmpOm.eVar121 = omGetQueryParam("abtest");
+  tmpOm.eVar3 = omGetQueryParam("os");
+  tmpOm.eVar10 = omGetQueryParam("version");
+  // tmpOm.list2 = tmpOm.eVar7 || tmpContext.productsOnlyString || tmpContext.productName || tmpOm.productName;
+  tmpOm.list2 = removeEmailFromURL().split("&");
+  if (tmpContext.croSegmentStr != "::::")
+    tmpOm.eVar79 = "v1:" + tmpContext.croSegmentStr;
+
+  if (tmpContext.inpev == "inst") {
+    // tmpOm.events = sng.apl(tmpOm.events, 'event26', ',', 1)
+  } else if (tmpContext.inpev == "uninst") {
+    // tmpOm.events = sng.apl(tmpOm.events, 'event27', ',', 1)
+  }
+  // businessType and pageType
+  tmpOm.prop2 = String(kaspersky.pageType || "default").toLowerCase();
+  var businessValues = omGetBusinessType();
+  tmpOm.prop3 = businessValues[0];
+  tmpOm.prop20 = prmOm.errorsLog;
+
+  return tmpOm;
+}
+
+function omChooseCookieDomain() {
+  var domain = document.location.hostname.replace(/^www\./i, "");
+  domain = domain.replace(/^(.*)(\.kaspersky.*)$/i, "$2");
+  if (domain[0] != ".") domain = "." + domain;
+  return domain;
+}
+
+function omGetAbsoluteUrl(url) {
+  var origin = omGetOrigin(url) || "";
+  if (!url) {
+    return "";
+  } else if (url.indexOf(origin) == 0) {
+    return url;
+  } else {
+    if (url[0] != "/") url = "/" + url;
+    return origin + url;
+  }
+}
+
+function omGetBusinessType() {
+  if (kaspersky.products) {
+    // first check products
+    var products = kaspersky.products;
+    if (typeof products == "object" && Array.isArray(products)) {
+      for (i = 0; i < products.length; i++) {
+        if (products[i] && typeof products[i].business != "string") {
+          // new tagging error
+          return ["b2c", "business undefined in product"];
+        } else if (products[i] && products[i].business.toLowerCase() == "b2b") {
+          return ["b2b", "product"];
+        } else if (products[i] && products[i].business.toLowerCase() != "b2c") {
+          return [
+            products[i].business.toLowerCase(),
+            "strange business value in product",
+          ];
+        } else if (typeof products[i] == "undefined") {
+          return ["b2c", "product undefined"];
+        }
+      }
+      return ["b2c", "product"];
+    } else {
+      // old tagging shopping carts
+      return ["b2c", "legacy shopping cart"];
+    }
+  } else if (
+    typeof kaspersky.businessType == "string" &&
+    kaspersky.businessType != ""
+  ) {
+    // then ckeck dataLayer
+    return [kaspersky.businessType.toLowerCase(), "dataLayer"];
+  } else {
+    // finally check url
+    if (
+      window.location.href.indexOf("small-business-security") > -1 ||
+      window.location.href.indexOf("small-to-medium-business-security") > -1 ||
+      window.location.href.indexOf("enterprise-security") > -1 ||
+      window.location.href.indexOf("small-office-security") > -1
+    ) {
+      return ["b2b", "url"];
+    } else {
+      return ["b2c", "url"];
+    }
+  }
+}
+
+function omGetGoogleAnalyticsClientId() {
+  var gaCookie = omReadCookie("_ga");
+  if (gaCookie) {
+    var gaCookieArray = gaCookie.split(".");
+    var clienId = gaCookieArray[2] + "." + gaCookieArray[3];
+    return clienId;
+  } else {
+    return null;
+  }
+}
+
+function omGetHostName(href) {
+  var l = document.createElement("a");
+  l.href = href;
+  return l.hostname || "";
+}
+
+function omGetOrigin(href) {
+  var l = document.createElement("a");
+  l.href = href;
+  return l.origin || "";
+}
+
+function omGetPageNameFromPath() {
+  try {
+    var prefix;
+    var path = document.location.pathname || "/";
+    var siteClass = prmOm.siteClass || "Websites";
+    var pageType = kaspersky.pageType || "";
+    if (pageType && typeof pageType == "string") {
+      prefix = pageType.toLowerCase();
+    } else {
+      prefix = siteClass.toLowerCase();
+    }
+    if (path == "/") {
+      return prefix + " > home";
+    } else {
+      path = path.split(".")[0];
+      if (path.endsWith("/")) {
+        path = path.slice(0, path.length - 1);
+      }
+      if (path.startsWith("/")) {
+        path = path.slice(1);
+      }
+      if (path) {
+        return prefix + " > " + path;
+      } else {
+        return prefix + " > home";
+      }
+    }
+  } catch (err) {
+    prmOm.errorsLog = err.name + ";" + err.message;
+    return document.location.pathname;
+  }
+}
+
+function omGetQueryParam(param, url) {
+  var paramValue = "";
+  var url = url || document.location.href || "";
+  var a = url.split("#")[0] || "";
+  var b = a.split("?")[1] || "";
+  var vars = b.split("&");
+  param = param.toLowerCase();
+  for (var i = 0; i < vars.length; i++) {
+    var pair = vars[i].split("=");
+    if (decodeURIComponent(pair[0]).toLowerCase() == param) {
+      try {
+        return decodeURIComponent(pair[1]);
+      } catch (err) {
+        return pair[1];
+      }
+    }
+  }
+}
+
+function omReadCookie(name) {
+  var nameEQ = name + "=";
+  var ca = document.cookie.split(";");
+  for (var i = 0; i < ca.length; i++) {
+    var c = ca[i];
+    while (c.charAt(0) == " ") c = c.substring(1, c.length);
+    if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+  }
+  return null;
+}
+
+function omRemoveAllUrlParameters(inputURL, inputParam) {
+  var outputURL = inputURL.split("?")[0];
+  if (inputParam === undefined || inputURL.indexOf("?") == -1) {
+    return outputURL;
+  } else {
+    var param,
+      params_arr = [],
+      queryString = inputURL.indexOf("?") !== -1 ? inputURL.split("?")[1] : "";
+    if (queryString !== "") {
+      params_arr = queryString.split("&");
+      for (var i = 0; i < params_arr.length; i++) {
+        param = params_arr[i].split("=")[0];
+        if (param === inputParam) {
+          params_arr.splice(i, 1);
+          i = i - 1;
+        }
+      }
+    }
+    if (params_arr.length) {
+      outputURL += "?" + params_arr.join("&");
+    }
+    return outputURL;
+  }
+}
+
+function omRemoveAllUrlParametersForDownloads(inputURL) {
+  if (omGetHostName(inputURL).search(/data\.kaspersky\.co\.jp/i) != -1) {
+    return omRemoveUrlParameter(inputURL, "_ga");
+  } else {
+    var outputURL = inputURL.split("?")[0];
+    if (inputURL.indexOf("?") == -1) {
+      return outputURL;
+    } else {
+      var param,
+        params_arr = [],
+        queryString = inputURL.split("?")[1];
+      if (queryString !== "") {
+        params_arr = queryString.split("&");
+        for (var i = 0; i < params_arr.length; i++) {
+          param = params_arr[i].split("=")[0];
+          if (
+            param != "file" &&
+            param != "lang" &&
+            param != "track" &&
+            param != "program"
+          ) {
+            params_arr.splice(i, 1);
+            i = i - 1;
+          }
+        }
+      }
+      if (params_arr.length) {
+        outputURL += "?" + params_arr.join("&");
+      }
+      return outputURL;
+    }
+  }
+}
+
+function omRemoveUrlParameter(url, parameter) {
+  if (typeof url == "string" && url != "") {
+    var urlparts = url.split("?");
+    if (urlparts.length >= 2) {
+      var prefix;
+      var pars = urlparts[1].split(/[&;]/g);
+      for (var i = pars.length; i-- > 0; ) {
+        prefix = pars[i].split(/[=;]/g)[0];
+        if (prefix == parameter) {
+          pars.splice(i, 1);
+        }
+      }
+      url = urlparts[0] + (pars.length > 0 ? "?" + pars.join("&") : "");
+      return url;
+    } else {
+      return url;
+    }
+  } else {
+    return "";
+  }
+}
+
+function omRemoveCookie(name) {
+  omSetCookie(name, "", -1);
+}
+
+function omSafeParseJson(json) {
+  var data;
+  try {
+    data = JSON.parse(json);
+    return data;
+  } catch (e) {
+    return json;
+  }
+}
+
+function omSetCookie(name, value, days) {
+  var expires = "";
+  if (days) {
+    var date = new Date();
+    date.setTime(date.getTime() + days * 24 * 60 * 60 * 1000);
+    expires = "; expires=" + date.toGMTString();
+  }
+  document.cookie =
+    name +
+    "=" +
+    value +
+    expires +
+    "; path=/; domain=" +
+    prmOm.cookieDomain +
+    ";";
+}
+
+function omSetInp(tmpOm) {
+  var inp,
+    inp_arr,
+    inp_err = 0;
+  if ((inp = omGetQueryParam("inpkss"))) {
+    inp = inp.replace("%3A", ":");
+    inp = inp.replace("%3a", ":"); // fix for encoded colon
+    inp_arr = inp.split(":");
+    if (inp_arr.length == 8) {
+      //build
+      if (inp_arr[0].length > 0 && inp_arr[1] && inp_arr[2] && inp_arr[3]) {
+        tmpOm.eVar28 =
+          inp_arr[0] + ":" + inp_arr[1] + ":" + inp_arr[2] + ":" + inp_arr[3];
+      } else {
+        inp_err = 1;
+      }
+      //scenario
+      if (inp_arr[4] && inp_arr[5] && inp_arr[6]) {
+        tmpOm.eVar46 = inp_arr[4] + ":" + inp_arr[5] + ":" + inp_arr[6];
+      } else {
+        inp_err = 1;
+      }
+      //item
+      if (inp_arr[7]) {
+        tmpOm.eVar31 = inp_arr[7];
+      }
+    } else {
+      inp_err = 1;
+    }
+    if (inp_err) {
+      tmpOm.prop20 = "[ERROR] inpkss = " + inp;
+    }
+  } else if ((inp = omGetQueryParam("inp"))) {
+    inp = inp.replace("%3A", ":"); // Fix
+    inp = inp.replace("%3a", ":"); // Fix
+    inp = inp.replace(":0:0:0:0::", ":0:0:0:0:0:"); // Fix for v2014
+    if (inp.substring(inp.length - 3) == "cwd") {
+      // Fix for cwd
+      inp = inp.replace("::", ":0:");
+    }
+    inp_arr = inp.split(":");
+    if (
+      inp_arr.length == 10 ||
+      (inp_arr.length == 9 && inp.substring(inp.length - 1) == ":")
+    ) {
+      //b
+      if (inp_arr[0].length > 0 && inp_arr[1] && inp_arr[2] && inp_arr[3]) {
+        tmpOm.eVar28 =
+          inp_arr[0] + ":" + inp_arr[1] + ":" + inp_arr[2] + ":" + inp_arr[3];
+      } else {
+        inp_err = "b";
+      }
+      //l
+      if (
+        inp_arr[4].length > 0 &&
+        inp_arr[5].length > 0 &&
+        inp_arr[6].length > 0 &&
+        inp_arr[7].length > 0 &&
+        inp_arr[8].length > 0
+      ) {
+        tmpOm.eVar32 =
+          inp_arr[4] +
+          ":" +
+          inp_arr[5] +
+          ":" +
+          inp_arr[6] +
+          ":" +
+          inp_arr[7] +
+          ":" +
+          inp_arr[8];
+      } else {
+        inp_err = "l";
+      }
+      //i
+      if (inp_arr[9]) {
+        tmpOm.eVar31 = inp_arr[9].replace(/\([^()]+\)/g, "()");
+      }
+    } else {
+      inp_err = 1;
+    }
+    if (inp_err) {
+      tmpOm.prop20 =
+        "[ERROR] inp = " + inp + (inp_err == 1 ? "" : " | " + inp_err);
+    }
+  }
+  return tmpOm;
+}
+
+function removeHashFromString(str) {
+  str = str.split("#")[0];
+  return str;
+}
+
+// GTM connection functions
+function omPushEventToDataLayer(eventName, eventObj) {
+  console.log("omPushEventToDataLayer", eventName);
+
+  window.dataLayer = window.dataLayer || [];
+  var eventObj = eventObj || {};
+  eventObj.event = eventName || "";
+  window.dataLayer.push(eventObj);
+}
+
+function omCreateEventParamsObj(
+  eventCategory,
+  eventAction,
+  eventLabel,
+  nonInter
+) {
+  eventParams = {};
+  eventParams.eventCategory = eventCategory;
+  eventParams.eventAction = eventAction;
+  eventParams.eventLabel = eventLabel;
+  eventParams.nonInter = nonInter || false;
+  return eventParams;
+}
+
+function omPushTrackingObjectToDataLayer(eventName, tmpOm) {
+  console.log("omPushTrackingObjectToDataLayer", eventName);
+
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: eventName, tmpOm: tmpOm });
+}
+
+function omPrepareProductsString(sku) {
+  if (!sku) return;
+  var skuArray = sku.split(",");
+  var productsArray = [];
+  var qty;
+  var productsItem;
+  for (var i = 0; i < skuArray.length; i++) {
+    qty = "1";
+    productsItem = ";" + skuArray[i] + ";" + qty;
+    productsArray.push(productsItem);
+  }
+  return productsArray.join(",");
+}
+
+/* Handlers */
+
+if (window.addEventListener) {
+  // Auto Tracking Page View On Load
+  window.addEventListener(
+    "load",
+    function (e) {
+      prmOm.isWindowLoaded = true;
+      if (prmOm.siteType != "IFrame") {
+        prmOm.isTrackPageViewCalled = true;
+        if (
+          document.location.href.toLowerCase().indexOf("/renewal-center/") !=
+            -1 &&
+          omGetQueryParam("serial")
+        ) {
+          setTimeout(trackPageViewOnLoad, 1000);
+        } else {
+          setTimeout(trackPageViewOnLoad, 300);
+        }
+      }
+    },
+    true
+  );
+  window.addEventListener(
+    "click",
+    function (e) {
+      omHandleClick(e, "click");
+    },
+    true
+  );
+  window.addEventListener(
+    "message",
+    function (e) {
+      omHandleMessage(e);
+    },
+    true
+  );
+} else if (window.attachEvent) {
+  // Auto Tracking Page View On Load
+  window.attachEvent("onload", function (e) {
+    prmOm.isWindowLoaded = true;
+    if (prmOm.siteType != "IFrame") {
+      prmOm.isTrackPageViewCalled = true;
+      if (
+        document.location.href.toLowerCase().indexOf("/renewal-center/") !=
+          -1 &&
+        omGetQueryParam("serial")
+      ) {
+        setTimeout(trackPageViewOnLoad, 1000);
+      } else {
+        setTimeout(trackPageViewOnLoad, 300);
+      }
+    }
+  });
+  window.attachEvent("onclick", function (e) {
+    omHandleClick(e, "click");
+  });
+  window.attachEvent("onmessage", function (e) {
+    omHandleMessage(e);
+  });
+}
+
+function omHandleClick(e, clickType) {
+  var tmpOm = {};
+  var objEvent = e || event || window.event;
+  var target = objEvent.target || objEvent.srcElement;
+  var elementNode;
+  var saleButtonUrl;
+  var saleButtonName;
+  var saleButtonDetected = false;
+  var ctaHref;
+  var ctaName;
+  var ctaDetected = false;
+  var download = {
+    detected: false,
+  };
+  var exitDetected = false;
+  var exitHref;
+  var exitHost;
+  var mailSendDetected = false;
+  var phoneCallDetected = false;
+  var bubbling;
+  if (target.nodeName == "HTML") {
+    bubbling = false;
+  } else {
+    bubbling = true;
+  }
+  while (bubbling && target) {
+    if (saleButtonDetected == false) {
+      saleButtonUrl = omGetAbsoluteUrl(
+        target.getAttribute("data-omniture-buy-url") || target.href || ""
+      );
+      saleButtonName =
+        target.getAttribute("data-omniture-sale-button-type") || "";
+      if (
+        saleButtonName ||
+        (saleButtonUrl && saleButtonUrl.search(prmOm.saleButtonRegexp) != -1)
+      ) {
+        saleButtonDetected = true;
+        tmpOm.dataOmnitureProductName =
+          target.getAttribute("data-omniture-product-name") || "";
+        // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'omHandleClick', ' > ', 0)
+        tmpOm.isSalePage = true;
+        trackSaleButton(saleButtonUrl, saleButtonName, clickType, tmpOm);
+      }
+    }
+    if (download.detected == false) {
+      elementNode = target.shadowRoot
+        ? target.shadowRoot.querySelector(
+            "a[data-omniture-download-button-type]"
+          )
+        : target;
+      if (elementNode) {
+        download.url = omGetAbsoluteUrl(
+          elementNode.getAttribute("data-omniture-download-url") ||
+            elementNode.href ||
+            ""
+        );
+        download.host = omGetHostName(download.url);
+        if (
+          download.url &&
+          download.host &&
+          (clickType == "contextmenu" || !target.shadowRoot) &&
+          (download.host.search(prmOm.downloadRegexp) != -1 ||
+            download.url.search(prmOm.downloadHrefRegexp) != -1)
+        ) {
+          if (document.location.hostname.search(prmOm.webdevSites) == -1) {
+            download.detected = true;
+            download.buttonType =
+              elementNode.getAttribute("data-omniture-download-button-type") ||
+              "";
+            // tmpOm.debugTrace = sng.apl(
+            //   tmpOm.debugTrace,
+            //   'omHandleClick',
+            //   ' > ',
+            //   0
+            // )
+            tmpOm.prop20 = target.shadowRoot
+              ? "Is Shadow Root"
+              : "Is Not Shadow Root";
+            trackDownload(
+              download.url || download.shadowUrl,
+              download.buttonType,
+              clickType,
+              tmpOm
+            );
+          }
+        }
+      }
+    }
+    if (ctaDetected == false) {
+      elementNode = target.shadowRoot
+        ? target.shadowRoot &&
+          target.shadowRoot.querySelector("a[data-omniture-cta-name]")
+        : target;
+      if (elementNode) {
+        ctaName = elementNode.getAttribute("data-omniture-cta-name");
+        if (ctaName) {
+          ctaDetected = true;
+          ctaHref = target.getAttribute("href");
+          // tmpOm.debugTrace = sng.apl(
+          //   tmpOm.debugTrace,
+          //   'omHandleClick',
+          //   ' > ',
+          //   0
+          // )
+          trackCta(ctaHref, ctaName, clickType, tmpOm);
+        }
+      }
+    }
+    if (exitDetected == false) {
+      elementNode = target.shadowRoot
+        ? target.shadowRoot &&
+          target.shadowRoot.querySelector('a[href][class="button"]')
+        : target;
+      if (elementNode) {
+        exitHref = elementNode.getAttribute("href");
+        exitHost = elementNode.hostname;
+        if (
+          exitHref &&
+          exitHost &&
+          exitHost.search(prmOm.siteRegexp) == -1 &&
+          exitHref.search(/^http.*/) == 0
+        ) {
+          exitDetected = true;
+          tmpOm.dataOmnitureProductName =
+            elementNode.getAttribute("data-omniture-product-name") || "";
+          // tmpOm.debugTrace = sng.apl(
+          //   tmpOm.debugTrace,
+          //   'omHandleClick',
+          //   ' > ',
+          //   0
+          // )
+          trackExit(exitHref, clickType, tmpOm);
+        }
+      }
+    }
+    if (mailSendDetected == false) {
+      var mailHref = target.href || "";
+      if (mailHref.match(/^mailto\:/i)) {
+        mailSendDetected = true;
+        var eventParams = omCreateEventParamsObj("email", "click", mailHref);
+        omPushEventToDataLayer("email_click", eventParams);
+      }
+    }
+    if (phoneCallDetected == false) {
+      var phoneHref = target.href || "";
+      if (phoneHref.match(/^tel\:/i)) {
+        phoneCallDetected = true;
+        var eventParams = omCreateEventParamsObj(
+          "telephone",
+          "click",
+          phoneHref
+        );
+        omPushEventToDataLayer("phone_click", eventParams);
+      }
+    }
+    if (target.nodeName == "A") {
+      bubbling = false;
+    } else if (target != document.body && target != document) {
+      target = target.parentNode;
+    } else {
+      bubbling = false;
+    }
+  }
+}
+
+function omHandleMessage(e) {
+  var omMessage = e.data || "";
+  var omOrigin = e.origin || "";
+  var tmpOm = {};
+  // tmpOm.debugTrace = sng.apl(
+  //   tmpOm.debugTrace,
+  //   omMessage.debugTrace || '[NULL]',
+  //   ' > ',
+  //   0
+  // )
+  // tmpOm.debugTrace = sng.apl(tmpOm.debugTrace, 'omHandleMessage', ' > ', 0)
+  if (typeof e.data == "string") {
+    if (typeof JSON == "object" && typeof JSON.stringify == "function") {
+      omMessage = omSafeParseJson(e.data);
+    }
+  }
+  if (omMessage.sender == "Omniture" && omMessage.eventKey != "") {
+    if (omMessage.eventKey == "trackCta") {
+      trackCta(
+        omMessage.ctaHref,
+        omMessage.ctaName,
+        omMessage.clickType,
+        tmpOm,
+        omMessage
+      );
+    } else if (omMessage.eventKey == "trackDownload") {
+      trackDownload(
+        omMessage.downloadHref,
+        omMessage.downloadType,
+        omMessage.clickType,
+        tmpOm,
+        omMessage
+      );
+    } else if (omMessage.eventKey == "exitHref") {
+      trackExit(omMessage.exitHref, omMessage.clickType, tmpOm, omMessage);
+    } else if (omMessage.eventKey == "trackPageView") {
+      //tracking for KSOS purchasing flow only
+      //why is trackPageView in use instead of trackEvent?
+      //trackPageView(kaspersky.pageName + ' > ' + omMessage.trackPageViewPageName, tmpOm, omMessage);
+      trackEvent(
+        "KSOS Flow > " + omMessage.trackPageViewPageName,
+        null,
+        tmpOm,
+        omMessage
+      );
+    } else if (omMessage.eventKey == "trackRegistration") {
+      trackRegistration(omMessage.type, tmpOm, omMessage);
+    } else if (omMessage.eventKey == "trackSignIn") {
+      trackSignIn(omMessage.type, tmpOm, omMessage);
+    }
+  } else if (
+    omMessage == "formSubmitted" &&
+    omOrigin == "https://kaspersky-mkt-prod1-m.adobe-campaign.com"
+  ) {
+    trackEvent("Adobe Campaign form submitted", null, tmpOm);
+  }
+}
+
+// var sng = s_gi(prmOm.account)
+
+if (
+  "pn" != "Avangate" &&
+  typeof s != "object" &&
+  window.location.href.indexOf("kaspersky.com.au") == -1
+)
+  // var s = sng
+
+  // visitor
+  var visitorConfigObj = {};
+
+visitorConfigObj.trackingServer = prmOm.trackingServer;
+visitorConfigObj.trackingServerSecure = prmOm.trackingServerSecure;
+visitorConfigObj.cookieDomain = prmOm.cookieDomain;
+visitorConfigObj.overwriteCrossDomainMCIDAndAID = true;
+// sng.cookieDomainPeriods = prmOm.cookieDomainPeriods
+// sng.visitor = Visitor.getInstance(
+//   '983502BE532960BE0A490D4C@AdobeOrg',
+//   visitorConfigObj
+// )
+// other settings
+// sng.charSet = prmOm.pageCharset
+// sng.trackInlineStats = false
+// sng.linkLeaveQueryString = true
+// sng.trackDownloadLinks = false
+// sng.trackExternalLinks = false
+// sng.linkInternalFilters = ''
+// sng.linkTrackVars = ''
+// sng.linkTrackEvents = ''
+// sng.useForcedLinkTracking = true
+// sng.forcedLinkTrackingTimeout = 250
+// sng.visitorNamespace = 'kaspersky'
+// sng.dc = 122
+// sng.trackingServer = prmOm.trackingServer
+// sng.trackingServerSecure = prmOm.trackingServerSecure
+// sng.usePlugins = true
+
+/*
+ * Plugin: getQueryParam 2.3
+ */
+// sng.getQueryParam = new Function(
+//   'p',
+//   'd',
+//   'u',
+//   '' +
+//     "var s=this,v='',i,t;d=d?d:'';u=u?u:(s.pageURL?s.pageURL:s.wd.locati" +
+//     "on);if(u=='f')u=s.gtfs().location;while(p){i=p.indexOf(',');i=i<0?p" +
+//     ".length:i;t=s.p_gpv(p.substring(0,i),u+'');if(t){t=t.indexOf('#')>-" +
+//     "1?t.substring(0,t.indexOf('#')):t;}if(t)v+=v?d+t:t;p=p.substring(i=" +
+//     '=p.length?i:i+1)}return v'
+// )
+// sng.p_gpv = new Function(
+//   'k',
+//   'u',
+//   '' +
+//     "var s=this,v='',i=u.indexOf('?'),q;if(k&&i>-1){q=u.substring(i+1);v" +
+//     "=s.pt(q,'&','p_gvf',k)}return v"
+// )
+// sng.p_gvf = new Function(
+//   't',
+//   'k',
+//   '' +
+//     "if(t){var s=this,i=t.indexOf('='),p=i<0?t:t.substring(0,i),v=i<0?'T" +
+//     "rue':t.substring(i+1);if(p.toLowerCase()==k.toLowerCase())return s." +
+//     "epa(v)}return ''"
+// )
+
+/*
+ * Plugin Utility: apl v1.1
+ */
+// sng.apl = new Function(
+//   'L',
+//   'v',
+//   'd',
+//   'u',
+//   '' +
+//     "var s=this,m=0;if(!L)L='';if(u){var i,n,a=s.split(L,d);for(i=0;i<a." +
+//     'length;i++){n=a[i];m=m||(u==1?(n==v):(n.toLowerCase()==v.toLowerCas' +
+//     'e()));}}if(!m)L=L?L+d+v:v;return L'
+// )
+
+/*
+ * Utility Function: split v1.5 - split a string (JS 1.0 compatible)
+ */
+// sng.split = new Function(
+//   'l',
+//   'd',
+//   '' +
+//     'var i,x=0,a=new Array;while(l){i=l.indexOf(d);i=i>-1?i:l.length;a[x' +
+//     '++]=l.substring(0,i);l=l.substring(i+d.length);}return a'
+// )
+
+/*
+ * Utility Function: join
+ */
+// sng.join = new Function(
+//   'v',
+//   'p',
+//   '' +
+//     "var s = this;var f,b,d,w;if(p){f=p.front?p.front:'';b=p.back?p.back" +
+//     ":'';d=p.delim?p.delim:'';w=p.wrap?p.wrap:'';}var str='';for(var x=0" +
+//     ";x<v.length;x++){if(typeof(v[x])=='object' )str+=s.join( v[x],p);el" +
+//     'se str+=w+v[x]+w;if(x<v.length-1)str+=d;}return f+str+b;'
+// )
+
+/*
+ * Plugin Utility: Replace v1.0
+ */
+// sng.repl = new Function(
+//   'x',
+//   'o',
+//   'n',
+//   '' +
+//     'var i=x.indexOf(o),l=n.length;while(x&&i>=0){x=x.substring(0,i)+n+x.' +
+//     'substring(i+o.length);i=x.indexOf(o,i+l)}return x'
+// )
+
+/*
+ * Plugins: getCartOpen, resetGetCartOpen, getCheckout
+ */
+// sng.getCartOpen = new Function(
+//   'c',
+//   '' +
+//     "var s=this,t=new Date,e=s.events?s.events:'',i=0;t.setTime(t.getTim" +
+//     "e()+1800000);if(s.Util.cookieRead(c)||e.indexOf('scOpen')>-1){if(!s.Util.cookieWrite(c,1,t))" +
+//     "{s.Util.cookieWrite(c,1,0)}}else{if(e.indexOf('scAdd')>-1){if(s.Util.cookieWrite(c,1,t)){i=1}" +
+//     "else if(s.Util.cookieWrite(c,1,0)){i=1}}}if(i){e=e+',scOpen'}return e"
+// )
+// sng.resetGetCartOpen = new Function(
+//   'c',
+//   '' +
+//     "var s=this,t=new Date,e=s.events?s.events:'';t.setTime(t.getTime()+" +
+//     "10000);if(e.indexOf('purchase')>-1){if(s.Util.cookieRead(c)||e.indexOf('scOpen'" +
+//     ")>-1){if(!s.Util.cookieWrite(c,'',t)){s.Util.cookieWrite(c,'',0);}}}return e"
+// )
+// sng.getCheckout = new Function(
+//   'c',
+//   '' +
+//     "var s=this,t=new Date,e=s.events?s.events:'';t.setTime(t.getTime()+" +
+//     "1800000);if(e.indexOf('scCheckout')>-1){if(s.Util.cookieRead(c)){e=s.repl(s.rep" +
+//     "l(e,'scCheckout',''),',,',',')}if(!s.Util.cookieWrite(c,1,t)){s.Util.cookieWrite(c,1,0)}}t.se" +
+//     "tTime(t.getTime()+10000);if(s.Util.cookieRead(c)&&e.indexOf('purchase')>-1){if(" +
+//     "!s.Util.cookieWrite(c,'',t)){s.Util.cookieWrite(c,'',0);}}return e"
+// )

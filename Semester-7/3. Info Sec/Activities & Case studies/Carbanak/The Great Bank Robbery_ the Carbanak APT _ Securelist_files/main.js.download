@@ -1,0 +1,17 @@
+( function ( $ ) {
+	var lazyLoadInstance = '';
+
+	$( document ).ready( function() {
+		// Init LazyLoad.
+		lazyLoadInstance = new LazyLoad( {
+			// TODO: Remove if FlexSlider "smoothHeight" bug is fixed.
+			callback_load: function(el) {
+				var $slider = $( el ).closest( '.images' );
+
+				if ( $slider && $slider.length && 0 === $slider.height() ) {
+					$slider.css( { 'height': $( el ).height() } );
+				}
+			}
+		} );
+	} );
+}(jQuery));

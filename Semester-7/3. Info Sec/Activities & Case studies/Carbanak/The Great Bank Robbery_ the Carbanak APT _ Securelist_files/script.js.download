@@ -1,0 +1,264 @@
+// post gallery
+jQuery(document).ready(function($) {
+  $('._post .post-gallery').each(function(ind, el) {
+    var $gallery = $(el)
+    var resizeTimer
+
+    // Функция для пересчёта позиций и высоты
+    function updatePositions() {
+      // Пересчёт высоты
+      // var hSlickTrack = $gallery.find('.slick-track').height()
+
+      // if (hSlickTrack) {
+      //   $gallery.find('.slick-slide').height(hSlickTrack)
+      //   $gallery.find('.post-gallery__item').height(hSlickTrack)
+      // }
+
+      // Пересчёт позиций
+      var wGalleryDots = $gallery.find('ul.slick-dots').width()
+      var wGalleryWrapper = $gallery.closest('.post-gallery-wrapper').width()
+
+      if (wGalleryWrapper === 0) return
+
+      var offsetDots = (wGalleryWrapper - wGalleryDots) / 2
+      var offsetArrow = offsetDots - 70
+
+      // Перевод в проценты
+      var offsetDotsPercent = offsetDots / wGalleryWrapper * 100
+      var offsetArrowPercent = offsetArrow / wGalleryWrapper * 100
+
+      $gallery.find('ul.slick-dots').css('left', offsetDotsPercent + '%')
+      $gallery
+        .find('.slick-arrow.slick-next')
+        .css('right', offsetArrowPercent + '%')
+      $gallery
+        .find('.slick-arrow.slick-prev')
+        .css('left', offsetArrowPercent + '%')
+
+      // Очищаем текст стрелок
+      $('button.slick-arrow').html('')
+
+      // высота слайдера
+
+      // var hGalleryCurrent = $gallery.height()
+      var hActiveImage = $gallery.find('.slick-slide.slick-active img').height()
+
+      $gallery.css({
+        
+        height: hActiveImage + 'px'
+      })
+      // $gallery.height(hActiveImage)
+    }
+
+    // Событие инициализации Slick
+    $gallery.on('init', function(event, slick) {
+      updatePositions()
+    })
+
+    // Событие после изменения слайда
+    $gallery.on('afterChange', function() {
+      updatePositions()
+    })
+
+    // Событие ресайза с debounce для оптимизации
+    $(window).on('resize', function() {
+      clearTimeout(resizeTimer)
+      resizeTimer = setTimeout(function() {
+        updatePositions()
+      }, 150)
+    })
+
+    // Инициализация Slick слайдера
+    $gallery.slick({
+      dots: true,
+      infinite: false,
+      speed: 200,
+      fade: true,
+      responsive: [
+        {
+          breakpoint: 768,
+          settings: {
+            fade: false,
+            infinite: true
+          }
+        }
+      ]
+    })
+  })
+
+  // Функция для обновления позиций элементов в оверлее
+  function updateOverlayPositions($wrapper) {
+    if (!$wrapper.length || !$wrapper.hasClass('_overlay_show')) return
+
+    var wGalleryDots = $wrapper.find('ul.slick-dots').width()
+    var wGalleryWrapper = $wrapper.width()
+
+    if (wGalleryWrapper === 0) return
+
+    var offsetDots = (wGalleryWrapper - wGalleryDots) / 2
+    var offsetArrow = offsetDots - 70
+
+    // Перевод в проценты
+    var offsetDotsPercent = offsetDots / wGalleryWrapper * 100
+    var offsetArrowPercent = offsetArrow / wGalleryWrapper * 100
+
+    $wrapper.find('ul.slick-dots').css('left', offsetDotsPercent + '%')
+    $wrapper
+      .find('.slick-arrow.slick-next')
+      .css('right', offsetArrowPercent + '%')
+    $wrapper
+      .find('.slick-arrow.slick-prev')
+      .css('left', offsetArrowPercent + '%')
+
+    // Очищаем текст стрелок
+    $('button.slick-arrow').html('')
+  }
+
+  // Debounce функция для оптимизации
+  function debounce(func, wait) {
+    var timeout
+    return function executedFunction() {
+      var later = function() {
+        clearTimeout(timeout)
+        func()
+      }
+      clearTimeout(timeout)
+      timeout = setTimeout(later, wait)
+    }
+  }
+
+  // Инициализация оверлей слайдера
+  $('._overlay .post-gallery').on('init', function(event, slick) {
+    var $gallery = $(this)
+    var $wrapper = $gallery.closest('.post-gallery-wrapper._overlay')
+
+    updateOverlayPositions($wrapper)
+    $('.c-page-header, .site-top').addClass('overlay_only')
+  })
+
+  // Обновление позиций при ресайзе для активного оверлея
+  var debouncedResize = debounce(function() {
+    var $activeOverlay = $('.post-gallery-wrapper._overlay._overlay_show')
+    if ($activeOverlay.length) {
+      updateOverlayPositions($activeOverlay)
+    }
+  }, 150)
+
+  $(window).on('resize', debouncedResize)
+
+  // Обновление позиций при смене слайда в оверлее
+  $(document).on('afterChange', '._overlay .post-gallery', function(
+    event,
+    slick,
+    currentSlide
+  ) {
+    var $gallery = $(this)
+    var $wrapper = $gallery.closest('.post-gallery-wrapper._overlay')
+    if ($wrapper.hasClass('_overlay_show')) {
+      updateOverlayPositions($wrapper)
+    }
+  })
+
+  // Клик по изображению для открытия оверлея
+  $('.post-gallery._link_file img').on('click', function() {
+    var $img = $(this)
+    var $wrapper = $img.closest('.post-gallery-wrapper')
+    var galleryID = $wrapper.attr('data-id')
+    var $overlayWrapper = $('._overlay-' + galleryID)
+    var $overlayGallery = $overlayWrapper.find('.post-gallery')
+
+    var currentSlideIndex = $img
+      .closest('.slick-slide')
+      .attr('data-slick-index')
+    if (currentSlideIndex === undefined) {
+      currentSlideIndex = 0
+    } else {
+      currentSlideIndex = parseInt(currentSlideIndex)
+    }
+
+    // Инициализируем оверлей слайдер, если ещё не инициализирован
+    if (!$overlayGallery.hasClass('slick-initialized')) {
+      $overlayGallery.slick({
+        dots: true,
+        infinite: false,
+        speed: 200,
+        fade: true,
+        responsive: [
+          {
+            breakpoint: 768,
+            settings: {
+              fade: false,
+              infinite: true
+            }
+          }
+        ]
+      })
+    }
+
+    // Показываем оверлей
+    $overlayWrapper.addClass('_overlay_show')
+
+    // Переходим к нужному слайду
+    $overlayGallery.slick('slickGoTo', currentSlideIndex, true)
+
+    // Обновляем позиции после показа
+    setTimeout(function() {
+      updateOverlayPositions($overlayWrapper)
+    }, 50)
+  })
+
+  // Закрытие оверлея
+  $(document).on('click', '.post-gallery-wrapper._overlay_show', function(e) {
+    var $wrapper = $(this)
+    var $overlayGallery = $wrapper.find('.post-gallery')
+    var galleryID = $wrapper.attr('data-id')
+      ? $wrapper.attr('data-id').replace('_overlay-', '')
+      : ''
+
+    // Закрываем только при клике вне изображения и элементов управления
+    if (!$(e.target).is('img, .slick-arrow, .slick-dots *')) {
+      var currentSlideIndex = $overlayGallery.slick('slickCurrentSlide')
+
+      // Синхронизируем основной слайдер
+      if (galleryID) {
+        $('._post-' + galleryID + ' .post-gallery').slick(
+          'slickGoTo',
+          currentSlideIndex
+        )
+      }
+
+      // Уничтожаем оверлей слайдер
+      if ($overlayGallery.hasClass('slick-initialized')) {
+        $overlayGallery.slick('unslick')
+      }
+
+      // Скрываем оверлей
+      $wrapper.removeClass('_overlay_show')
+
+      // Удаляем классы с хедера
+      var $otherOverlays = $('.post-gallery-wrapper._overlay_show')
+      if (!$otherOverlays.length) {
+        $('.c-page-header, .site-top').removeClass('overlay_only')
+      }
+    }
+  })
+
+  // Дополнительная функция для закрытия оверлея по Escape
+  $(document).on('keydown', function(e) {
+    if (e.key === 'Escape' || e.keyCode === 27) {
+      var $activeOverlay = $('.post-gallery-wrapper._overlay_show')
+      if ($activeOverlay.length) {
+        $activeOverlay.trigger('click')
+      }
+    }
+  })
+
+  // Обновление позиций при загрузке всех изображений в оверлее
+  $(document).on('lazyLoaded', '._overlay .post-gallery', function() {
+    var $gallery = $(this)
+    var $wrapper = $gallery.closest('.post-gallery-wrapper._overlay')
+    if ($wrapper.hasClass('_overlay_show')) {
+      updateOverlayPositions($wrapper)
+    }
+  })
+})

@@ -1,0 +1,246 @@
+document.addEventListener('DOMContentLoaded', function () {
+    // -- article time to read
+
+	const jsReadingTime = document.querySelector('.js-reading-time');
+	if (jsReadingTime) {
+		const jsReadingContent = document.querySelector('.js-reading-content');
+		if (jsReadingContent) {
+			const text = jsReadingContent.textContent;	
+			const wordCount = text.trim() ? text.match(/\S+/g).length : 0;
+			const wpm = 250;
+			let readingTimeInMinutes = 1;
+
+			if (wordCount > wpm) {
+				const readingTime = wordCount / wpm;
+				const readingTimeModulo = readingTime - Math.floor(readingTime);
+
+				if (readingTimeModulo >= 0 && readingTimeModulo < 0.8) {
+					readingTimeInMinutes = Math.floor(readingTime);
+				} else {
+					readingTimeInMinutes = Math.floor(readingTime) + 1;
+				}
+			}
+
+			jsReadingTime.textContent = readingTimeInMinutes;
+		}
+	}
+
+    // -- mobile menu start
+	const backLabel = document.querySelector('ul.mobile-nav')?.dataset.back;
+
+	// open mobile menu
+	document.querySelector('a.menu-toggle')?.addEventListener('click', function (e) {
+		e.preventDefault();
+		this.classList.toggle('open');
+		document.documentElement.classList.toggle('mobile-navigation-opened');
+		document.querySelector('.mobile-menu-wrapper')?.classList.toggle('show');
+	});
+
+	// open sub menu 
+	document.querySelectorAll('ul.mobile-nav li.parent > a').forEach(link => {
+		link.addEventListener('click', function (e) {
+			e.stopImmediatePropagation();
+			e.preventDefault();
+
+			const parentLi = this.parentElement;
+			const parentTitle = parentLi.getAttribute('data-parent');
+			const parentIcon = parentLi.getAttribute('data-icon');
+			const subMenu = this.nextElementSibling;
+
+			if (!subMenu.classList.contains('generated') && parentTitle !== null) {
+				const iconClasses = parentIcon ? parentIcon.split(' ') : [];
+				const hasNoIcon = iconClasses.includes('no-icon');
+				const hasIconClass = parentIcon ? ' has-icon' : '';
+
+				let html = `<li class="back"><a href="#">${backLabel}</a></li>`;
+				if (parentTitle) {
+					if (hasNoIcon) {
+						html += `<li class="title"><span>${parentTitle}</span></li>`;
+					} else {
+						html += `<li class="title${hasIconClass}"><span><i class="${parentIcon}"></i>${parentTitle}</span></li>`;
+					}
+				}
+
+				subMenu.insertAdjacentHTML('afterbegin', html);
+			}
+
+			subMenu.classList.add('show', 'generated');
+			const closestSubMenu = parentLi.closest('ul.submenu');
+			if (closestSubMenu) {
+				closestSubMenu.classList.add('push-back');
+			}
+		});
+	});
+
+	// close sub menu 
+	document.body.addEventListener('click', function (e) {
+		const backLink = e.target.closest('li.back > a');
+		if (!backLink) return;
+
+		e.preventDefault();
+		const submenu = backLink.closest('ul.submenu');
+		submenu.classList.remove('show');
+		submenu.classList.remove('push-back');
+	});
+	// -- mobile menu end 
+
+	// Проставляет аттрибут data-element-id="inpost-banner" баннерам внутри поста
+	function addIdToBannersByLocation() {
+		let processed = false;
+		
+		const images = document.querySelectorAll('.js-article-body .kasbanner-banner img');
+
+		for (let img of images) {
+			if (!img.hasAttribute('data-element-id')) {
+				img.setAttribute('data-element-id', 'inpost-banner');
+				processed = true;
+			}
+		}
+
+		return processed;
+	}
+
+	function waitForBanners() {
+		const observer = new MutationObserver((mutations) => {
+			const hasBannerImg = mutations.some(m =>
+				[...m.addedNodes].some(n =>
+					n.nodeType === 1 && (
+						n.matches?.('.kasbanner-banner img') ||        
+						n.querySelector?.('.kasbanner-banner img')     
+					)
+				)
+			);
+
+			if (hasBannerImg) {
+				addIdToBannersByLocation();
+			}
+		});
+
+		observer.observe(document.body, { childList: true, subtree: true });
+
+		return observer;
+	}
+
+	function init() {
+		addIdToBannersByLocation();
+		waitForBanners();
+
+		const interval = setInterval(addIdToBannersByLocation, 2000);
+		setTimeout(() => clearInterval(interval), 30000);
+	}
+
+	init();
+
+});
+
+jQuery(document).ready(function($) {
+
+	function buildNestedOlNumbers() {
+
+    function toRoman(num) {
+        var map = [
+            { v: 1000, s: 'M' },
+            { v: 900,  s: 'CM' },
+            { v: 500,  s: 'D' },
+            { v: 400,  s: 'CD' },
+            { v: 100,  s: 'C' },
+            { v: 90,   s: 'XC' },
+            { v: 50,   s: 'L' },
+            { v: 40,   s: 'XL' },
+            { v: 10,   s: 'X' },
+            { v: 9,    s: 'IX' },
+            { v: 5,    s: 'V' },
+            { v: 4,    s: 'IV' },
+            { v: 1,    s: 'I' }
+        ];
+
+        var result = '';
+        map.forEach(function (item) {
+            while (num >= item.v) {
+                result += item.s;
+                num -= item.v;
+            }
+        });
+        return result;
+    }
+
+    function getLabel(index, type) {
+        var n = index + 1;
+
+        switch (type) {
+            case 'A': return String.fromCharCode(65 + index);
+            case 'a': return String.fromCharCode(97 + index);
+            case 'I': return toRoman(n);
+            case 'i': return toRoman(n).toLowerCase();
+            default:  return n.toString(); // type="1"
+        }
+    }
+
+    function getStartIndex($ol) {
+        var start = parseInt($ol.attr('start'), 10);
+        return isNaN(start) ? 0 : start - 1;
+    }
+
+    function processOl($ol, level, type, startIndex, prefix) {
+
+        $ol.children('li').each(function (i) {
+
+            var label = getLabel(startIndex + i, type);
+            var number = (type === '1' && prefix)
+                ? prefix + '.' + label
+                : label;
+
+            var $li = $(this);
+
+            // удалить старый маркер
+            $li.children('.marker_ol_item').remove();
+
+            // вставить номер
+            $li.prepend('<span class="marker_ol_item">' + number + '</span> ');
+
+            var $childOl = $li.children('ol');
+
+            // классы только для первого уровня
+            if (level === 1) {
+                $ol.addClass('ol_list');
+                if ($childOl.length) {
+                    $ol.addClass('ol_has_sub_list');
+                }
+            }
+
+            if ($childOl.length) {
+                processOl(
+                    $childOl,
+                    level + 1,
+                    type,
+                    0,
+                    type === '1' ? number : ''
+                );
+            }
+        });
+    }
+
+    // только корневые OL
+    $('.c-wysiwyg ol').each(function () {
+        var $ol = $(this);
+        if (!$ol.parent().is('li')) {
+
+            var type = $ol.attr('type') || '1';
+            var startIndex = getStartIndex($ol);
+
+            processOl($ol, 1, type, startIndex, '');
+        }
+    });
+	}
+
+	$(function () {
+			buildNestedOlNumbers();
+	});
+
+	// go to tr-page
+	$('.c-button.c-button_tr').click(function() {
+		const urlTo = $(this).data('url');		
+		location.href = urlTo;
+	});	
+
+});

@@ -1,0 +1,228 @@
+
+@font-face {
+  font-family: 'FontAwesome';
+  font-display: block;
+  src: url("../fonts/fa-solid-900.woff2?v=6.4.2") format("woff2"),
+       url("../fonts/fa-solid-900.ttf?v=6.4.2") format("truetype");
+}
+
+@font-face {
+  font-family: 'FontAwesome';
+  font-display: block;
+  src: url("../fonts/fa-brands-400.woff2?v=6.4.2") format("woff2"),
+       url("../fonts/fa-brands-400.ttf?v=6.4.2") format("truetype");
+}
+
+@font-face {
+  font-family: 'FontAwesome';
+  font-display: block;
+  src: url("../fonts/fa-regular-400.woff2?v=6.4.2") format("woff2"),
+       url("../fonts/fa-regular-400.ttf?v=6.4.2") format("truetype");
+  unicode-range: U+F003,U+F006,U+F014,U+F016-F017,U+F01A-F01B,U+F01D,U+F022,U+F03E,U+F044,U+F046,U+F05C-F05D,U+F06E,U+F070,U+F087-F088,U+F08A,U+F094,U+F096-F097,U+F09D,U+F0A0,U+F0A2,U+F0A4-F0A7,U+F0C5,U+F0C7,U+F0E5-F0E6,U+F0EB,U+F0F6-F0F8,U+F10C,U+F114-F115,U+F118-F11A,U+F11C-F11D,U+F133,U+F147,U+F14E,U+F150-F152,U+F185-F186,U+F18E,U+F190-F192,U+F196,U+F1C1-F1C9,U+F1D9,U+F1DB,U+F1E3,U+F1EA,U+F1F7,U+F1F9,U+F20A,U+F247-F248,U+F24A,U+F24D,U+F255-F25B,U+F25D,U+F271-F274,U+F278,U+F27B,U+F28C,U+F28E,U+F29C,U+F2B5,U+F2B7,U+F2BA,U+F2BC,U+F2BE,U+F2C0-F2C1,U+F2C3,U+F2D0,U+F2D2,U+F2D4,U+F2DC;
+}
+
+@font-face {
+  font-family: 'FontAwesome';
+  font-display: block;
+  src: url("../fonts/fa-v4compatibility.woff2?v=6.4.2") format("woff2"),
+       url("../fonts/fa-v4compatibility.ttf?v=6.4.2") format("truetype");
+  unicode-range: U+F041,U+F047,U+F065-F066,U+F07D-F07E,U+F080,U+F08B,U+F08E,U+F090,U+F09A,U+F0AC,U+F0AE,U+F0B2,U+F0D0,U+F0D6,U+F0E4,U+F0EC,U+F10A-F10B,U+F123,U+F13E,U+F148-F149,U+F14C,U+F156,U+F15E,U+F160-F161,U+F163,U+F175-F178,U+F195,U+F1F8,U+F219,U+F27A;
+}
+
+
+.social-likes__icon {
+top: 0;
+left: .21em;
+font-family: "FontAwesome";
+font-weight: 400;
+font-style: normal;
+speak: none;
+text-transform: none;
+font-size: 1.15em;
+vertical-align: baseline;
+}
+
+.social-likes__widget_comments {
+background: #006D55;
+}
+
+.social-likes__icon_comments:before {
+content: "\f075";
+}
+
+.social-likes__icon_facebook:before {
+content: "\f39e";
+}
+
+.social-likes .social-likes__icon_twitter {
+margin-left: 0;
+}
+.social-likes__icon_twitter:before {
+content: "\e61b";
+}
+
+.social-likes__icon_github:before{
+content:"\f09b";
+}
+
+.social-likes__icon_mailru:before{
+content:"@";
+}
+
+.social-likes__counter.social-likes__counter_twitter {
+	display: none !important;
+}
+
+.social-likes__icon_plusone:before {
+content: "\f0d5";
+}
+
+.social-likes__icon_vkontakte:before {
+content: "\f189";
+}
+
+.social-likes__icon_odnoklassniki:before {
+content: "\f263";
+}
+
+/*Pinterest*/
+.social-likes__icon_pinterest:before {
+content: "\f231";
+}
+
+/* LinkedIn */
+.social-likes__widget_linkedin {
+background: #007bb6;
+}
+.social-likes__icon_linkedin:before {
+content: "\f0e1";
+}
+
+/* Stumbleupon */
+.social-likes__widget_stumbleupon {
+background: #eb4924;
+}
+.social-likes__icon_stumbleupon:before {
+content: "\f1a4";
+}
+
+/* Hacker News */
+.social-likes__widget_hackernews {
+background: #ff6600;
+}
+.social-likes__icon_hackernews:before {
+content: "\f1d4";
+}
+
+/* Reddit */
+.social-likes__widget_reddit {
+background: #007bb6;
+}
+.social-likes__icon_reddit:before {
+content: "\f281";
+}
+
+/* Pocket */
+.social-likes__widget_pocket {
+background: #007bb6;
+}
+.social-likes__icon_pocket:before {
+content: "\f265";
+}
+.social-likes__counter.social-likes__counter_pocket {
+	display: none !important;
+}
+
+/* Mail.ru */
+.social-likes__button_mailru .social-likes__icon {
+font-family: "social-likes";
+}
+
+/* Post Views*/
+.social-likes__widget_views {
+background: #006D55;
+}
+
+.social-likes__icon_views:before {
+content: "\f06e";
+}
+
+/* Meneame */
+/*.social-likes__widget_meneame {
+background: #FF7D12;
+}
+.social-likes__icon_meneame:before {
+background-image: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4NCjwhLS0gR2VuZXJhdG9yOiBBZG9iZSBJbGx1c3RyYXRvciAxNS4wLjAsIFNWRyBFeHBvcnQgUGx1Zy1JbiAuIFNWRyBWZXJzaW9uOiA2LjAwIEJ1aWxkIDApICAtLT4NCjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+DQo8c3ZnIHZlcnNpb249IjEuMSIgaWQ9IkxheWVyXzEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4Ig0KCSB3aWR0aD0iNDJweCIgaGVpZ2h0PSI0MnB4IiB2aWV3Qm94PSIwIDAgNDIgNDIiIGVuYWJsZS1iYWNrZ3JvdW5kPSJuZXcgMCAwIDQyIDQyIiB4bWw6c3BhY2U9InByZXNlcnZlIj4NCjxnPg0KCTxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0yMS4zMDcsMTkuOWMtMC44MDYsMC40OTktMS42MTMsMC43ODMtMi40NjMsMC45NjNjLTEuMjQ1LDAuMjYyLTIuNDk3LDAuMjYyLTMuNzQsMC4wMjINCgkJYy0xLjA3Ni0wLjIwNi0xLjk1OC0wLjc4Ny0yLjY2OS0xLjU5NmMtMS40MS0xLjYwNC0yLjQyNy0zLjQxNC0yLjcyOC01LjU2M2MtMC40MTMtMi45NDIsMC42MTgtNS4zMjcsMi44NzgtNy4xOTcNCgkJYzEuNjE4LTEuMzQyLDMuNTQ0LTEuOTk0LDUuNTg3LTIuMzU2YzMuMjA1LTAuNTY5LDYuMjM4LDAuMDU2LDkuMTcxLDEuMzIzYzEuNTA3LDAuNjUxLDIuOTYyLDEuNDI1LDQuNTE5LDEuOTYzDQoJCWMwLjM0NSwwLjExNywwLjY5LDAuMjI1LDEuMDU0LDAuMjc2YzAuNjUxLDAuMDkxLDEuMTg2LTAuMTMsMS42MTQtMC42MTRjMC41NjMtMC42MzMsMC43NjEtMS4zOTYsMC43NTktMi4yMjcNCgkJYzAuMTU2LTAuMDA5LDAuMTg5LDAuMTEzLDAuMjQxLDAuMjA4YzAuNDc4LDAuODc4LDAuMzQyLDIuMzA5LTAuMzEsMy4wNTZjLTAuNjc5LDAuNzc5LTEuNTgzLDAuOTE3LTIuNTQ0LDAuODA2DQoJCWMtMS4wOTEtMC4xMjYtMi4xMjgtMC40NDMtMy4xMjMtMC45MTdjLTEuODctMC44OTMtMy43NjktMS43MTYtNS44LTIuMTc2Yy0yLjU0My0wLjU3Ny01LjA2OS0wLjQ3NC03LjUzOSwwLjM0NQ0KCQljLTMuNTk1LDEuMTk1LTUuNDg1LDQuNzY5LTQuNTA0LDguNDM0YzAuNTYzLDIuMTE3LDEuNzUyLDMuNzgzLDMuNjExLDQuOTYzYzAuODA0LDAuNTA5LDEuNjksMC42NywyLjYyNywwLjY1Nw0KCQljMC45NDYtMC4wMTUsMS44NjktMC4xOTgsMi43OTMtMC4zNzNDMjAuOTA0LDE5Ljg2NSwyMS4wNTgsMTkuODI2LDIxLjMwNywxOS45eiIvPg0KCTxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0yNS4wODgsMzcuOTM3Yy0wLjE3My0wLjA1OC0wLjQ5NCwwLjEzNC0wLjU0Ni0wLjEwNWMtMC4wNS0wLjIzNSwwLjI4Ni0wLjMxMywwLjQ4Mi0wLjM5Ng0KCQljMS4xOTEtMC40OTUsMi4zOTQtMC45NjksMy41ODctMS40NjRjMC43NDItMC4zMSwxLjQ2Ni0wLjY1OCwyLjEzNC0xLjExM2MwLjIyOS0wLjE1NCwwLjQzOS0wLjMzNCwwLjYyNS0wLjU0DQoJCWMwLjI5NC0wLjMzLDAuMzY2LTAuNjc3LDAuMTkzLTEuMTA3Yy0wLjkwNy0yLjI3MS0xLjkxOS00LjUwMi0yLjcxNS02LjgxOWMtMC42NDItMS44Ny0xLjE0OC0zLjc2My0xLjI4NC01Ljc1DQoJCWMtMC4xNTktMi4zNDQsMC42NTMtNC4xNjYsMi42NzYtNS40MjJjMC45NTItMC41OTIsMS45NzctMS4wMzMsMy4wMDEtMS40NzZjMS4yNjktMC41NDksMi41MjEtMS4xMDksMy42MzMtMS45NTkNCgkJYzEuNjY2LTEuMjcsMi4yMS0yLjk3MSwyLjA2Ny00Ljk3OWMtMC4wNjMtMC45MDMtMC4yMTQtMS43OTItMC40Mi0yLjY3MmMtMC4wMjUtMC4wOTktMC4xNTktMC4yNDcsMC4wMjEtMC4zMjQNCgkJYzAuMTYxLTAuMDY5LDAuMjQ3LDAuMDU2LDAuMzE3LDAuMTg0QzM5LjQwMSw0Ljk3OCwzOS44MjQsNiwzOS45NTgsNy4xMzJjMC4yNTYsMi4xNzYtMC42OTYsMy44MzUtMi4yMDQsNS4yNzENCgkJYy0wLjk2LDAuOTE2LTIuMTQsMS40ODItMy4zMDIsMi4wNzRjLTEuMDUyLDAuNTM0LTIuMTM2LDEuMDA2LTMuMTI2LDEuNjU1Yy0xLjA4LDAuNzA3LTEuOTczLDEuNTY5LTIuMjcxLDIuODgyDQoJCWMtMC4yNDEsMS4wNy0wLjA0NiwyLjEyOCwwLjE3MSwzLjE3NWMwLjQ3NSwyLjMsMS40MDQsNC40NDQsMi4zMjUsNi41OTFjMC40NzcsMS4xMDYsMC45ODMsMi4xOTksMS4zNjMsMy4zNDQNCgkJYzAuNjEsMS44NDcsMC4xMDEsMy4yNy0xLjU0Miw0LjMwN2MtMS4xODIsMC43NDQtMi41MDUsMS4wNjktMy44NjMsMS4yODZDMjYuNzE1LDM3Ljg0NCwyNS45MSwzNy44ODMsMjUuMDg4LDM3LjkzN3oiLz4NCgk8cGF0aCBmaWxsPSIjRkZGRkZGIiBkPSJNOS4xOTQsMTUuODAzYy0wLjAzMSwwLjE5Mi0wLjEzOCwwLjMzOS0wLjI0MywwLjQ4N2MtMS43NTcsMi41MDUtMy4yNiw1LjE0Ny00LjM5NCw3Ljk5NA0KCQljLTAuNzkxLDEuOTg1LTAuOTgxLDQuMDEyLTAuNDYsNi4wODZjMC42NDcsMi41NjYsMi4zNTQsNC4xNSw0Ljc2Myw1LjA4MmMxLjc0NiwwLjY3NiwzLjU2NiwxLDUuNDE0LDEuMjE2DQoJCWMyLjU2NiwwLjMwNCw1LjE0NCwwLjUwOCw3LjcxNCwwLjc1N2MwLjI0NywwLjAyMiwwLjQ5MywwLjA5MywwLjczNCwwLjE1N2MwLjExNSwwLjAzLDAuMjY2LDAuMDc4LDAuMjQ5LDAuMjM2DQoJCWMtMC4wMTksMC4xODItMC4xODgsMC4xMjgtMC4zMDEsMC4xMzdjLTEuNjY2LDAuMTM2LTMuMzMzLDAuMjEtNS4wMDMsMC4yMzdjLTIuMzUsMC4wMzQtNC43MDgsMC4wNDktNy4wMjUtMC4zNDENCgkJYy0zLjc2Ny0wLjYzNS02LjY4NC0yLjUwOS04LjEtNi4yMDdjLTAuNzYxLTEuOTg1LTAuNjY0LTQuMDU0LTAuMDU0LTYuMDY5YzAuOTE3LTMuMDI0LDIuMzA1LTUuNzk5LDQuNTY2LTguMDcxDQoJCWMwLjU4My0wLjU4OCwxLjI0My0xLjA5MywxLjg4OC0xLjYxMkM5LjAwNiwxNS44NCw5LjA2NCwxNS43NjIsOS4xOTQsMTUuODAzeiIvPg0KCTxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik0xNS42MTgsMjkuNTY4YzIuNjYzLTAuNDM4LDUuMzIxLTAuNjc2LDcuOTk5LTAuMzU0YzEuMjc2LDAuMTUyLDEuNTE4LDAuNDEyLDEuNTQ4LDEuNw0KCQljMC4wNDgsMi4wMzUtMC4yMzYsNC4wMzMtMC44MTQsNS45ODVjLTAuMDk3LDAuMzI1LTAuMjE2LDAuNjQ2LTAuNDE4LDAuOTI0Yy0wLjA3OCwwLjEwOS0wLjE2NywwLjI0Ny0wLjMzLDAuMTg5DQoJCWMtMC4xNDUtMC4wNS0wLjEyNi0wLjIwMi0wLjEzMi0wLjMyNmMtMC4wMzktMC44NywwLjEwNC0xLjcyOCwwLjE4NC0yLjU4OWMwLjExNS0xLjIzNSwwLjMyMS0yLjQ2NCwwLjIwOC0zLjcxNQ0KCQljLTAuMDM1LTAuMzk2LTAuMjE5LTAuNjM4LTAuNTY5LTAuODA3Yy0xLjAzOS0wLjQ5Ni0yLjE1MS0wLjY1OS0zLjI3Ny0wLjc2OWMtMS4zNzUtMC4xMzQtMi43NTktMC4xMjItNC4xMzgtMC4yMDQNCgkJQzE1Ljc5MSwyOS42LDE1LjcwNSwyOS41ODEsMTUuNjE4LDI5LjU2OHoiLz4NCjwvZz4NCjwvc3ZnPg0K);
+width: 18px;
+height: 18px;
+display: block;
+content: '';
+background-size: contain;
+margin-top: 3px;
+}*/
+
+/* Kindle */
+.kindleWidget {
+	display:inline-block;
+	margin-bottom:1em;
+	padding:0 0.5em;
+	font-size:0.75em;
+	font-family: 'Helvetica Neue', Arial, sans-serif;
+	color:#fff;
+	background:#FF9900;
+	-webkit-border-radius:0.2em; -moz-border-radius:0.2em; border-radius:0.2em;
+	cursor:pointer;
+}
+.kindleWidget img {
+	position:relative; top:-1px;
+	margin-right:0.3em;
+	vertical-align:middle;
+}
+.kindleWidget span {
+	font-weight:normal;
+	vertical-align:middle;
+}
+
+/**
+ * For modern browsers
+ * 1. The space content is one way to avoid an Opera bug when the
+ *    contenteditable attribute is included anywhere else in the document.
+ *    Otherwise it causes space to appear at the top and bottom of elements
+ *    that are clearfixed.
+ * 2. The use of `table` rather than `block` is only necessary if using
+ *    `:before` to contain the top-margins of child elements.
+ */
+.cf:before,
+.cf:after {
+    content: " "; /* 1 */
+    display: table; /* 2 */
+}
+
+.cf:after {
+    clear: both;
+}
+
+/**
+ * For IE 6/7 only
+ * Include this rule to trigger hasLayout and contain floats.
+ */
+.cf {
+    *zoom: 1;
+    width: 100%;
+	display: block;
+}
+
+/* flipboard */
+.social-likes__button_flipboard:hover {
+	color: #e12828;
+}
+.social-likes__icon_flipboard:before {
+	/*content: "\f44d";*/
+	content: '';
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	text-decoration: none;
+	background: transparent url('../img/flipboard.svg') center center no-repeat;
+	background-size: contain;
+}

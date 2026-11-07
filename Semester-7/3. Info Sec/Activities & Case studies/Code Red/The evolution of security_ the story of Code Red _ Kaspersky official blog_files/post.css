@@ -1,0 +1,335 @@
+body .c-gallery-slider .c-gallery-slider .wp-caption-text,
+body .c-wysiwyg .wp-caption .wp-caption-text {
+  text-align: center;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+body .c-gallery-slider img {
+  margin-left: auto;
+  margin-right: auto;
+}
+body .mfp-title {
+  text-align: center;
+  line-height: 18px;
+  padding-right: 0;
+  padding-bottom: 3px;
+}
+body .c-gallery-slider .wp-caption-text {
+  padding-right: 0;
+  text-align: center;
+}
+
+/* === infinite-scroll page === */
+
+._mobile {
+  display: none;
+}
+
+#infinite-loader {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 4px solid #e0e0e0;
+  border-top: 4px solid #000;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+._infinite #next-post-btn {
+  position: fixed;
+  bottom: 16px;
+  right: 50%;
+  transform: translateX(50%);
+  width: 165px;
+  height: 40px;
+
+  background: #d9f2ee;
+  color: #00a88e;
+  border: none;
+
+  font-size: 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+.post-full {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition:
+    max-height 2s ease,
+    opacity 0.5s ease;
+  will-change: max-height;
+}
+
+.post-full.is-expanded {
+  max-height: 8000px;
+  opacity: 1;
+}
+
+.post-full.is-collapsed {
+  transition:
+    max-height 0.5s ease,
+    opacity 0.5s ease;
+}
+
+.post-toggle {
+  display: inline-block;
+  background: none;
+  border: none;
+  color: #0066cc;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 0;
+}
+
+.post-toggle:hover {
+  text-decoration: underline;
+}
+
+.site-header .site-title a {
+  --daily-logo-height: 1.7rem;
+  --daily-logo-prefix-width: 8.925rem;
+  --daily-logo-suffix-width: 3.9622857143rem;
+}
+
+.lang-ru_RU .site-header .site-title a {
+  --daily-logo-suffix-width: 8.2rem;
+}
+
+.site-header .site-title a .kaspersky-logo,
+.site-header .site-title a .logo-text {
+  background-size: auto 100%;
+  height: var(--daily-logo-height);
+}
+
+.site-header .site-title a .logo-text {
+  width: var(--daily-logo-suffix-width);
+}
+
+.site-header .site-title a .kaspersky-logo {
+  background-position: 0 50%;
+  width: var(--daily-logo-prefix-width);
+}
+
+.c-page-footer .c-form--newsletter-popmechanic {
+  max-width: 691px;
+  margin: 0 auto;
+  padding-right: 0;
+}
+
+.c-page-footer #popmechanic-container-102249,
+.c-page-footer #popmechanic-form-102249 {
+  height: auto !important;
+  max-width: 691px;
+  margin: 0 auto;
+  min-height: 0;
+}
+
+.c-page-footer
+  #popmechanic-container-102249
+  #popmechanic-form-102249
+  .popmechanic-screen,
+.c-page-footer
+  #popmechanic-container-102249
+  #popmechanic-form-102249
+  .popmechanic-thankyou {
+  height: auto !important;
+  min-height: 0;
+}
+
+.c-page-footer
+  #popmechanic-container-102249
+  #popmechanic-form-102249
+  .popmechanic-title {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 1.25rem;
+  text-align: center;
+  white-space: pre-wrap;
+}
+
+.c-page-footer
+  #popmechanic-container-102249
+  #popmechanic-form-102249
+  .popmechanic-col-2 {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 0 35px 35px;
+}
+
+body .c-wysiwyg ol > li {
+  list-style-type: inherit !important;
+}
+
+body .c-wysiwyg ol > li:before {
+  display: none !important;
+}
+
+@media (min-width: 769px) {
+  .lang-ru_RU .site-header .site-title {
+    width: 19rem;
+  }
+}
+
+@media (max-width: 768px) {
+  ._mobile {
+    display: block;
+  }
+
+  ._desktop {
+    display: none;
+  }
+
+  ._infinite .o-container,
+  ._infinite .o-container-fluid {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  ._infinite .post-content-wrapper {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: #000;
+  }
+
+  ._infinite .post-content-wrapper * {
+    max-width: 100% !important;
+    word-wrap: break-word;
+  }
+
+  ._infinite .post-wrapper {
+    padding: 12px 0 32px;
+  }
+
+  ._infinite .post-wrapper h1 {
+    font-size: 22px;
+    line-height: 28px;
+    font-weight: 900;
+    margin-bottom: 14px;
+  }
+
+  ._infinite .post-wrapper h2 {
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  ._infinite .post-wrapper h3 {
+    font-size: 18px;
+    line-height: 22px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  ._infinite .post-wrapper h4 {
+    font-size: 17px;
+    line-height: 21px;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  ._infinite .post-wrapper h1 a {
+    color: #000;
+  }
+
+  ._infinite .post-wrapper .c-card__figure {
+    display: block;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  ._infinite .post-wrapper .c-card__figure img {
+    width: 100%;
+    height: auto;
+  }
+
+  ._infinite .c-card__meta-list p,
+  ._infinite .c-card__meta-list a {
+    color: rgba(0, 0, 0, 0.4);
+    font-size: 0.8125rem;
+  }
+
+  ._infinite .c-card__meta-list li:before {
+    opacity: 1;
+  }
+
+  ._infinite .c-card__meta-list {
+    margin-bottom: 10px;
+  }
+
+  ._infinite .post-toggle {
+    display: block;
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    color: #00a88e;
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  ._infinite .post-toggle .arrow {
+    display: inline-block;
+    height: 13px;
+    width: 12px;
+    background-size: cover;
+  }
+
+  ._infinite .post-toggle.expand .arrow {
+    background: transparent url(../images/icon/arrow-down-more.svg) center
+      center no-repeat;
+  }
+
+  ._infinite .post-toggle.collapse .arrow {
+    background: transparent url(../images/icon/arrow-up-more.svg) center center
+      no-repeat;
+  }
+
+  .site-header .site-title {
+    padding-right: 0;
+    width: 19.7675rem;
+  }
+
+  .site-header .site-title a {
+    --daily-logo-height: 1.46rem;
+    --daily-logo-prefix-width: 7.665rem;
+    --daily-logo-suffix-width: 3.4023571429rem;
+  }
+
+  .lang-ru_RU .site-header .site-title a {
+    --daily-logo-suffix-width: 7.5rem;
+  }
+
+  .c-page-footer .c-form--newsletter-popmechanic {
+    max-width: none;
+  }
+
+  .c-page-footer .c-form--newsletter-popmechanic [data-popmechanic-embed],
+  .c-page-footer .c-form--newsletter-popmechanic [id^="popmechanic-form-"] {
+    max-width: none !important;
+  }
+
+  .c-page-footer #popmechanic-container-102249,
+  .c-page-footer #popmechanic-form-102249 {
+    max-width: none;
+  }
+}

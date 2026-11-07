@@ -1,0 +1,487 @@
+0.000000	7.000000	 I am the current Prime Minister of Pakistan and the date of birth, age, date of birth I will ask him.
+7.000000	10.000000	 I will ask him about two things, three things.
+10.000000	13.000000	 First I need a structured output and second I need a unstructured one.
+13.000000	16.000000	 I don't know which one will be the token.
+16.000000	20.000000	 The template is already defined.
+20.000000	23.000000	 Why will it be more structured?
+23.000000	26.000000	 Because it doesn't have much of a finetuning.
+26.000000	28.000000	 First, it has nothing to do with finetuning.
+28.000000	30.000000	 The token is a cost and I want to talk about it.
+30.000000	32.000000	 What was Raihan saying?
+32.000000	34.000000	 Usually, the plain string is not being extracted.
+34.000000	35.000000	 There is an admin error on it.
+35.000000	36.000000	 Exactly.
+36.000000	37.000000	 So how much is more structured?
+37.000000	40.000000	 Your point is absolutely correct.
+40.000000	42.000000	 Do you have to extract it yourself?
+42.000000	44.000000	 We don't have to bring that token.
+44.000000	47.000000	 That is a hard-coded thing.
+47.000000	49.000000	 It doesn't model the extracted.
+49.000000	52.000000	 It has a layer and it has function calling.
+52.000000	53.000000	 We have to make it clear.
+53.000000	55.000000	 Where is the cost of the token higher?
+55.000000	58.000000	 When we call it,
+58.000000	61.000000	 at the receiving end, both the tokens will come together.
+61.000000	63.000000	 What does it do?
+63.000000	65.000000	 As Dayan has also said, it has a layer on top.
+65.000000	66.000000	 What does it do?
+66.000000	67.000000	 It extracts the data.
+67.000000	68.000000	 It will have all the data.
+68.000000	70.000000	 It will take a little more time.
+70.000000	71.000000	 But where is the cost?
+71.000000	73.000000	 When we are sending the information of the token,
+73.000000	76.000000	 we are asking it to send it along with the scheme.
+76.000000	78.000000	 We are asking the same question to both of them.
+78.000000	80.000000	 But we are sending an extra token along with one.
+80.000000	82.000000	 That you have to send it along with the scheme.
+82.000000	83.000000	 There is no difference.
+83.000000	84.000000	 Both the tokens will have the same cost.
+84.000000	86.000000	 It will have a little more latency.
+86.000000	87.000000	 Why?
+87.000000	88.000000	 Because it is working extra on it.
+88.000000	89.000000	 That's it.
+89.000000	91.000000	 That's why we can't call it a token cost.
+91.000000	92.000000	 It can run 300 words per second.
+93.000000	95.000000	 But back and forth, it extracts 300 words per second.
+95.000000	96.000000	 Do you know?
+96.000000	97.000000	 It is unstructured.
+97.000000	98.000000	 It is like a missile.
+98.000000	100.000000	 What are we talking about in the paragraph?
+100.000000	102.000000	 Give us the paragraph in the paragraph way.
+102.000000	103.000000	 For example, I asked him.
+103.000000	105.000000	 I asked him the same question.
+105.000000	106.000000	 About PM.
+106.000000	107.000000	 He said it is unstructured.
+107.000000	108.000000	 Now he will tell you three.
+108.000000	109.000000	 Shivanshi, 72.
+109.000000	111.000000	 His age is 71-72.
+111.000000	112.000000	 He will print the words.
+112.000000	113.000000	 Thank God.
+113.000000	114.000000	 And what will happen in unstructured?
+114.000000	115.000000	 The data will be generated on the back end.
+115.000000	116.000000	 Asif will tell you.
+116.000000	117.000000	 Current Prime Minister of Pakistan.
+117.000000	118.000000	 We are Shivanshi.
+118.000000	119.000000	 Since then.
+119.000000	120.000000	 How much time has passed since then.
+120.000000	121.000000	 He explains everything.
+121.000000	122.000000	 His age.
+122.000000	123.000000	 Where he was born.
+123.000000	124.000000	 Where he grew up.
+124.000000	125.000000	 I think it is mixed up.
+125.000000	126.000000	 I mean, in the paragraph.
+126.000000	127.000000	 It is a little different.
+128.000000	129.000000	 We extract it from it.
+129.000000	130.000000	 This is called pattern mining.
+130.000000	131.000000	 We use regular expression.
+131.000000	132.000000	 Most of the time.
+132.000000	133.000000	 It is a little different.
+134.000000	135.000000	 We extract it from it.
+135.000000	136.000000	 It is a little different.
+138.000000	139.000000	 We extract it from it.
+139.000000	140.000000	 It is a little different.
+140.000000	146.000000	 Regular expression is used, mostly regular expression is used, except the pattern.
+905.978938	907.818938	 Let's ask him.
+911.798938	914.798938	 From.info.
+914.798938	917.838938	 From chat, from chat.template.
+917.838938	918.838938	 From chat, from chat.template.
+918.838938	923.078938	 You will also get the syntax.
+923.078938	925.938938	 Now what will he do? If this is printed, he will do this.
+925.938938	927.738938	 Sorry, it will be done like this.
+927.738938	931.038938	 He will do it like this, you will do it like this.
+931.038938	933.178938	 Here we will also write the name of the variable.
+933.178938	935.698938	 Okay.
+936.698938	948.618938	 So, okay, I will send this and it will be placed on the scene.
+948.618938	951.518937	 If I print the prompt, it will come like this.
+951.518937	954.378938	 But the problem is that I am writing this here.
+954.378938	957.178938	 Let's suppose, again I need
+957.178938	960.238938	 Shabashree's name. Okay, I will accept it.
+960.238938	963.338938	 So I have to paste the system prompt again and again.
+963.938938	966.998938	 Okay, let's make this thing reusable in the schema.
+966.998938	969.978938	 Okay, I have to change it tomorrow, right? I will change it.
+969.978938	972.658938	 Okay, so let's make this schema like this.
+972.658938	976.058938	 Okay, let's make this schema. Okay, I will make this schema.
+976.058938	979.238938	 Okay, what you do is, you make a parser.
+979.238938	980.738938	 Okay.
+980.738938	984.558938	 Parser is of two types.
+984.558938	989.478938	 You can also define it by yourself. Some building parsers.
+989.478938	992.478938	 Okay, for structure output parsing, what we do is, we use parser.
+992.478938	995.298938	 You will have three or four concepts mixed here.
+995.298938	998.078938	 Please, if you get confused, you can ask me again.
+998.078938	1001.118938	 Okay, here I will mention structure output parsing.
+1001.118938	1003.418938	 I will mention length and expression length.
+1003.418938	1005.918938	 And I will mention parsing separately. Okay.
+1005.918938	1008.918938	 So if you have three concepts mixed together, you can ask me. Okay.
+1008.918938	1011.918938	 We use parser. We have building parser.
+1011.918938	1014.918938	 Like we have string output parser. Okay, you can board it.
+1014.918938	1017.918938	 What it does is, it gives you the entire dictionary, not just the string.
+1017.918938	1019.918938	 Okay, it returns the text.
+1019.918938	1022.918938	 It also has json output parser. What it does is,
+1022.918938	1024.918938	 it dumps the json and returns it. Okay.
+1024.918938	1027.918938	 You don't have to make the json function again.
+1027.918938	1030.918938	 Okay. If you want to make a function like this, you can do it yourself.
+1030.918938	1033.918938	 You can use regular expression and pattern mining in this.
+1033.918938	1038.918938	 Okay. So what I do is, I make a parser.
+1038.918938	1040.918938	 Like this is person parser.
+1040.918938	1043.918938	 I write its name. Person parser.
+1043.918938	1048.918938	 Okay.
+1048.918938	1050.918938	 The symbol is this code by the way. Okay.
+1050.918938	1054.918938	 I can do this here. Model dot invoke.
+1054.918938	1057.918938	 Okay. I can print this.
+1057.918938	1059.918938	 And I have this model as a reserve.
+1059.918938	1061.918938	 I can store the response. Okay.
+1061.918938	1063.918938	 This will be one thing. Okay.
+1063.918938	1065.918938	 But to make it reusable, this is what I am doing.
+1065.918938	1067.918938	 Okay. Just to explain. Okay.
+1067.918938	1070.918938	 What we do is, we make a parser. I have string output parser.
+1070.918938	1073.918938	 Okay. Or I have json output parser.
+1073.918938	1078.918938	 Person parser, right. json output parser. You import this. Okay.
+1078.918938	1081.918938	 And you darken it. Dot forward instruction.
+1081.918938	1085.918938	 But what you do in its brackets is, you make a schema. Okay.
+1085.918938	1088.918938	 User info.
+1088.918938	1091.918938	 You will understand more from this code.
+1091.918938	1093.918938	 By the way, I will go to the code. Okay.
+1093.918938	1095.918938	 User info. What you do is, when you pass this,
+1095.918938	1098.918938	 you make a parser. Person parser.
+1098.918938	1100.918938	 In which this schema is stored. Okay.
+1100.918938	1104.918938	 Now, you don't need to write this thing. Okay.
+1104.918938	1107.918938	 You just close the brackets here. Okay.
+1107.918938	1109.918938	 Close the brackets here. Like this. Okay.
+1109.918938	1111.918938	 And put a dot. Okay.
+1111.918938	1117.918938	 And here, do forward instructions. Okay.
+1117.918938	1119.918938	 And what do you pass in it?
+1119.918938	1122.918938	 json parser. This json parser. Okay.
+1122.918938	1124.918938	 Now, whenever you need information, okay.
+1124.918938	1126.918938	 Whenever you are calling, you need this type of information. Okay.
+1126.918938	1130.918938	 You simply do forward instructions. Okay.
+1130.918938	1133.918938	 It's not like it will add something extra. No. Okay.
+1133.918938	1135.918938	 It will just tell it, I need json forward instructions.
+1135.918938	1137.918938	 And their schema. Okay.
+1137.918938	1138.918938	 And the same with this schema. Okay.
+1138.918938	1141.918938	 You can make mistakes in this schema.
+1141.918938	1142.918938	 You can make mistakes or not?
+1142.918938	1144.918938	 You can make mistakes in the text you are writing. Okay.
+1144.918938	1146.918938	 You can make common mistakes here.
+1146.918938	1147.918938	 But when you make this schema,
+1147.918938	1150.918938	 you usually make less mistakes in this schema.
+1150.918938	1152.918938	 Isn't it so? Okay.
+1152.918938	1153.918938	 It's better if you write it.
+1153.918938	1154.918938	 So, this is the thing.
+1154.918938	1156.918938	 You will call the model again.
+1156.918938	1158.918938	 So, this parser, this base modeling
+1158.918938	1160.918938	 tells you how to define the schema
+1160.918938	1163.918938	 and what output you need to return. Okay.
+1163.918938	1165.918938	 I will show you their output by printing it.
+1165.918938	1167.918938	 Okay. Just a little while.
+1167.918938	1170.918938	 Let's reach a point where I can run the code.
+1170.918938	1172.918938	 I don't need to right or left shift the code again and again. Okay.
+1172.918938	1174.918938	 But remember this thing, which I was telling you.
+1174.918938	1177.918938	 So far, I have told you about schema,
+1177.918938	1180.918938	 about output parser, the parser we are using. Okay.
+1180.918938	1182.918938	 About json parser. Okay.
+1182.918938	1184.918938	 That is type-dict.
+1184.918938	1186.918938	 Although, we can use it in type-dict
+1186.918938	1188.918938	 and give a description.
+1188.918938	1190.918938	 But there, the keywords are used differently. Okay.
+1190.918938	1192.918938	 Here, I am using pydrentic.
+1192.918938	1194.918938	 Now, what happens in pydrentic?
+1194.918938	1195.918938	 You can mention it here.
+1195.918938	1197.918938	 I can tell you what the student ID should be.
+1197.918938	1198.918938	 It should be string.
+1198.918938	1199.918938	 It was string there.
+1199.918938	1201.918938	 But if the user returns int,
+1201.918938	1202.918938	 it will not generate error. It will pass.
+1202.918938	1204.918938	 It was just to explain the model.
+1204.918938	1206.918938	 It was not to restrict the model. Okay.
+1206.918938	1208.918938	 This also doesn't go inside the model.
+1208.918938	1210.918938	 The output that comes from the model is verified later.
+1210.918938	1212.918938	 If it reaches the local system,
+1212.918938	1215.918938	 then it verifies whether it has reached the right thing or not. Okay.
+1215.918938	1218.918938	 If the model comes wrong, it calls the model again. Okay.
+1218.918938	1222.918938	 Whether you should call it or ignore it. Okay.
+1222.918938	1224.918938	 I will describe it in the field.
+1224.918938	1226.918938	 The description will be in the university hall number. Okay.
+1226.918938	1227.918938	 Category, literature.
+1227.918938	1230.918938	 I define literature as academic, administrative, technical.
+1230.918938	1232.918938	 Now, the model that returns,
+1232.918938	1234.918938	 no one can return except these three.
+1234.918938	1235.918938	 These three will return. Okay.
+1235.918938	1237.918938	 It will extract from these three.
+1237.918938	1239.918938	 As we say, I have to do a classification. Okay.
+1239.918938	1241.918938	 I have to do a classification. Okay.
+1241.918938	1243.918938	 You tell it positive and the operator tells it negative.
+1243.918938	1245.918938	 It is positive or negative. Okay.
+1245.918938	1246.918938	 It can be.
+1246.918938	1248.918938	 The model can be positive or negative at times.
+1248.918938	1250.918938	 It can be set. Okay.
+1250.918938	1251.918938	 What does the model know?
+1251.918938	1252.918938	 It can give something at times. Okay.
+1252.918938	1254.918938	 So, we should get error there.
+1254.918938	1255.918938	 We do it like this.
+1255.918938	1258.918938	 We specify that the label I want is this. Okay.
+1258.918938	1260.918938	 Apart from that, talk to us about its priority. Okay.
+1260.918938	1262.918938	 I have returned it here. Okay.
+1262.918938	1265.918938	 If any of them returns, it will generate error. Okay.
+1265.918938	1266.918938	 Confidence support.
+1266.918938	1269.918938	 I will tell it that I should have these fields. Okay.
+1269.918938	1271.918938	 From zero to one. Okay.
+1271.918938	1272.918938	 Or you can fix the value.
+1272.918938	1273.918938	 You can put one of them.
+1273.918938	1275.918938	 That minimum value should not be this.
+1275.918938	1276.918938	 You can put one maximum.
+1276.918938	1277.918938	 Or you can put both.
+1277.918938	1278.918938	 It should be in this range. Okay.
+1278.918938	1280.918938	 Like you want to arrange the GPA.
+1280.918938	1281.918938	 It will be in the range.
+1281.918938	1284.918938	 Now, the thing is that these fields can be used collectively.
+1284.918938	1287.918938	 It is not that you can give a description at one place.
+1287.918938	1288.918938	 You cannot say it literally.
+1288.918938	1290.918938	 You can say that this is the description.
+1290.918938	1291.918938	 Put a comma here.
+1291.918938	1293.918938	 And say that after the description,
+1293.918938	1294.918938	 this can come literally.
+1294.918938	1295.918938	 This is the range of values. Okay.
+1295.918938	1297.918938	 And at the same time, you can also tell
+1297.918938	1299.918938	 what your greater value or lesser value can be. Okay.
+1299.918938	1301.918938	 So, you can use this collectively.
+1301.918938	1303.918938	 You will only have to use the comma. Okay.
+1303.918938	1304.918938	 In the field. Nothing else.
+1304.918938	1305.918938	 With the field.
+1305.918938	1307.918938	 Like this. Look.
+1307.918938	1308.918938	 What did I do?
+1308.918938	1310.918938	 I told you. It is literal.
+1310.918938	1311.918938	 It is equal to field.
+1311.918938	1313.918938	 I defined this description in the field. Okay.
+1313.918938	1315.918938	 And if I want to define that later,
+1315.918938	1316.918938	 what does it say?
+1316.918938	1318.918938	 Its values. Like this.
+1318.918938	1319.918938	 Okay.
+1319.918938	1320.918938	 I can also define that.
+1320.918938	1322.918938	 It is a plot or whatever. Okay.
+1322.918938	1325.918938	 I can only define it in the field.
+1325.918938	1327.918938	 I will write the description in the field. Okay.
+1327.918938	1328.918938	 I mean, in the same brackets.
+1328.918938	1329.918938	 Remember this.
+1329.918938	1332.918938	 This is greater than or lesser than. Okay.
+1332.918938	1334.918938	 I will write this in the same brackets.
+1334.918938	1335.918938	 With the comma.
+1335.918938	1337.918938	 For this, I will have to write this separately.
+1337.918938	1338.918938	 I will have to write the field again.
+1338.918938	1340.918938	 I will write the field in the same bracket.
+1340.918938	1342.918938	 So, this is a syntax of pidenting. Okay.
+1342.918938	1344.918938	 Exactly the same thing.
+1344.918938	1346.918938	 Where I am giving you the user info.
+1346.918938	1347.918938	 This also has the same syntax. Okay.
+1347.918938	1349.918938	 The only difference is that what we do in TypeScript.
+1349.918938	1351.918938	 We take the base model from there.
+1351.918938	1352.918938	 We take TypeScript. Okay.
+1352.918938	1354.918938	 Here, we define things.
+1354.918938	1355.918938	 With a little syntax.
+1355.918938	1358.918938	 Here, we give a description. Okay.
+1358.918938	1361.918938	 And we also have an optional option.
+1361.918938	1362.918938	 Okay.
+1362.918938	1364.918938	 Like here, I have a thing. Okay.
+1364.918938	1366.918938	 If I am getting it. Okay.
+1366.918938	1368.918938	 It is possible that I have that thing.
+1368.918938	1370.918938	 I have an optional thing. Okay.
+1370.918938	1372.918938	 It is possible that I don't get it.
+1372.918938	1373.918938	 Sometimes I get it, sometimes I don't.
+1373.918938	1374.918938	 Instead of that, we don't enter null.
+1374.918938	1375.918938	 Rather, what can we do?
+1375.918938	1377.918938	 We can either enter null or enter empty.
+1377.918938	1378.918938	 Okay.
+1378.918938	1379.918938	 So, you can also mention it here.
+1379.918938	1381.918938	 In that field, we give an identity.
+1381.918938	1382.918938	 We give it relaxation.
+1382.918938	1383.918938	 It removes the check.
+1383.918938	1384.918938	 That I want this thing. Okay.
+1384.918938	1385.918938	 It relaxes it completely.
+1385.918938	1387.918938	 Here, I will store any value.
+1387.918938	1388.918938	 It becomes optional. Okay.
+1388.918938	1390.918938	 So, you can only do this.
+1390.918938	1393.918938	 It is not like you will be fixed with it. Okay.
+1393.918938	1394.918938	 You do a simple mention here.
+1394.918938	1395.918938	 You know what we do?
+1395.918938	1398.918938	 Here, we will put optional. Okay.
+1398.918938	1400.918938	 Instead of this, we write.
+1400.918938	1402.918938	 Here, we give an optional link. Okay.
+1402.918938	1403.918938	 We give brackets in the option.
+1403.918938	1406.918938	 This is optional. Okay.
+1406.918938	1409.918938	 It has syntax properly. Remember this. Okay.
+1409.918938	1412.918938	 It is not like we have a special problem with the model.
+1412.918938	1413.918938	 Sometimes it happens.
+1413.918938	1416.918938	 But if we go up a little, then there is no problem.
+1416.918938	1418.918938	 The model does it wrong.
+1418.918938	1419.918938	 It creates ambiguity.
+1419.918938	1420.918938	 It creates a good model. Okay.
+1420.918938	1423.918938	 But here, this model is not working.
+1423.918938	1425.918938	 It is working on your local system. Okay.
+1425.918938	1427.918938	 If there is a small issue of syntax here,
+1427.918938	1429.918938	 then your model will generate errors.
+1429.918938	1430.918938	 The model will not tackle it.
+1430.918938	1431.918938	 Remember this.
+1431.918938	1433.918938	 In this, the syntax is not missing at all. Yes.
+1433.918938	1436.918938	 After this quote, the priority variable,
+1436.918938	1440.918938	 can it be low, medium, high or description?
+1440.918938	1441.918938	 No.
+1441.918938	1444.918938	 The variable of that can be low, medium, high.
+1444.918938	1446.918938	 Description is to explain the model.
+1446.918938	1447.918938	 Okay.
+1447.918938	1449.918938	 To tell the model that this is an urgency
+1449.918938	1451.918938	 based on the impact they are applying.
+1451.918938	1452.918938	 Okay.
+1452.918938	1454.918938	 We assign it on this basis. Okay.
+1454.918938	1457.918938	 Sometimes we have to describe the literal.
+1457.918938	1458.918938	 Okay.
+1458.918938	1466.918938	 We have to describe it as well.
+1466.918938	1468.918938	 And usually, you get the error there.
+1468.918938	1470.918938	 The model calls, but your schema is wrong.
+1470.918938	1471.918938	 You will get the error.
+1471.918938	1472.918938	 Do you know?
+1472.918938	1474.918938	 If you have made the schema wrong,
+1474.918938	1475.918938	 there is an error in it.
+1475.918938	1476.918938	 There is an indentation error.
+1476.918938	1477.918938	 Anything can happen.
+1477.918938	1478.918938	 Anything can be wrong.
+1478.918938	1479.918938	 Then you will return the error on it.
+1479.918938	1480.918938	 Okay.
+1480.918938	1481.918938	 You will remember this.
+1481.918938	1482.918938	 Okay.
+1482.918938	1484.918938	 Sometimes the error is not that you are sitting
+1484.918938	1485.918938	 in the schema or in the model.
+1485.918938	1486.918938	 If there is a mistake in the schema,
+1486.918938	1488.918938	 then you will return the error on it.
+1488.918938	1489.918938	 Okay.
+1489.918938	1490.918938	 Again, I am telling you again and again.
+1490.918938	1491.918938	 This is on the part of the model.
+1491.918938	1492.918938	 Also, your system is on the local.
+1492.918938	1493.918938	 It is not on the part of the model.
+1493.918938	1494.918938	 Okay.
+1494.918938	1495.918938	 Okay.
+1495.918938	1496.918938	 Okay.
+1496.918938	1497.918938	 We have missing data.
+1497.918938	1499.918938	 It is better if we mention it explicitly.
+1499.918938	1500.918938	 Okay.
+1500.918938	1501.918938	 Then only it will be better.
+1501.918938	1502.918938	 It should not happen that we do not mention
+1502.918938	1503.918938	 the missing data.
+1503.918938	1504.918938	 Okay.
+1504.918938	1505.918938	 So the data system can also collapse in it.
+1505.918938	1506.918938	 Okay.
+1506.918938	1507.918938	 Okay.
+1507.918938	1508.918938	 Okay.
+1508.918938	1509.918938	 Because it is possible that we have,
+1509.918938	1510.918938	 if we tell it, let's suppose.
+1510.918938	1511.918938	 We say that we do not mention the missing data.
+1511.918938	1512.918938	 That this field can be missing.
+1512.918938	1517.918938	 Sometimes there can be a field missing.
+1517.918938	1518.918938	 You do not make it optional.
+1518.918938	1519.918938	 The model gave it.
+1519.918938	1520.918938	 You had put a check.
+1520.918938	1521.918938	 You have made five or six tries.
+1521.918938	1522.918938	 Okay.
+1522.918938	1523.918938	 Whenever your model will give you an error.
+1523.918938	1524.918938	 Okay.
+1524.918938	1525.918938	 The model gave the error.
+1525.918938	1526.918938	 The model returned it.
+1526.918938	1527.918938	 Okay.
+1527.918938	1528.918938	 Nothing returned.
+1528.918938	1529.918938	 Okay.
+1529.918938	1530.918938	 It is installed on your local system.
+1530.918938	1531.918938	 What will it do?
+1531.918938	1532.918938	 It will generate an error.
+1532.918938	1533.918938	 It will call the model again.
+1533.918938	1534.918938	 After that, the model will come and add
+1534.918938	1535.918938	 something or the other in it.
+1535.918938	1536.918938	 So kids, it is better not to have information.
+1536.918938	1537.918938	 Okay.
+1537.918938	1538.918938	 It is wrong to have information.
+1538.918938	1539.918938	 Okay.
+1539.918938	1544.918938	 If you do not have this information.
+1544.918938	1545.918938	 Then it is okay.
+1545.918938	1546.918938	 There should not be a lie.
+1546.918938	1547.918938	 Okay.
+1547.918938	1548.918938	 Because the thing that is not there.
+1548.918938	1549.918938	 You can normalize it.
+1549.918938	1550.918938	 But if there is a lie in the data of the model.
+1550.918938	1551.918938	 So if you are training any model.
+1551.918938	1552.918938	 Then the lie is asking for your whole data model.
+1552.918938	1553.918938	 Okay.
+1553.918938	1554.918938	 So always lie to yourself.
+1554.918938	1555.918938	 Do not lie to the model.
+1555.918938	1556.918938	 Okay.
+1556.918938	1557.918938	 Okay.
+1557.918938	1572.918938	 See, always remember when you know the thing specifically.
+1572.918938	1573.918938	 Okay.
+1573.918938	1578.918938	 See, our control is not that if let's suppose I call it name.
+1578.918938	1579.918938	 Okay.
+1579.918938	1580.918938	 Now I call all these names.
+1580.918938	1581.918938	 Okay.
+1581.918938	1582.918938	 I talk to him.
+1582.918938	1583.918938	 I accept his name.
+1583.918938	1584.918938	 Sometimes he returns it on and on.
+1584.918938	1585.918938	 Now I can not verify it.
+1585.918938	1586.918938	 I can do it.
+1586.918938	1587.918938	 Because I can only verify this thing.
+1587.918938	1588.918938	 Okay.
+1588.918938	1589.918938	 So it is better to always restrict the model.
+1589.918938	1590.918938	 Always.
+1590.918938	1591.918938	 Try to restrict the model as much as you can.
+1591.918938	1592.918938	 Okay.
+1592.918938	1593.918938	 Do not restrict his thinking.
+1593.918938	1594.918938	 Okay.
+1594.918938	1595.918938	 From your side, restrict his things.
+1595.918938	1596.918938	 For example, I have to forward the data.
+1596.918938	1597.918938	 For example, here is the action.
+1597.918938	1598.918938	 I can take four actions here.
+1598.918938	1599.918938	 I only have this function.
+1599.918938	1600.918938	 Okay.
+1600.918938	1601.918938	 You call the function.
+1601.918938	1602.918938	 Okay.
+1602.918938	1603.918938	 I have shown you that there are five functions in the RAC agent.
+1603.918938	1604.918938	 Okay.
+1604.918938	1605.918938	 Call from those five functions.
+1605.918938	1606.918938	 Okay.
+1606.918938	1607.918938	 It can be a model.
+1611.918938	1612.918938	 Okay.
+1612.918938	1619.918938	 function. The model can also have a wrong function. It can't be. So if we don't go towards calling,
+1619.918938	1625.918938	 it will be wrong. It's not better to verify it first. If the model calls, it's a function.
+1625.918938	1629.918938	 It can take this action and no one else can. If the model is doing it wrong, it will immediately
+1629.918938	1635.918938	 say, retry. It doesn't take it towards production. It doesn't call any tool. So the same thing.
+1635.918938	1642.918938	 It can be used for argument generation. It can be used for string. It can be used for string
+1642.918938	1647.918938	 but it has a name and string. You can use it for string but there shouldn't be any number
+1647.918938	1652.918938	 in the string. Yes, it can be used. It can be used for string. It can be used for anything.
+1652.918938	1658.918938	 It can be used for string but it can be used for unknown. It can be used for string. It can be used for
+1658.918938	1671.918938	 Okay, we always need a structured output. We need a structured output. How do we produce?
+1671.918938	1680.918938	 We have a native structure output. What does the provider do? It forces us to support this scheme.
+1680.918938	1688.918938	 The second is a tool ball structure. It represents a tool. As I said, it represents action.
+1688.918938	1713.918938	 What else do we have? We can say that we are in JSON and the pass flow is validated. Let's look at a few examples.
+1713.918938	1721.918938	 Let's look at what we have done so far.
+1721.918938	1734.918938	 Let me give you another concept. Can I erase this?
+1734.918938	1739.918938	 I asked why the name of the length chain is length chain. Because it is used to make chains.
+1739.918938	1744.918938	 Do you know what is the chain in the first model of the length chain? The chain is the workflow.
+1744.918938	1753.918938	 The chain is the total workflow of the engine. I got one thing. You have seven tasks.
+1753.918938	1762.918938	 You have to give the output input on the first step. The next task will use the output of the next model.
+1762.918938	1772.918938	 How does this happen? It happens with chaining. We connect things.
+1772.918938	1779.918938	 Before chaining, you have to make it runnable.
+1779.918938	1793.918938	 The concept of runnable is a bit confusing. If I tell you the definition of runnable, you can call it directly and it will give you the output.
+1793.918938	1811.918938	 You can call it directly. We call it runnable. We use the same keyword to call everything in the length chain.
+1811.918938	1822.918938	 When we make a function, we make it runnable. We have to invoke it.
+1822.918938	1825.918938	 It is abstraction to this level.
+1825.918938	1841.918938	 We have the length chain in the start. Do you know what the structure is?
+1841.918938	1858.918938	 Let's make a structure. Let's say I have a system. I have a user. He will tell me his condition.
+1858.918938	1865.918938	 I want to make a medical system. He will tell me his condition after telling me his condition.
+1865.918938	1874.918938	 We will write a user prompt. We will attach it to the prompt. We will tell the model that you are a doctor who can diagnose it.
+1874.918938	1894.918938	 You have to prescribe it to a pharmacist. You have to tell him that this chemical is okay. You have to tell him that this can be a disease.
+1894.918938	1906.918938	 You can also tell him about the serousness. You can tell him how much it can affect him.
+1906.918938	1924.918938	 After that, we say that the data is prompted again. We tell the model that you are a specialist. We have the symptoms.
+1924.918938	1942.918938	 You can tell him about the drug. You can send it online. You can purchase the quantity and send it to the user.
+1942.918938	1954.918938	 We have made an automated workflow. You have made a small app. One person went to talk to the doctor. The total flow has been automated.
+1954.918938	1976.918938	 We just need the input from the user. We don't want to do anything in between. It should be callable.
+1976.918938	2000.918938	 I will accept the template. I will write my prompt. You can diagnose it. You are a doctor.
+2000.918938	2010.918938	 What is your job? You can diagnose it. You can write the whole thing. You can diagnose it.
+2010.918938	2030.918938	 How can you diagnose it? You have to tell him what the diagnosis is. You can list it. You can tell him the severity.
+2030.918938	2040.918938	 You can tell him the confidence. We will make a model. You can call it a disease model. You can call it a diagnosis model.
+2040.918938	2066.918938	 You can attach the symptoms. The symptoms and the description are given below.
+2066.918938	2076.918938	 Here we take the text from the user. We can call it user text. We can call it a question.
+2076.918938	2098.918938	 We can invoke it. We can invoke it. We can invoke it.

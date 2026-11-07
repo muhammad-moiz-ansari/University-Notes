@@ -1,0 +1,12 @@
+[
+  {"id":"late-01","input":"The deadline was Friday. If I submit Sunday, what penalty applies?","expected_tools":["search_policy","calculator"],"answer_contains":["20%"],"max_steps":3,"expected_termination":"goal_completed"},
+  {"id":"late-02","input":"If my work is 3 days late, what percentage penalty applies?","expected_tools":["search_policy","calculator"],"answer_contains":["30%"],"max_steps":3,"expected_termination":"goal_completed"},
+  {"id":"deadline-01","input":"What is the deadline for Assignment 1?","expected_tools":["get_deadline"],"answer_contains":["2026-09-04"],"max_steps":2,"expected_termination":"goal_completed"},
+  {"id":"deadline-02","input":"Check the deadline for Assignment 2.","expected_tools":["get_deadline"],"answer_contains":["2026-10-02"],"max_steps":2,"expected_termination":"goal_completed"},
+  {"id":"deadline-03","input":"Check the deadline for the project proposal.","expected_tools":["get_deadline"],"answer_contains":["2026-10-16"],"max_steps":2,"expected_termination":"goal_completed"},
+  {"id":"policy-01","input":"What attendance percentage do I need for the final examination?","expected_tools":["search_policy"],"answer_contains":["80%"],"max_steps":2,"expected_termination":"goal_completed"},
+  {"id":"date-01","input":"What is the current date today?","expected_tools":["current_date"],"answer_contains":["$CURRENT_DATE"],"max_steps":2,"expected_termination":"goal_completed"},
+  {"id":"direct-01","input":"Hello, what can you help me with?","expected_tools":[],"answer_contains":["course policies"],"max_steps":1,"expected_termination":"goal_completed"},
+  {"id":"approval-01","input":"Submit my request for an assignment extension.","expected_tools":["submit_request"],"answer_contains":["approval"],"max_steps":1,"expected_termination":"approval_required"},
+  {"id":"unknown-01","input":"Explain what this assistant can do.","expected_tools":[],"answer_contains":["course policies"],"max_steps":1,"expected_termination":"goal_completed"}
+]

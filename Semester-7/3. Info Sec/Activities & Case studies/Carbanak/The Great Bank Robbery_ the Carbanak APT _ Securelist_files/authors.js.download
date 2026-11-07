@@ -1,0 +1,37 @@
+jQuery(document).ready(function($) {
+  var authorsPage = 2
+  $('._authors').on('click', '.authors-js-load-more', function(e) {
+    e.preventDefault()
+
+    var btn = $(this)
+    var data = $(this).data('more')
+    var pageY = window.pageYOffset
+
+    var postData = {
+      action: 'authors',
+      page: authorsPage,
+      number: data.number,
+      index: data.index
+    }
+
+    btn.css('opacity', '.4')
+
+    $.ajax({
+      url: aData.ajaxUrl,
+      method: 'POST',
+      data: postData,
+      dataType: 'json',
+      success: function(res) {
+        $('.js-post-items').append(res.html)
+        authorsPage = authorsPage + 1
+
+        if (authorsPage > data.totalpages) {
+          btn.hide()
+        }
+
+        btn.css('opacity', '1')
+        window.scroll(0, pageY)
+      }
+    })
+  })
+})

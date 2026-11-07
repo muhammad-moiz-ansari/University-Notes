@@ -1,0 +1,190 @@
+.post-gallery-wrapper {
+  position: relative;
+  background-color: rgba(29, 29, 27, 1);
+  padding: 0;
+  margin-top: 24px;
+  margin-bottom: 90px;
+  width: 100%;
+}
+
+.post-gallery-wrapper._overlay {
+  display: none;
+}
+
+.post-gallery-wrapper._overlay._overlay_show {
+  display: block;
+}
+
+.post-gallery-wrapper._overlay {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin-bottom: 0;
+  margin-top: 0;
+  z-index: 999;
+  padding: 10vh 0 0;
+  max-width: 100% !important;
+}
+
+._overlay .slick-slide,
+._overlay .post-gallery__item {
+  height: 75vh !important;
+}
+
+._overlay .slick-slide img {
+  cursor: default;
+}
+
+.slick-slide,
+.slick-slide img {
+  max-height: 75vh !important;
+}
+
+.post-gallery-wrapper._overlay .post-gallery__item img {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.post-gallery-wrapper .slick-slider {
+  position: unset;
+  overflow: hidden;
+}
+.post-gallery-wrapper._post .slick-slider {
+  transition: height 0.5s ease-in-out;
+}
+
+.post-gallery-wrapper .slick-arrow {
+  position: absolute;
+  bottom: -60px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  cursor: pointer;
+  background-position-y: center;
+  background-repeat: no-repeat;
+  background-color: rgba(0, 168, 142, 1);
+  z-index: 2;
+}
+
+.post-gallery-wrapper .slick-arrow.slick-disabled {
+  background-color: rgba(0, 0, 0, 0.2);
+  cursor: default;
+}
+
+.post-gallery-wrapper .slick-arrow.slick-prev {
+  background-position-x: 11px;
+  left: 50px;
+  background-image: url(../images/arrow-white-left.png);
+}
+
+.post-gallery-wrapper .slick-arrow.slick-next {
+  background-position-x: 13px;
+  right: 50px;
+  background-image: url(../images/arrow-white-right.png);
+}
+
+.post-gallery-wrapper._overlay .slick-arrow {
+  bottom: 7vh;
+  background-color: rgba(0, 168, 142, 1);
+}
+
+.post-gallery-wrapper._overlay .slick-arrow.slick-disabled,
+.c-theme--dark .post-gallery-wrapper._post .slick-arrow.slick-disabled {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.post-gallery-wrapper._overlay .slick-arrow.slick-prev,
+.c-theme--dark .post-gallery-wrapper._post .slick-arrow.slick-prev {
+  background-image: url(../images/arrow-black-left.png);
+}
+.post-gallery-wrapper._overlay .slick-arrow.slick-next,
+.c-theme--dark .post-gallery-wrapper._post .slick-arrow.slick-next {
+  background-image: url(../images/arrow-black-right.png);
+}
+
+.post-gallery-wrapper ul.slick-dots {
+  position: absolute;
+  left: 50%;
+  bottom: -46px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 !important;
+  padding: 0;
+  list-style: none;
+  z-index: 1;
+}
+
+.post-gallery-wrapper._overlay ul.slick-dots {
+  bottom: 8.5vh;
+}
+
+.post-gallery-wrapper ul.slick-dots > li {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.2);
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+  flex-grow: 0;
+}
+
+.post-gallery-wrapper._overlay ul.slick-dots > li,
+.c-theme--dark .post-gallery-wrapper._post ul.slick-dots > li {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.post-gallery-wrapper._post .post-gallery._link_file .post-gallery__item {
+  cursor: pointer;
+}
+
+.post-gallery-wrapper ul.slick-dots > li::marker {
+  display: none;
+}
+
+.post-gallery-wrapper ul.slick-dots > li:after,
+.post-gallery-wrapper ul.slick-dots > li > button {
+  display: none !important;
+}
+
+.post-gallery-wrapper ul.slick-dots > li.slick-active,
+.c-theme--dark .post-gallery-wrapper ul.slick-dots > li.slick-active {
+  background-color: rgba(0, 168, 142, 1);
+}
+
+.post-gallery-wrapper .post-gallery__item {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.post-gallery__item img {
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* ._post .post-gallery__item img {
+  width: auto;
+} */
+
+.overlay_only {
+  display: none !important;
+}
+
+@media (max-width: 768px) {
+  .post-gallery-wrapper .slick-arrow {
+    display: none !important;
+  }
+
+  .post-gallery-wrapper ul.slick-dots {
+    bottom: -34px;
+  }
+}

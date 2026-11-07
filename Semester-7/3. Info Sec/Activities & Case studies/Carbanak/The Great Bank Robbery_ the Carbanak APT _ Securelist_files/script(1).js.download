@@ -1,0 +1,11 @@
+jQuery(document).ready(function($) {
+  $('.klp__head_btn').on('click', function() {
+    const btn = $(this)
+    const klp = btn.closest('.klp')
+    const content = klp.find('.klp__content')
+
+    klp.toggleClass('open')
+
+    content.slideToggle()
+  })
+})

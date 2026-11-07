@@ -1,0 +1,5 @@
+(function() {
+	var $ = jQuery;
+
+	$('#user_pass, input[type="password"]').attr('autocomplete','off');
+})();
