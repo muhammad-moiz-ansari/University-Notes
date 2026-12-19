@@ -1,0 +1,138 @@
+0.000000	5.360000	 We will pick up the documents in small size so that we can pick up the documents in more context
+5.360000	9.520000	 You don't get it? This is a simple thing to talk about
+9.520000	12.240000	 Sir, Alucinate is still done in this way
+12.240000	17.600000	 No, if you are doing Alucinate with Rack then your system problem is not good or your model is totally useless
+17.600000	19.200000	 Oh, then model
+19.200000	23.360000	 Exactly, it depends on the model, the model is totally useless, the model that your instructions don't accept
+23.360000	26.640000	 Your basic instructions don't accept, your model is useless
+26.640000	29.600000	 Because basic instructions are accepted by every model these days
+29.600000	32.720000	 There are small models, you can say there is a 2 billion model
+32.720000	36.400000	 There is a 0.8 billion model, I have tested it, it meets your small instructions
+36.400000	37.600000	 It doesn't accept that
+37.600000	40.640000	 Sir, it is mostly an issue in system problem
+40.640000	43.840000	 Exactly, it is mostly an issue in system problem, okay
+43.840000	45.520000	 There is an issue in the model
+45.520000	48.480000	 Okay
+48.480000	52.800000	 This is the child, it has a lot of flow
+52.800000	58.800000	 Documents will come, we will load them, we will split them, we will embed them, store them in vectorDB
+58.800000	62.320000	 Understand, you have no control in this, in these steps
+62.320000	67.920000	 Okay, I will go to the steps, I will tell you the theory, which step we have control over and which step we have no control over
+67.920000	72.480000	 The main thing is that we have document load, after loading the document, we will distribute the text
+72.480000	79.440000	 Then we will generate embedding model, embedding model will be embedding, vectorDB will be stored, retriever, model and generation
+79.440000	85.920000	 Talk about performance, the performance of Rack depends on which things, it doesn't depend on this, it depends on document load
+85.920000	90.560000	 Usually it does, but usually a lot of load is used for this, okay, we need text
+90.560000	96.720000	 The text that is provided by text, we don't have a very efficient loader, it is very heavy
+96.720000	98.720000	 We need text, we get text, okay
+98.720000	105.520000	 Text splitter, here there is a big difference in performance, how do you split it
+105.520000	110.640000	 Because splitting means making chunks of it, but text is coming or not, how to take care of text
+110.640000	115.840000	 Embedding model, the embedding model that you select, it has a big impact on it, okay
+115.840000	121.680000	 You have selected the embedding model, is it giving the correct meaning to your sentence in vector form
+121.680000	126.960000	 If it is not giving, it will not accept it, means it is doing a lot of difference between the synonyms
+126.960000	130.560000	 Okay, it is not training them that way, it is not making a vector from that way
+130.560000	133.520000	 The vector should be close to the synonym, it is not generating it
+133.520000	136.480000	 So your model is fail, your Rack is fail, okay
+136.480000	141.040000	 After that, talk about vector database, this is very important for us, okay
+141.040000	146.800000	 There are some vector database that we store in this, obviously their speed is slow, okay
+146.800000	149.920000	 And there are some that we store in RAM, okay
+149.920000	152.720000	 Their speed is fast, okay
+152.720000	160.880000	 There are some that store the metadata completely, that this is the vector, this is the text, this paragraph is in this page
+160.880000	165.120000	 Sorry, in this PDF, in this page, in this paragraph, in this line number
+165.120000	167.680000	 So that we get proper evidence, okay
+167.680000	171.600000	 There are some that do not store the metadata completely, they store a few things and do not store the metadata completely
+171.600000	174.240000	 Because their information is limited to store, okay
+174.240000	177.520000	 Storing metadata is limited, but nowadays they are almost doing it, okay
+177.520000	182.000000	 So you must have heard about the name of the database that we store, the name of VectorDB
+182.000000	188.720000	 There is Pimpon, other than that, there is Glomadb, there is FAIS, and other than that, there is 1+BG Vector, okay
+188.720000	193.520000	 It is quite a lot, okay, I have used three of them, the last three I told you, I have heard about Pimpon from kids, okay
+193.520000	196.800000	 They say they come, so I have used these three, I know the difference between these three
+196.800000	201.280000	 I know where to use which, so today in the class we will also see which DB you should use
+201.280000	204.160000	 How you can improve your performance, okay, we will react to that
+204.160000	208.080000	 Then there is retrieval, people say retrieval has a big role, okay
+208.080000	214.800000	 And retrieval is that the way your data is seen, the shape of the store, you must search for retrieval
+214.800000	219.680000	 Do you understand, okay, multiply that and see if the database is in your unstructured format
+219.680000	223.600000	 It is not in the right transfecture, it is not in the tree format, retrieval will be slow, okay
+223.600000	229.120000	 So it is not like that, retrieval has a big role and DB is like that, okay, you will improve your performance, no problem
+229.120000	238.400000	 This is my personal opinion, okay, these three things decide how your performance is, okay, it is too much
+238.400000	242.000000	 Model also decides, model is the brain, it is reasoning, it answers it, okay
+242.000000	246.480000	 But for the sake of orchestration, not for the reasoning, for the engine's purpose I am telling you
+246.480000	250.160000	 That how you use these three things in the right transfecture
+253.200000	255.920000	 I will show you in chunks how it is done, okay
+255.920000	259.920000	 I will talk to you later, you can use this text loader, Langchain provides a lot of text loader
+259.920000	266.960000	 To load PDFs, you have simple, you can take text loader, you can load the text and you will get it in this format, okay
+266.960000	272.960000	 By the way, I personally used Langchain three months ago when I was doing research on a small system
+272.960000	276.560000	 On the lock, okay, so I made a react system with knowledge graph, okay
+276.560000	279.760000	 So the PDF loaders of this Langchain are not of much use
+279.760000	283.600000	 So I used my PDFs and other libraries, their loaders are doing a good job
+283.600000	287.120000	 Lastly, whatever things are very good in Langchain, okay
+287.120000	289.760000	 You can mix things and run it, okay
+289.760000	292.560000	 Don't be totally dependent on this Langchain, okay
+292.560000	296.160000	 So my performance model was going zero, okay
+296.160000	298.240000	 I thought I made all the pipelines right, okay
+298.240000	300.560000	 I saw the text, it has Chinese written in it
+300.560000	303.600000	 I said I didn't pick it up, Chinese, as it is made, samples are made
+303.600000	306.640000	 Later I found out that my PDF loader is bad, okay
+306.640000	309.200000	 I changed it
+309.200000	312.640000	 You have to load your PDF, you have to store the documents in your list, okay
+312.640000	316.400000	 You have the PDF loader, you can load different loads, you can load more data from CSC
+316.400000	320.240000	 From Word, from Web, from JSON, from text, you can load more data from everything, kids
+320.240000	322.880000	 The loader has become very fast, okay
+322.880000	326.560000	 Then the main thing, I told you, text splitter, okay
+326.560000	328.720000	 How to split the text, okay
+328.720000	332.160000	 Although I will tell you a little bit about this, okay
+332.160000	334.480000	 We will read a little bit next week because
+334.480000	340.240000	 By changing the type of text splitter, the REC name changes, okay, REC becomes a new type, okay
+340.240000	343.040000	 But I will give you a little overview of what text splitter is
+343.040000	347.120000	 Look kids, let's suppose I have 1000 PDFs, okay
+347.120000	348.960000	 What do I have to do, I have to question, why I don't have to do it
+348.960000	351.680000	 I talk about the data set of law, like I was researching
+351.680000	357.680000	 I say that under article 22, these things, tell me if this thing is allowed, okay
+357.680000	362.160000	 What will it do, in PDFs you will see that articles 22 come under which law
+362.160000	365.040000	 Which law comes under which law, okay, categories of law, okay
+365.040000	367.840000	 It will go into that lock, it will search PDF in it
+367.840000	370.240000	 It will go into that PDF, it will search pages in it
+370.240000	372.160000	 After searching pages, it will search paragraphs
+372.160000	374.880000	 After searching paragraphs, it will search that sentence
+374.880000	376.560000	 Then it will fetch it from that
+376.560000	379.520000	 It happens like this, okay, I am telling you, it happens like this
+379.520000	382.400000	 What does text splitter do, how do we split it
+382.400000	386.880000	 If you think what I am doing, I am storing only one embedding of every PDF
+386.880000	389.680000	 I am storing one embedding of the entire PDF, okay
+389.680000	394.160000	 So when I talk about extracting text from it, it will pick up the entire PDF
+394.160000	396.480000	 It will not pick up the main specific thing, okay
+396.480000	401.200000	 We need to split text in such a way that the data I have
+401.200000	404.240000	 Okay, it should be divided context-wise
+404.240000	406.880000	 If one context is coming, then it becomes one document
+406.880000	409.200000	 If the second context is starting, then it becomes another document, okay
+409.200000	412.640000	 You have to divide it like this, neither it should be a very big sentence
+412.640000	415.680000	 Because if it is a very big sentence, embedding is a small vector
+415.680000	417.840000	 Let's suppose it is a vector of 100, okay
+417.840000	420.720000	 It is also a vector of embedding, how much information it can store
+420.720000	422.000000	 Do you understand, okay
+422.000000	426.640000	 So according to the size of your embedding vector, you set the size of the sentence, okay
+426.640000	430.800000	 The size of the embedding vector will tell you the performance of your model, okay
+430.800000	437.040000	 And secondly, if the size of your text is big, then you should know that your window size should be enough
+437.040000	439.040000	 So that you can store it, okay
+439.040000	441.840000	 Look at your model, the context of your model is as big as the window, okay
+441.840000	444.640000	 You have to look at the factor of these things, do you understand what I am saying
+444.640000	448.160000	 So, you have to look at the factor of these things, do you understand what I am saying
+506.160000	508.160000	 Sir, is it done?
+508.160000	510.160000	 I don't know, we are trying to do it in such a way
+512.160000	514.160000	 I didn't think of it
+516.160000	518.160000	 Not yet, not yet, not yet
+518.160000	520.160000	 Okay, kids, what I had told you, we have to divide the chance like this
+524.160000	526.160000	 We have better semantic meaning
+526.160000	528.160000	 We have better context, because it is within the limit
+528.160000	530.160000	 Okay, apart from that, we have more precise retrieval
+1200.160000	1201.371688	 Thank you.
+1200.860957	1207.860957	 You can use it as a close source or use it as a model for Olamas. You can use it as a
+1207.860957	1212.860957	 link to import Olamas. You can use it as a hugging page. The hugging page was the most
+1212.860957	1215.860957	 popular in the market. It was only for Olamas. It was not there. It was only for Olamas.
+1215.860957	1218.860957	 They are the only ones who have a hugging page. But nowadays, Olamas are more popular. There
+1218.860957	1223.860957	 are many different models. Like Coin. People are able to use it well. It gives you user
+1223.860957	1232.860957	 funding. It also gives you its API. It also gives you a desktop. It also gives you an
+1232.860957	1237.860957	 app. You can install it and select a model for Olamas. You cannot chat with it. It also
+1237.860957	1243.860957	 gives you text management. You can use it as a hugging page. I have given you an example
+1243.860957	1247.860957	 of a hugging page. There is no difference. If you import Olamas here, you can use it with
+1247.860957	1254.860957	 Olamas.
+1679.860957	1684.860957	 .
+2824.860957	2826.837270	 Thank you.

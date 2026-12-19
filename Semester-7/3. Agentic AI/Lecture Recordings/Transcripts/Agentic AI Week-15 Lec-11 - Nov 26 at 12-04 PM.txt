@@ -1,0 +1,392 @@
+0.000000	10.000000	 which is very easy work. If you don't tell him the pattern then he will not identify the pattern and will try to do it again.
+10.000000	17.000000	 This is costly as compared to the one time court.
+17.000000	20.000000	 It will always cost money on a call.
+20.000000	23.000000	 The second thing is that trust cannot be done on this.
+23.000000	26.000000	 Trust can be done on the court because I have taken it.
+26.000000	29.000000	 There are changes in it and if there is a problem then I can direct it.
+29.000000	34.000000	 But there is a problem and I can tell him but he does not resort to technical issues.
+34.000000	36.000000	 How is the problem coming and why is it coming.
+36.000000	39.000000	 He can talk about the wordings but he cannot see it for technical reasons.
+39.000000	41.000000	 This is the problem.
+41.000000	48.000000	 But the last thing is that there is a problem in this.
+48.000000	50.000000	 That is why we have to deal with it.
+50.000000	53.000000	 Now let's talk about the first thing.
+53.000000	56.000000	 Why do we use the second thing?
+56.000000	59.000000	 How do we make it a good job?
+59.000000	61.000000	 How can we make it a good job?
+61.000000	63.000000	 There are basic properties in this.
+63.000000	65.000000	 You can write anything else.
+65.000000	71.000000	 The basic properties are that we should have one judge to check one parameter.
+71.000000	74.000000	 I am telling you that you have to check the faithfulness.
+74.000000	77.000000	 You have to check the politeness.
+77.000000	79.000000	 You have to check the importance of this.
+79.000000	81.000000	 You have to do ten things.
+81.000000	84.000000	 You have to do one thing for the faithfulness.
+84.000000	86.000000	 You have to do ten things for the completeness.
+86.000000	88.000000	 You have to do ten things for the faithfulness.
+88.000000	91.000000	 But you have to do ten things for the faithfulness.
+91.000000	94.000000	 Now let's talk about the complete rubric.
+94.000000	96.000000	 What should we do for this?
+96.000000	100.000000	 We should tell him that it is a complete rubric.
+100.000000	102.000000	 We are not talking about the future.
+102.000000	105.000000	 For example, we should tell him that this is his policy.
+105.000000	107.000000	 You have to work according to this.
+107.000000	109.000000	 You have to take the whole rubric.
+109.000000	111.000000	 The reason for this is the wordings.
+111.000000	115.000000	 When I was working in LL, I used to work in LL.
+115.000000	116.000000	 I used to work in LL.
+118.000000	120.000000	 When I was working in LL, I used to work in LL.
+126.000000	128.000000	 I used to work in LL.
+128.000000	130.000000	 When I was working in LL, I used to work in LL.
+797.000000	799.000000	 I used to work in LL.
+799.000000	801.000000	 When I was working in LL, I used to work in LL.
+1381.000000	1383.000000	 Why do we need human evaluation?
+1383.000000	1385.000000	 I said that judge is the same thing.
+1385.000000	1387.000000	 We started with human evaluation.
+1387.000000	1389.000000	 We calibrated it with LL.
+1389.000000	1391.000000	 We calibrated it with judge.
+1391.000000	1393.000000	 Now, the problem is that when we are doing it,
+1393.000000	1395.000000	 we don't have any problem with it.
+1395.000000	1397.000000	 We have expenses.
+1400.000000	1402.000000	 First of all, we have...
+1402.000000	1404.000000	 How do we use humans?
+1404.000000	1406.000000	 We create the golden labels.
+1408.000000	1410.000000	 We have these things.
+1410.000000	1412.000000	 As per that, we look at LL.
+1412.000000	1414.000000	 What happens in LL?
+1414.000000	1416.000000	 We use a random sample.
+1416.000000	1418.000000	 As I told you a few years ago.
+1418.000000	1419.000000	 You can do this too.
+1419.000000	1421.000000	 You can create a silver data set.
+1421.000000	1423.000000	 You can correct the random sample.
+1423.000000	1425.000000	 You can compare it with humans.
+1425.000000	1427.000000	 Because you can't complete the whole data.
+1427.000000	1429.000000	 Otherwise, you can validate it with the whole human.
+1429.000000	1431.000000	 There are people who validate the whole data with humans.
+1431.000000	1432.000000	 There are judges who validate it.
+1432.000000	1433.000000	 There is no use.
+1433.000000	1435.000000	 The time is very short.
+1435.000000	1437.000000	 What is the work of humans?
+1437.000000	1441.000000	 If we have two judges who use humans.
+1441.000000	1443.000000	 The judge says unknown.
+1443.000000	1445.000000	 We have to resolve that dispute.
+1445.000000	1446.000000	 The judge says unknown.
+1446.000000	1447.000000	 What should be the answer to that?
+1447.000000	1450.000000	 We have to learn after that.
+1450.000000	1454.000000	 Other than that, we have a lot of LL.
+1454.000000	1456.000000	 We give A variant and B variant.
+1456.000000	1459.000000	 We can use humans to decide the order.
+1459.000000	1462.000000	 We can do this too.
+1462.000000	1464.000000	 We can try to find a period type.
+1464.000000	1466.000000	 We tell LL from the things we know.
+1466.000000	1468.000000	 We don't tell them anything.
+1468.000000	1470.000000	 We force failure on the run time.
+1470.000000	1474.000000	 We can use it to find it.
+1474.000000	1480.000000	 To make it reliable.
+1480.000000	1483.000000	 We should have the same rubles.
+1483.000000	1485.000000	 The judges who use humans.
+1485.000000	1488.000000	 Apart from that, we have two generators.
+1488.000000	1490.000000	 There is overlapping.
+1490.000000	1493.000000	 We have a caposcore.
+1493.000000	1497.000000	 When we calculate the caposcore.
+1497.000000	1499.000000	 We have to keep them blind.
+1499.000000	1501.000000	 We don't tell them LL.
+1501.000000	1503.000000	 This is the human score or your score.
+1503.000000	1505.000000	 This is what we do with human evolution.
+1505.000000	1508.000000	 But it is very expensive to do human evolution.
+1508.000000	1510.000000	 We will take a lot of time.
+1510.000000	1513.000000	 We don't have time for LL.
+1513.000000	1515.000000	 What are we doing for human?
+1515.000000	1516.000000	 We need energy.
+1516.000000	1518.000000	 We need to relax.
+1518.000000	1520.000000	 We need to perform well again.
+1520.000000	1522.000000	 We don't have time for LL.
+1522.000000	1524.000000	 We pay less cost to LL.
+1524.000000	1526.000000	 You can see for yourself.
+1526.000000	1528.000000	 All the work you can do.
+1528.000000	1530.000000	 Personal assistant.
+1530.000000	1532.000000	 You can do all your work.
+1532.000000	1534.000000	 What is the cost of a personal assistant?
+1534.000000	1537.000000	 It will cost you $50,000.
+1537.000000	1539.000000	 The minimum is $50,000.
+1539.000000	1541.000000	 You can see anything.
+1541.000000	1544.000000	 But what is the cost of LL?
+1544.000000	1545.000000	 $5,000.
+1545.000000	1547.000000	 $4,000 and $2,000.
+1547.000000	1549.000000	 All the work you can do.
+1549.000000	1552.000000	 You can handle your daily tasks.
+1552.000000	1554.000000	 You can schedule meetings.
+1554.000000	1556.000000	 You can plan new meetings.
+1556.000000	1558.000000	 You can mail everyone.
+1558.000000	1561.000000	 The mail faster than your simple task.
+1561.000000	1564.000000	 You can keep it active for 24 hours.
+1564.000000	1566.000000	 When the mail is triggered.
+1566.000000	1568.000000	 You can generate replies.
+1568.000000	1570.000000	 I have used it.
+1570.000000	1572.000000	 But you don't have to keep it.
+1572.000000	1577.000000	 I think it will be too late.
+2201.000000	2202.000000	 Is this formula simple?
+2202.000000	2203.000000	 Yes.
+2203.000000	2204.000000	 I will tell you the formula.
+2204.000000	2206.000000	 In the last class, the child was confused.
+2206.000000	2207.000000	 I will create it from here.
+2207.000000	2208.000000	 It is easy to talk.
+2208.000000	2210.000000	 We were calculating in the last class.
+2210.000000	2211.000000	 I got it.
+2211.000000	2212.000000	 We have the formula.
+2212.000000	2214.000000	 If we talk about the past, add it.
+2214.000000	2221.000000	 So 1-n-c over k.
+2221.000000	2224.000000	 And over mk.
+2224.000000	2226.000000	 I am not representing this.
+2226.000000	2231.000000	 I am representing the total number of K.
+2231.000000	2234.000000	 If I have 10 tries and K is 4.
+2234.000000	2236.000000	 Then how many payoffs can I get from 4-4?
+2236.000000	2238.000000	 If I have PTT.
+2238.000000	2240.000000	 We can talk about that.
+2240.000000	2241.000000	 What am I representing?
+2241.000000	2242.000000	 This is what I am telling you.
+2242.000000	2245.000000	 I have 5 cases of C.
+2245.000000	2249.000000	 So I am telling you that there are failed cases.
+2249.000000	2250.000000	 Do you understand?
+2250.000000	2252.000000	 1-
+2252.000000	2255.000000	 I have failed and total.
+2255.000000	2258.000000	 I am taking out the total rate.
+2258.000000	2260.000000	 What will be the rest of the cases?
+2260.000000	2262.000000	 What will be the past cases?
+2262.000000	2264.000000	 What will happen in 1-1?
+2264.000000	2265.000000	 It will be past.
+2265.000000	2266.000000	 So it can be easy.
+2266.000000	2267.000000	 What is the other one?
+2267.000000	2268.000000	 It is simple.
+2268.000000	2270.000000	 Total past rate.
+2270.000000	2271.000000	 It can be 7.
+2271.000000	2272.000000	 It can be 5.
+2272.000000	2273.000000	 It can be 4.
+2273.000000	2274.000000	 Past can be.
+2274.000000	2277.000000	 The combination that I have is 4-4.
+2277.000000	2278.000000	 Because it is such a combination.
+2278.000000	2281.000000	 And here I have total number of cases.
+2281.000000	2283.000000	 I will divide them.
+2283.000000	2285.000000	 If we take two examples.
+2285.000000	2286.000000	 I will show you.
+2286.000000	2290.000000	 Because I confused the last class.
+2290.000000	2291.000000	 The first example is given.
+2291.000000	2292.000000	 I will put it here.
+2292.000000	2293.000000	 I will put the second one there.
+2293.000000	2295.000000	 I have the first example.
+2295.000000	2297.000000	 I have 10 cases.
+2297.000000	2298.000000	 Total number of cases.
+2298.000000	2300.000000	 I will test it for 10 times.
+2300.000000	2301.000000	 Total is 6.
+2301.000000	2303.000000	 But I will give the first task.
+2303.000000	2305.000000	 I have tried it for 10 times.
+2305.000000	2308.000000	 I had passed it for 5-10 times.
+2308.000000	2310.000000	 I had passed it for 5 times.
+2310.000000	2312.000000	 I have case for 2-4.
+2312.000000	2313.000000	 10 over 4.
+2313.000000	2314.000000	 You have to divide it.
+2314.000000	2315.000000	 Total number of cases.
+2315.000000	2316.000000	 It is 10.
+2316.000000	2317.000000	 It is very easy.
+2317.000000	2318.000000	 Do you remember?
+2318.000000	2322.000000	 n factorial over k factorial.
+2322.000000	2325.000000	 n minus k factorial.
+2325.000000	2326.000000	 Like this.
+2326.000000	2328.000000	 Now we will divide it.
+2328.000000	2330.000000	 What will we do for that?
+2330.000000	2332.000000	 And here I have 5 over 4.
+2332.000000	2333.000000	 I am telling you.
+2333.000000	2335.000000	 I have 5 over 4.
+2335.000000	2337.000000	 I have 4 over 4.
+2337.000000	2339.000000	 How many chances of passing it?
+2339.000000	2341.000000	 You can get 5 times.
+2341.000000	2343.000000	 I will tell you.
+2343.000000	2345.000000	 I have passed it.
+2345.000000	2346.000000	 Sorry.
+2346.000000	2348.000000	 After that we will see the failure.
+2348.000000	2349.000000	 What happens?
+2349.000000	2354.000000	 I have 1 minus 5 over 4.
+2354.000000	2356.000000	 What happens if we fail?
+2356.000000	2359.000000	 If we talk about f here.
+2359.000000	2362.000000	 This is also 5 over 5.
+2362.000000	2363.000000	 I have the same thing.
+2363.000000	2365.000000	 I have 5 over 10.
+2365.000000	2367.000000	 0, 9, 7, 6.
+2367.000000	2369.000000	 I have some different examples.
+2369.000000	2371.000000	 Let's suppose I had case.
+2371.000000	2375.000000	 I have 2 more cases.
+2375.000000	2377.000000	 7 over 10.
+2377.000000	2379.000000	 We can do 7 over 10 or 8 over 10.
+2379.000000	2380.000000	 What can we do?
+2380.000000	2384.000000	 I have a chance.
+2384.000000	2386.000000	 8 over 10.
+2386.000000	2389.000000	 I have 8 over 10.
+2389.000000	2390.000000	 8 over 10.
+2391.000000	2394.000000	 Let's see if we can calculate it.
+2394.000000	2397.000000	 We can calculate it in the mobile.
+2397.000000	2400.000000	 I have n over 10.
+2400.000000	2402.000000	 C over 8.
+2402.000000	2403.000000	 F over 2.
+2403.000000	2404.000000	 2.
+2404.000000	2405.000000	 No failure.
+2405.000000	2407.000000	 K over 4.
+2407.000000	2409.000000	 If we talk about pass at K.
+2409.000000	2411.000000	 It is a formula.
+2411.000000	2413.000000	 1 minus 4.
+2413.000000	2414.000000	 1 minus.
+2414.000000	2416.000000	 What will happen above?
+2416.000000	2420.000000	 N minus C.
+2420.000000	2422.000000	 2 over 10.
+2422.000000	2424.000000	 What will happen here?
+2424.000000	2431.000000	 2 over 4.
+2431.000000	2433.000000	 What do we have here?
+2433.000000	2434.000000	 10 over 4.
+2434.000000	2436.000000	 I made a mistake.
+2436.000000	2439.000000	 We were calculating this.
+2441.000000	2444.000000	 You remember the rule of combination.
+2444.000000	2447.000000	 We can say that this variable is big.
+2447.000000	2448.000000	 This is very small.
+2448.000000	2450.000000	 What is the answer?
+2450.000000	2451.000000	 0.
+2452.000000	2453.000000	 The answer is 0.
+2453.000000	2455.000000	 If we calculate it.
+2455.000000	2456.000000	 0, 1, 0, 4, 4, 6.
+2456.000000	2457.000000	 Something like that.
+2457.000000	2459.000000	 But in mathematics.
+2459.000000	2460.000000	 This is the rule.
+2460.000000	2461.000000	 If this is big.
+2461.000000	2462.000000	 If this is small.
+2462.000000	2463.000000	 What is the answer?
+2463.000000	2464.000000	 0.
+2464.000000	2466.000000	 Because if I have 4.
+2466.000000	2467.000000	 I have a total case.
+2467.000000	2468.000000	 I am picking 4.
+2468.000000	2471.000000	 There are chances of passing 2 out of them.
+2471.000000	2473.000000	 I have 2.
+2473.000000	2475.000000	 I have 2 black.
+2475.000000	2476.000000	 Partisans have white.
+2476.000000	2477.000000	 So tell me.
+2477.000000	2479.000000	 What are the chances of passing 4 out of them?
+2479.000000	2481.000000	 It can be that the one you are missing.
+2481.000000	2482.000000	 It can be that.
+2482.000000	2484.000000	 Is there a chance of failure?
+2484.000000	2485.000000	 No.
+2485.000000	2486.000000	 Then I will have 0.
+2486.000000	2487.000000	 Is it like that?
+2487.000000	2488.000000	 So this case will be 0.
+2488.000000	2490.000000	 Actually it was 0.004.
+2490.000000	2491.000000	 Something like that.
+2491.000000	2493.000000	 We made a mistake in the last class.
+2493.000000	2495.000000	 You will have to take this lecture.
+2499.000000	2503.000000	 This is total.
+2503.000000	2505.000000	 What will be the score?
+2505.000000	2506.000000	 It will be 1.
+2506.000000	2507.000000	 What is the pass at K?
+2507.000000	2508.000000	 1.
+2508.000000	2509.000000	 Pass on K.
+2509.000000	2511.000000	 What will be the score?
+2511.000000	2512.000000	 It will be simple.
+2512.000000	2513.000000	 I will have 8.
+2513.000000	2514.000000	 4.
+2514.000000	2515.000000	 Down.
+2515.000000	2518.000000	 I will have to say 2.
+2518.000000	2519.000000	 10.
+2519.000000	2520.000000	 4.
+2520.000000	2521.000000	 Look at 8.4.
+2521.000000	2522.000000	 What is the answer?
+2522.000000	2523.000000	 1.
+2523.000000	2526.000000	 70.
+2526.000000	2527.000000	 4.
+2527.000000	2528.000000	 2.
+2528.000000	2529.000000	 I have this one.
+2529.000000	2530.000000	 If I have 0.
+2530.000000	2531.000000	 3.
+2531.000000	2532.000000	 Something like that.
+2532.000000	2533.000000	 So pass at K.
+2533.000000	2534.000000	 Pass on K.
+2534.000000	2535.000000	 It is very simple.
+2535.000000	2537.000000	 I have used it in the last class.
+2537.000000	2539.000000	 I had not been able to do it properly.
+2539.000000	2541.000000	 I was trying to do it with stress.
+2541.000000	2543.000000	 So it will be all right.
+2543.000000	2545.000000	 Which number should we use?
+2545.000000	2547.000000	 Where should we use which number?
+2547.000000	2548.000000	 Let's talk about this.
+2548.000000	2550.000000	 I will take 5 extra.
+2550.000000	2552.000000	 Because there is a little left.
+2552.000000	2554.000000	 Otherwise I will have to take an extra class.
+2554.000000	2556.000000	 Maybe that is also a class extra.
+2556.000000	2558.000000	 Because I don't think I will be able to cover this thing.
+2558.000000	2560.000000	 It can't be.
+2560.000000	2562.000000	 All right.
+2562.000000	2564.000000	 It is a class for Tuesday.
+2565.000000	2570.000000	 You don't know whether the syllabus is over or not.
+2570.000000	2572.000000	 Let me finish the evaluation.
+2572.000000	2574.000000	 It is too early.
+2574.000000	2575.000000	 Okay.
+2575.000000	2577.000000	 Where should we use pass at K?
+2577.000000	2578.000000	 Where should we use it?
+2578.000000	2579.000000	 Let me give you an example.
+2579.000000	2581.000000	 I said that the coding assistant uses pass at K.
+2581.000000	2584.000000	 And I said that the customer support agent uses pass at K.
+2584.000000	2585.000000	 Pass on K.
+2585.000000	2586.000000	 Why?
+2586.000000	2587.000000	 Close it.
+2587.000000	2589.000000	 Why do you keep it open?
+2589.000000	2591.000000	 What is the use of this?
+2593.000000	2595.000000	 Let me see.
+2595.000000	2597.000000	 What is the use of this?
+2601.000000	2604.000000	 Okay.
+2604.000000	2606.000000	 Tell me what I was talking about.
+2606.000000	2608.000000	 What is the use of this?
+2608.000000	2609.000000	 Close it.
+2609.000000	2610.000000	 What is the use of this?
+2610.000000	2611.000000	 Close it.
+2611.000000	2612.000000	 What is the use of this?
+2612.000000	2613.000000	 Close it.
+2613.000000	2614.000000	 What is the use of this?
+2614.000000	2615.000000	 Close it.
+2615.000000	2616.000000	 What is the use of this?
+2616.000000	2617.000000	 Close it.
+2617.000000	2618.000000	 What is the use of this?
+2618.000000	2619.000000	 Close it.
+2619.000000	2620.000000	 What is the use of this?
+2620.000000	2621.000000	 Close it.
+2621.000000	2622.000000	 What is the use of this?
+2622.000000	2623.000000	 Close it.
+2623.000000	2624.000000	 What is the use of this?
+2624.000000	2625.000000	 Close it.
+2625.000000	2626.000000	 What is the use of this?
+2626.000000	2627.000000	 Close it.
+2627.000000	2628.000000	 What is the use of this?
+2628.000000	2629.000000	 Close it.
+2629.000000	2630.000000	 What is the use of this?
+2630.000000	2631.000000	 Close it.
+2631.000000	2632.000000	 What is the use of this?
+2632.000000	2633.000000	 Close it.
+2633.000000	2634.000000	 What is the use of this?
+2634.000000	2635.000000	 Close it.
+2635.000000	2636.000000	 What is the use of this?
+2636.000000	2637.000000	 Close it.
+2637.000000	2638.000000	 What is the use of this?
+2638.000000	2639.000000	 Close it.
+2639.000000	2640.000000	 What is the use of this?
+2640.000000	2641.000000	 Close it.
+2641.000000	2642.000000	 What is the use of this?
+2642.000000	2643.000000	 Close it.
+2643.000000	2644.000000	 What is the use of this?
+2644.000000	2645.000000	 Close it.
+2647.000000	2653.000000	 If we miss one, we have a big loss, so we should put more penalties on the score.
+2653.000000	2656.000000	 So we use Pass at K in that case.
+2656.000000	2664.000000	 What can we do? We can use Pass at K with safety gates and Pass at 1 with Pass at K.
+2664.000000	2668.000000	 Pass on K can use Pass at K with safety gates.
+2668.000000	2677.000000	 So we can use Pass at K with safety gates and pass at K with safety gates.
+2712.000000	2717.000000	 So let's see the evaluation. Let's see one score.
+2717.000000	2721.000000	 If we miss one, we have a lot of penalties.
+2721.000000	2725.000000	 We will see one thing more.
+2725.000000	2732.000000	 We only see that we have a total success rate.
+2732.000000	2737.000000	 We see total cost of all trials divided by the number of success trials.
+2737.000000	2744.000000	 We see total cost of trials divided by the number of success trials divided by the number of trials.
+2744.000000	2751.000000	 We see total cost of trials divided by the number of trials divided by the number of trials.
+2759.000000	2766.000000	 We will see one more score.
+2766.000000	2775.000000	 We will see total cost of trials divided by the number of trials divided by the number of trials.

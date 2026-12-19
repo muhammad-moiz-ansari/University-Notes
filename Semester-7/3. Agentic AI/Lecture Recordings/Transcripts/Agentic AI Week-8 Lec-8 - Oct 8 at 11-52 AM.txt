@@ -1,0 +1,267 @@
+0.000000	4.000000	 So I had to go to all three agents and make changes first, because the tool was connected to all three agents.
+4.000000	7.000000	 Now the two services that are provided to me, they are all connected to each other.
+7.000000	11.000000	 And what I do is, I make changes at the same place, and all of them are reflected.
+11.000000	13.000000	 It becomes a centralized system.
+13.000000	15.000000	 Did anyone else tell you the benefits of this?
+15.000000	21.000000	 I told you that there is a myth, which I also cleared. What was it?
+21.000000	23.000000	 That there is no agent in MCP.
+23.000000	24.000000	 Exactly.
+24.000000	26.000000	 Many people claim this.
+26.000000	29.000000	 I am saying the same thing, because I had this question a lot in the previous classes.
+29.000000	31.000000	 I spent a lot of time on it.
+31.000000	33.000000	 I was expecting this from you as well.
+33.000000	35.000000	 I thought you might be confused.
+35.000000	37.000000	 But many of you think that you didn't use MCP.
+37.000000	39.000000	 He asked me the same question.
+39.000000	41.000000	 Sir, this is what MCP does.
+41.000000	44.000000	 We tell MCP that we need this tool, and MCP provides that tool.
+44.000000	48.000000	 We talk to him in a human language, and he responds to us.
+48.000000	52.000000	 And secondly, he told me that the tools that are required, we don't have to tell them.
+52.000000	55.000000	 MCP sends them themselves, and then they stop talking.
+55.000000	57.000000	 These are both myths.
+57.000000	59.000000	 You do the engineering.
+59.000000	61.000000	 Let me show you.
+61.000000	63.000000	 You do the engineering yourself.
+63.000000	65.000000	 Whatever you say, you have to call me.
+65.000000	68.000000	 And that too in proper structure, in RPC tool.
+68.000000	71.000000	 Remote procedure call to Jason.
+71.000000	74.000000	 In that, you will call me in the format.
+74.000000	76.000000	 You will tell him that I want this thing.
+76.000000	78.000000	 He will give it to you.
+78.000000	81.000000	 Otherwise, he doesn't understand any human language.
+81.000000	83.000000	 And you decide this thing.
+83.000000	85.000000	 Your model decides which tool you want.
+85.000000	87.000000	 MCP doesn't decide anything.
+87.000000	89.000000	 MCP is just the engineering floor.
+89.000000	91.000000	 Remember this.
+91.000000	94.000000	 If you have any confusion, you can ask me.
+94.000000	99.000000	 I have implemented a small code.
+99.000000	105.000000	 Let me show you.
+105.000000	108.000000	 I will do this much more.
+108.000000	110.000000	 In the last class.
+110.000000	127.000000	 [INAUDIBLE]
+127.000000	131.000000	 I will tell you the flow in the last class.
+131.000000	160.000000	 [INAUDIBLE]
+160.000000	162.000000	 This is what I did.
+162.000000	165.000000	 Let me show you the file structure.
+165.000000	167.000000	 What do I have?
+167.000000	188.000000	 [INAUDIBLE]
+188.000000	192.000000	 At the start, no one is using MCP.
+192.000000	196.000000	 I will just tell you the concept of MCP.
+196.000000	198.000000	 What else do I have?
+198.000000	200.000000	 Let me tell you.
+200.000000	204.000000	 [INAUDIBLE]
+204.000000	207.000000	 I have different servers.
+207.000000	210.000000	 I have made a server.
+210.000000	213.000000	 In the last class, I showed you a small code.
+213.000000	216.000000	 [INAUDIBLE]
+216.000000	218.000000	 I have several files.
+218.000000	220.000000	 Let me show them to you.
+220.000000	222.000000	 I have several local files.
+222.000000	224.000000	 I have tools.
+224.000000	227.000000	 I have calculator tools.
+227.000000	229.000000	 I have MCP tools.
+229.000000	231.000000	 MCP.tools.
+231.000000	233.000000	 I have tools in MCP.
+233.000000	235.000000	 You have to add anything you want.
+235.000000	237.000000	 Add MCP.tools.
+237.000000	239.000000	 I showed you in the last class.
+239.000000	242.000000	 You have MCP.tools.
+242.000000	245.000000	 I have tools.
+247.000000	255.000000	 [INAUDIBLE]
+255.000000	257.000000	 I have one server.
+257.000000	259.000000	 I have this server.
+259.000000	270.000000	 [INAUDIBLE]
+634.000000	640.120000	 as a client I can get the name and the client
+640.120000	642.120000	 so what do I have in my hand, it's simple
+642.120000	648.340000	 client.list of tools, I can get them
+648.340000	650.340000	 simply this is syntax
+650.340000	653.640000	 this is syntax, this is list of tools
+653.640000	657.340000	 I can get the tool, I can print the name of the tools
+657.340000	661.000000	 and the other thing, if I select the client
+661.000000	664.160000	 both the clients will see, this is the loop
+664.160000	666.160000	 there are two clients in one client
+666.160000	669.200000	 one is an HTTP client and the other is a local client
+669.200000	671.980000	 so what is he doing, he will list both the tools
+671.980000	673.980000	 first one tool and then the other tool
+673.980000	675.980000	 see the name is coming and the tool is coming
+675.980000	677.980000	 I will turn off the computer
+677.980000	681.520000	 let's see if I can get the name of the tool
+681.520000	683.520000	 let's see if I can get the tool
+683.520000	685.520000	 let's see if I can get the name of the tool
+1775.158389	1777.158389	 I knew I had to say something.
+1777.158389	1779.158389	 Okay, let's go.
+1779.158389	1783.158389	 I have turned on the prompt.
+1783.158389	1785.158389	 It is working.
+1785.158389	1787.158389	 But no MCP server was calling here.
+1787.158389	1789.158389	 It is calling again.
+1789.158389	1791.158389	 No, it is not.
+1791.158389	1793.158389	 MCP server was calling up there,
+1793.158389	1795.158389	 and we got the prompts.
+1795.158389	1797.158389	 Got prompts in concept prompt,
+1797.158389	1799.158389	 got prompt message,
+1799.158389	1801.158389	 and it is calling it.
+1801.158389	1803.158389	 I was thinking MCP is not being called here.
+1803.158389	1805.158389	 We have prompts in our school,
+1805.158389	1807.158389	 we will use them here.
+1807.158389	1809.158389	 You can use prompts and resort like this.
+1809.158389	1815.158389	 We have seen calls in two servers,
+1815.158389	1817.158389	 I have given the recipe example
+1817.158389	1819.158389	 so that you can call it.
+1819.158389	1821.158389	 This is a parallel call.
+1821.158389	1823.158389	 It is not like one server is chopped
+1823.158389	1825.158389	 one time and the other time.
+1825.158389	1827.158389	 We don't have the async use,
+1827.158389	1829.158389	 remember that.
+1829.158389	1831.158389	 Async means we have two things parallel.
+1831.158389	1833.158389	 And await is the same.
+1833.158389	1835.158389	 We have a program,
+1835.158389	1837.158389	 phone talk,
+1837.158389	1839.158389	 two Americans,
+1839.158389	1841.158389	 await async,
+1841.158389	1843.158389	 client is running locally,
+1843.158389	1845.158389	 and client is running async.
+1845.158389	1847.158389	 Both will run parallel,
+1847.158389	1849.158389	 and you will resort.
+1849.158389	1851.158389	 Sir, you were saying
+1851.158389	1853.158389	 that in the first line-chain,
+1853.158389	1855.158389	 both servers can run concurrently.
+1855.158389	1857.158389	 But we have the async function
+1857.158389	1859.158389	 from a long time ago.
+1859.158389	1861.158389	 Yes, both can run parallel.
+1861.158389	1863.158389	 But we have local calls and server async.
+1863.158389	1865.158389	 They had the functionality,
+1865.158389	1867.158389	 I am not saying that they didn't.
+1867.158389	1869.158389	 Async is for calling two functions.
+1869.158389	1871.158389	 Local functions.
+1871.158389	1873.158389	 Servers don't run.
+1873.158389	1875.158389	 Servers crash.
+1875.158389	1877.158389	 Either local servers crash,
+1877.158389	1879.158389	 or steamable.
+1879.158389	1881.158389	 One of them always crashes.
+1881.158389	1883.158389	 Servers don't run.
+1883.158389	1885.158389	 You get an error that the server is not running.
+1885.158389	1887.158389	 Now the backend server is running.
+1887.158389	1889.158389	 You have to call it.
+1889.158389	1891.158389	 But running both,
+1891.158389	1893.158389	 running both on the same machine,
+1893.158389	1895.158389	 was not happening.
+1895.158389	1897.158389	 One server runs and the other crashes.
+1897.158389	1899.158389	 Port is one.
+1899.158389	1901.158389	 It is for steamable.
+1901.158389	1903.158389	 That was a problem.
+1903.158389	1905.158389	 But I am running a local server
+1905.158389	1907.158389	 in the same code.
+1907.158389	1909.158389	 And I am accessing the steamable.
+1909.158389	1911.158389	 It crashes.
+1911.158389	1913.158389	 The system doesn't understand it.
+1913.158389	1915.158389	 The code was not that strong.
+1915.158389	1917.158389	 It has a lot of issues.
+1917.158389	1919.158389	 I searched it a lot.
+1919.158389	1921.158389	 While coding in the class,
+1921.158389	1923.158389	 I ran both servers.
+1923.158389	1925.158389	 Then I saw it again.
+1925.158389	1927.158389	 It crashed in the class.
+1927.158389	1929.158389	 I went back and tried to fix it.
+1929.158389	1931.158389	 I ran it again and again.
+1931.158389	1933.158389	 It was not reliable.
+1933.158389	1935.158389	 I searched it online.
+1935.158389	1937.158389	 Later I realized that it is not just my problem.
+1937.158389	1939.158389	 It is the problem of lanching itself.
+1939.158389	1941.158389	 But as I am telling you,
+1941.158389	1943.158389	 it is very reliable.
+1943.158389	1945.158389	 You can run multiple servers.
+1945.158389	1947.158389	 You can run multiple ports on steamable servers.
+1947.158389	1949.158389	 There is no issue with it.
+1949.158389	1951.158389	 It runs very stable.
+1951.158389	1953.158389	 Quick response.
+1953.158389	1955.158389	 When the port stops,
+1955.158389	1957.158389	 the main system comes.
+1957.158389	1959.158389	 I don't know why.
+1959.158389	1961.158389	 It takes 1-2 minutes to charge.
+1961.158389	1965.158389	 I have told you about MCP.
+1965.158389	1967.158389	 The main thing is MCP use.
+1967.158389	1969.158389	 I have told you about MCP configuration.
+1969.158389	1971.158389	 MCP is used with multi-agent system.
+1971.158389	1973.158389	 I have told you about multi-agent system.
+1973.158389	1975.158389	 Now I will give you an idea.
+1975.158389	1977.158389	 I have two examples.
+1977.158389	1979.158389	 One is weather.
+1979.158389	1981.158389	 The other is campus office.
+1981.158389	1983.158389	 After showing you the weather example,
+1983.158389	1985.158389	 I will give you a little lanching introduction.
+1985.158389	1987.158389	 I have used state.
+1987.158389	1989.158389	 I have used lanching graph.
+1989.158389	1991.158389	 Its implementation becomes very difficult.
+1991.158389	1993.158389	 Today I have a lot of codes.
+1993.158389	1995.158389	 I will share them with you.
+1995.158389	1997.158389	 I have tried many times before preparing your lecture.
+1997.158389	1999.158389	 I have told you not to use lanching graph.
+1999.158389	2001.158389	 First I will give you simple tools.
+2001.158389	2003.158389	 Then I will make files of the tools.
+2003.158389	2005.158389	 Then I will tell you that it is very complicated.
+2005.158389	2007.158389	 Children will not understand this.
+2007.158389	2009.158389	 To simplify it,
+2009.158389	2011.158389	 I will teach you lanching graph.
+2011.158389	2013.158389	 It is very easy to communicate
+2013.158389	2015.158389	 and manage the state.
+2015.158389	2017.158389	 Nowadays, things are available.
+2017.158389	2019.158389	 I will tell you what to do with scratch.
+2019.158389	2021.158389	 Today I have a scratch port.
+2021.158389	2023.158389	 I will run it.
+2023.158389	2025.158389	 I will share some money for your understanding.
+2025.158389	2027.158389	 You don't have to read it.
+2027.158389	2029.158389	 I will show you with lanching graph.
+2029.158389	2031.158389	 It is very easy to code with lanching graph.
+2031.158389	2033.158389	 I will show you.
+2033.158389	2035.158389	 First, I will show you how to choose MCP with AEM.
+2035.158389	2039.158389	 Before I tell you,
+2039.158389	2041.158389	 I will explain it to you.
+2045.158389	2047.158389	 Let me explain it to you.
+2241.158389	2252.158389	 When I pass it through this node, I should get a reply and a store. Welcome Ali.
+2252.158389	2259.158389	 I am making a simple structure so that you can understand the land graph and how it works.
+2259.158389	2275.158389	 Very soon I will be completed in the application. So first look at the top simple.
+2275.158389	2286.158389	 What do you do with it? You just have to understand that you don't have to do the code later, just look at this.
+2286.158389	2290.158389	 What do you want to do? No, you don't want to do it.
+2290.158389	2293.158389	 So that's the thing. We have gone on a bit of a spoon feeding.
+2293.158389	2298.158389	 Look at this. Don't be poor for us. You people are awake, at least you are looking at this.
+2298.158389	2300.158389	 I have made a graph. What is the name of the graph?
+2300.158389	2305.158389	 I have created a scale graph. In this, I will pass the scale.
+2305.158389	2310.158389	 First of all, I am telling you a memory. The total graph is a shared memory.
+2310.158389	2312.158389	 You can define that at the start.
+2312.158389	2317.158389	 As you saw above, I have created a scale.
+2317.158389	2321.158389	 Here you have an add node, a greet node.
+2321.158389	2324.158389	 The function that is called is a greet node.
+2324.158389	2326.158389	 I have created it above.
+2326.158389	2330.158389	 I have a greeting filter. Add node.
+2330.158389	2332.158389	 I have made only one node.
+2332.158389	2335.158389	 Start point is here.
+2335.158389	2337.158389	 Start, greet.
+2337.158389	2339.158389	 After that, I have created another node.
+2339.158389	2343.158389	 I will also go through the communication.
+2343.158389	2345.158389	 It will be compiled.
+2345.158389	2347.158389	 After compiling, I will get a graph.
+2347.158389	2351.158389	 When I move it, it will be printed.
+2351.158389	2353.158389	 Here it is with me.
+2353.158389	2355.158389	 I have run it.
+2355.158389	2357.158389	 It has been written.
+2357.158389	2359.158389	 Welcome.
+2359.158389	2362.158389	 I told you an easy thing.
+2362.158389	2364.158389	 You can print it as well.
+2364.158389	2366.158389	 You can see how the graph is made.
+2366.158389	2369.158389	 This function is also added in the land graph.
+2369.158389	2371.158389	 I will print it and show it to you.
+2371.158389	2374.158389	 This initial node has two start and end nodes.
+2374.158389	2376.158389	 Is this loop?
+2376.158389	2378.158389	 No, loop is found here.
+2378.158389	2380.158389	 No, this is the edge.
+2380.158389	2382.158389	 It has not returned to the node.
+2382.158389	2384.158389	 This is the first edge.
+2384.158389	2386.158389	 I have created only one node.
+2386.158389	2388.158389	 I have started with a greet node.
+2388.158389	2390.158389	 After that, I have created another node.
+2390.158389	2392.158389	 I am executing only one node.
+2392.158389	2394.158389	 I will also execute two or three nodes.
+2394.158389	2396.158389	 I have started with a greet node.
+2396.158389	2398.158389	 I will show you.
+2398.158389	2400.158389	 I have started with a greet node.

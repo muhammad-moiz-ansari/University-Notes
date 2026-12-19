@@ -1,0 +1,219 @@
+0.000000	5.000000	 If you have any question, please ask me in the comment section below.
+5.000000	11.000000	 In the last lecture, we have seen what kind of work an agent has in the workflow.
+11.000000	15.000000	 What kind of work a software engineer has in the organization and what kind of work a model can do.
+15.000000	18.000000	 We have explained these things and explained the roles of both.
+18.000000	22.000000	 After doing these things, we have told you about some types of tools.
+22.000000	26.000000	 We have local tools, we have EPS tools, and the private tools are MCP.
+26.000000	30.000000	 Do you remember? If you don't remember, please let us know.
+30.000000	33.000000	 We can do that in the section below.
+33.000000	35.000000	 Do you remember? Yes, sir.
+35.000000	37.000000	 Please let us know.
+37.000000	39.000000	 We have seen the tool definition.
+39.000000	41.000000	 I have told you about the local tools.
+41.000000	43.000000	 I have told you about the EPS tools.
+43.000000	45.000000	 I have told you about the private tools.
+45.000000	47.000000	 I have told you about the EPS tools.
+47.000000	49.000000	 I have told you about the control.
+1190.079610	1193.579610	 You were reporting on C++, right?
+1193.579610	1196.079610	 The same thing is happening, a new name has been given to it.
+1196.079610	1198.079610	 Then the Indians came into it.
+1198.079610	1200.079610	 The Indians did more work in it.
+1200.079610	1205.079610	 They said that there are four transformers in MCP.
+1205.079610	1207.079610	 They listen to you and talk to you.
+1207.079610	1210.079610	 I don't know, I have implemented it, but I didn't get it.
+1210.079610	1213.079610	 If you read articles, you will get a lot of things in it.
+1213.079610	1216.079610	 If you read your own Entropiq, what do you call it?
+1216.079610	1218.079610	 Entropiq has launched it, right?
+1218.079610	1221.079610	 If you read articles, you will get this thing in it.
+1221.079610	1224.079610	 Remote procedure call, how it was implemented, how it was made.
+1224.079610	1226.079610	 They made one thing simple.
+1226.079610	1228.079610	 The Indians complicated it.
+1228.079610	1230.079610	 I have read a lot in India.
+1230.079610	1233.079610	 And I have seen a lot of videos of 5-minute crafts.
+1233.079610	1235.079610	 They teach pass, they teach Guruji.
+1235.079610	1237.079610	 I have seen that too.
+1237.079610	1239.079610	 I have seen a video of 25 minutes.
+1239.079610	1241.079610	 Ma'am teaches very well.
+1241.079610	1243.079610	 She is also an Indian.
+1243.079610	1245.079610	 But I have no interest in both.
+1245.079610	1248.079610	 If you read your own Entropiq article,
+1248.079610	1250.079610	 they have made it simple.
+1250.079610	1252.079610	 It is a remote procedure call.
+1252.079610	1254.079610	 We access resources through it.
+1254.079610	1256.079610	 I have said that there are many myths in it.
+1256.079610	1258.079610	 I am telling you that.
+1258.079610	1260.079610	 If you read it from someone in India,
+1260.079610	1262.079610	 you will get this thing in it.
+1262.079610	1264.079610	 I myself read it from India.
+1264.079610	1266.079610	 But I have to read it, you have to read it.
+1266.079610	1268.079610	 There is a difference, right?
+1268.079610	1270.079610	 They don't say that you shouldn't ask any question.
+1270.079610	1272.079610	 You have to read it completely.
+1272.079610	1275.079610	 I have read it, you have to read it.
+1275.079610	1277.079610	 I know how to read it.
+1277.079610	1279.079610	 It is the same for you.
+1279.079610	1281.079610	 Static mining.
+1281.079610	1283.079610	 We do it like this.
+1283.079610	1285.079610	 I have already explained it.
+1285.079610	1287.079610	 And we do simple mining like this.
+1287.079610	1289.079610	 We just bind the flows.
+1289.079610	1301.079610	 You see, it is the same thing.
+1301.079610	1303.079610	 This is the MCP server.
+1303.079610	1305.079610	 This is the MCP.
+1305.079610	1307.079610	 I have this mode procedure call.
+1307.079610	1309.079610	 These are the servers.
+1309.079610	1311.079610	 You should use whichever server you want to use.
+1311.079610	1313.079610	 And this is the agent.
+1313.079610	1315.079610	 You can accept the agent.
+1315.079610	1317.079610	 What will we do with the agents?
+1317.079610	1319.079610	 Will we call them clients?
+1319.079610	1321.079610	 Will we call the agents clients?
+1321.079610	1323.079610	 And where the tool is lying,
+1323.079610	1325.079610	 what will we have?
+1325.079610	1327.079610	 Server.
+1329.079610	1331.079610	 You see, you are the email wrapper.
+1331.079610	1333.079610	 Once it is updated,
+1333.079610	1335.079610	 you will use all the agents.
+1335.079610	1337.079610	 It has many benefits.
+1337.079610	1339.079610	 Your headache will end.
+1339.079610	1341.079610	 You have a team
+1341.079610	1343.079610	 which manages a tool.
+1343.079610	1345.079610	 A team manages the agents.
+1345.079610	1347.079610	 If the team changes something there,
+1347.079610	1349.079610	 you will not know about it.
+1349.079610	1351.079610	 You are at the section level.
+1351.079610	1353.079610	 They are working there, you are working there.
+1353.079610	1355.079610	 You just give them your functionality
+1355.079610	1357.079610	 and they maintain that functionality.
+1357.079610	1359.079610	 It does not happen like this.
+1359.079610	1361.079610	 It happens at the production level.
+1361.079610	1363.079610	 Everyone has a part.
+1363.079610	1367.079610	 Now, we have this thing.
+1367.079610	1369.079610	 What does the agent do?
+1369.079610	1371.079610	 The last tool,
+1371.079610	1373.079610	 whatever things are required,
+1373.079610	1375.079610	 we expose them.
+1375.079610	1377.079610	 We call the agent the reasoning.
+1377.079610	1379.079610	 The logic that is already there in the server,
+1379.079610	1381.079610	 according to that,
+1381.079610	1383.079610	 we return some things.
+1383.079610	1385.079610	 This can be done.
+1385.079610	1387.079610	 I won't say it again.
+1387.079610	1389.079610	 I was talking to them.
+1389.079610	1391.079610	 They say that
+1391.079610	1393.079610	 MCP thinks.
+1393.079610	1395.079610	 MCP returns
+1395.079610	1397.079610	 some things.
+1397.079610	1399.079610	 I said that it does not happen.
+1399.079610	1401.079610	 The thinking in MCP does not break.
+1401.079610	1403.079610	 We had a lot of discussions.
+1403.079610	1405.079610	 He showed me the implementation.
+1405.079610	1407.079610	 It was okay.
+1407.079610	1409.079610	 He had made a tool in the MCP server
+1409.079610	1411.079610	 which had a model call.
+1411.079610	1413.079610	 He used to call the model.
+1413.079610	1415.079610	 He sent it back to the server.
+1415.079610	1417.079610	 He said that it was okay.
+1417.079610	1419.079610	 I made the talk call.
+1419.079610	1421.079610	 MCP's capabilities do not come.
+1421.079610	1423.079610	 I made it.
+1423.079610	1425.079610	 It does not happen like this.
+1425.079610	1427.079610	 It will not be burdened.
+1427.079610	1429.079610	 It will not be heavy.
+1429.079610	1431.079610	 The thinking of the model has come
+1431.079610	1433.079610	 to the stage in MCP.
+1433.079610	1435.079610	 It depends on your system.
+1435.079610	1437.079610	 The agent thinks
+1437.079610	1439.079610	 to what extent
+1439.079610	1441.079610	 I have to use AI.
+1441.079610	1443.079610	 You cannot put it in everything.
+1443.079610	1445.079610	 It will be said to you.
+1445.079610	1447.079610	 Your supervisor will also tell you
+1447.079610	1449.079610	 that during FIP, you will go to production level.
+1449.079610	1451.079610	 The company will also say that it should be agentic.
+1451.079610	1453.079610	 You will say that it is agentic.
+1453.079610	1455.079610	 But what you have to implement
+1455.079610	1457.079610	 is static work flows.
+1457.079610	1459.079610	 Do you understand?
+1459.079610	1461.079610	 This is okay.
+1461.079610	1463.079610	 You have to convince them
+1463.079610	1465.079610	 not to open the code.
+1465.079610	1467.079610	 You have to make a strong system.
+1467.079610	1469.079610	 You can check it tomorrow.
+1469.079610	1471.079610	 You will give everything to the agent.
+1471.079610	1473.079610	 You will not get a track record
+1473.079610	1475.079610	 tomorrow.
+1475.079610	1477.079610	 You have to track where the system is crashing
+1477.079610	1479.079610	 and where it is not crashing.
+1479.079610	1481.079610	 If you are doing FIP, do something to the panel.
+1481.079610	1483.079610	 Tell them it is agentic.
+1483.079610	1485.079610	 I have told you the definition
+1485.079610	1487.079610	 of agentic system.
+1487.079610	1489.079610	 Agentic system is automated.
+1489.079610	1491.079610	 Everything is done automatically.
+1491.079610	1493.079610	 You have to put static things in it.
+1497.079610	1499.079610	 What does it do? It selects tools.
+1499.079610	1501.079610	 What does MCP do?
+1501.079610	1503.079610	 It provides tools.
+1503.079610	1505.079610	 I will select the tools.
+1505.079610	1507.079610	 What does it do?
+1507.079610	1509.079610	 It controls tasks.
+1509.079610	1511.079610	 It controls the progress.
+1511.079610	1513.079610	 It responds to the calls.
+1513.079610	1515.079610	 It talks about scale.
+1515.079610	1517.079610	 It does tasks scale.
+1517.079610	1519.079610	 It is called scale.
+1519.079610	1521.079610	 MCP maintains the logs.
+1521.079610	1523.079610	 The data is collected from the music.
+1523.079610	1525.079610	 What is the request?
+1525.079610	1527.079610	 What is required?
+1537.079610	1541.079610	 I will show you the code.
+1541.079610	1543.079610	 Okay.
+1557.079610	1559.079610	 When did it happen?
+1559.079610	1561.079610	 Why didn't you give it to everyone?
+1561.079610	1563.079610	 When did it happen?
+1563.079610	1565.079610	 I think it was last week.
+1565.079610	1567.079610	 Last week?
+1567.079610	1569.079610	 After the class,
+1569.079610	1571.079610	 I think it was last week.
+1571.079610	1573.079610	 If you want,
+1573.079610	1575.079610	 you can select it in my office.
+1575.079610	1577.079610	 If you get it, it is okay.
+1579.079610	1581.079610	 Okay, guys.
+1581.079610	1583.079610	 What is MCP?
+1583.079610	1585.079610	 I will tell you a few things.
+1585.079610	1587.079610	 What can we do on the server?
+1589.079610	1591.079610	 We can press on it.
+1591.079610	1593.079610	 We can keep resources, prompts, and tools.
+1593.079610	1595.079610	 Resources,
+1595.079610	1597.079610	 what will happen?
+1597.079610	1599.079610	 You can keep resources static.
+1599.079610	1601.079610	 You can give a db link.
+1601.079610	1603.079610	 You can do this.
+1603.079610	1605.079610	 You have a database.
+1605.079610	1607.079610	 You can create a tool and keep it as a resource.
+1607.079610	1609.079610	 You can do this.
+1609.079610	1611.079610	 But you can also keep static resources.
+1611.079610	1613.079610	 You can upload data there.
+1615.079610	1617.079610	 What else can you do?
+1617.079610	1619.079610	 You can reuse prompts.
+1619.079610	1621.079610	 Version 1, version 2,
+1621.079610	1623.079610	 prompt for Gmail, prompt for this model,
+1623.079610	1625.079610	 prompt for this agent.
+1625.079610	1627.079610	 So that you don't have to rewrite prompts.
+1627.079610	1629.079610	 What else can you do?
+1629.079610	1631.079610	 These are the three things.
+1631.079610	1633.079610	 Resources, prompts, and tools.
+1633.079610	1635.079610	 We have resources for reading.
+1635.079610	1637.079610	 We have prompts for preparing data.
+1637.079610	1639.079610	 We have tools for performing tasks.
+1643.079610	1645.079610	 What is the difference between tools and resources in MCP?
+1647.079610	1649.079610	 We have tools.
+1649.079610	1651.079610	 As I told you,
+1651.079610	1653.079610	 we have resources for performing tasks.
+1657.079610	1659.079610	 We have tools.
+1659.079610	1661.079610	 As I told you,
+1661.079610	1663.079610	 we have resources for performing tasks.
+1663.079610	1665.079610	 We have tools.
+1665.079610	1667.079610	 As I told you,
+1667.079610	1669.079610	 we have resources for performing tasks.

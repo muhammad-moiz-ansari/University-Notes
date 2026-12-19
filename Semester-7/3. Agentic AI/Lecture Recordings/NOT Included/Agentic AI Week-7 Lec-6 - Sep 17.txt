@@ -1,0 +1,348 @@
+0.000000	6.400000	 What can be the shortcut to see the similarity?
+6.400000	7.400000	 Cosine similarity.
+8.400000	9.400000	 What do we do?
+9.400000	10.400000	 Dot product.
+10.400000	11.400000	 Dot product is started.
+11.400000	12.400000	 We normalize it.
+12.400000	13.400000	 We divide it by magnitude.
+13.400000	14.400000	 Cosine similarity.
+14.400000	15.400000	 Where is the window used?
+15.400000	16.400000	 The window is that we are seeing the neighbor.
+16.400000	17.400000	 We are seeing digital.
+17.400000	18.400000	 There is a computer near digital.
+18.400000	19.400000	 We will fix it first.
+19.400000	20.400000	 We are seeing two windows.
+21.400000	31.320000	 If we see in the window of five, then the value of it can be more.
+31.320000	39.400000	 If we talk about two windows, then the two words that are in front and two words that are in the back, those are neighbors and the rest are not neighbors.
+39.400000	40.400000	 Do you understand?
+40.400000	41.400000	 In this way.
+41.400000	48.400000	 Sir, then the 16, 17 value that is coming here, how much is the window size here?
+48.400000	49.400000	 Window size, I think so.
+49.400000	50.400000	 He has selected four here and two here.
+50.400000	51.400000	 He has selected two here and two here.
+51.400000	52.400000	 I don't remember.
+52.400000	53.400000	 It is in the book.
+53.400000	54.400000	 Make this matrix.
+54.400000	55.400000	 Okay.
+55.400000	56.400000	 You can select this at your own will.
+56.400000	57.400000	 Sir, you are digital and you are computer.
+57.400000	58.400000	 We have seen digital in front.
+58.400000	59.400000	 We have seen how many words are matching with the computer.
+59.400000	60.400000	 If we are seeing digital, then we will see the surroundings of digital.
+60.400000	61.400000	 We will see every word.
+61.400000	62.400000	 How many times has it come in its surroundings?
+62.400000	63.400000	 Do you understand?
+63.400000	64.400000	 We will see every word.
+64.400000	65.400000	 First we will see the first word.
+65.400000	66.400000	 Second word will come on the computer.
+66.400000	67.400000	 Will the window keep swapping?
+67.400000	78.400000	 Will the window keep moving?
+78.400000	82.400000	 No, the window is that we will see in the whole corpus where the digital has come.
+82.400000	83.400000	 Control F.
+83.400000	84.400000	 Okay.
+84.400000	85.400000	 We will do it from the code.
+85.400000	86.400000	 I will tell you simple.
+86.400000	87.400000	 Okay.
+87.400000	88.400000	 Like a claim man.
+88.400000	89.400000	 Control F. First is digital.
+89.400000	90.400000	 Look at the next two words.
+90.400000	91.400000	 Look at the last two words.
+91.400000	92.400000	 Okay.
+92.400000	93.400000	 Is the computer coming or not?
+93.400000	94.400000	 Then come and check.
+94.400000	95.400000	 Then is the computer coming or not?
+95.400000	96.400000	 In its two entire windows.
+96.400000	98.400000	 Sir, it will swap according to the two.
+98.400000	99.400000	 Exactly.
+99.400000	100.400000	 The window will not move forward.
+100.400000	101.400000	 It will skip.
+101.400000	102.400000	 It will move forward then the computer will come.
+102.400000	103.400000	 It will not work like this.
+103.400000	104.400000	 Okay.
+104.400000	105.400000	 What will it do?
+105.400000	106.400000	 It will go forward.
+106.400000	107.400000	 Okay.
+107.400000	108.400000	 There was a way to find it.
+108.400000	109.400000	 I will tell you that too.
+109.400000	110.400000	 We will see it in ngram.
+110.400000	111.400000	 I will tell you that too.
+111.400000	112.400000	 Okay.
+112.400000	113.400000	 Then the concept of ngram came.
+113.400000	114.400000	 To see this.
+114.400000	115.400000	 With one word, another word.
+115.400000	116.400000	 You can decide for yourself.
+116.400000	117.400000	 It came to see two words or ten words.
+117.400000	118.400000	 It is true.
+118.400000	119.400000	 Okay.
+119.400000	120.400000	 It depends on you.
+120.400000	121.400000	 So we have these term term matrix.
+121.400000	122.400000	 Okay.
+122.400000	123.400000	 Term term matrix.
+123.400000	124.400000	 It is very difficult to mark to a large extent.
+124.400000	125.400000	 Okay.
+125.400000	126.400000	 But it is the same thing.
+126.400000	127.400000	 What is the problem in it?
+127.400000	128.400000	 There is only one problem.
+128.400000	129.400000	 First of all, this is a problem.
+129.400000	130.400000	 What is the problem?
+130.400000	131.400000	 First of all, this is a problem.
+138.400000	141.400000	 First of all, we are not telling it the emotions.
+141.400000	142.400000	 Okay.
+142.400000	143.400000	 See.
+143.400000	144.400000	 They are gathered.
+144.400000	145.400000	 But what are their emotions?
+145.400000	146.400000	 What is wrong?
+146.400000	147.400000	 What is right?
+147.400000	148.400000	 We are not telling this.
+148.400000	149.400000	 The second thing is that the size of the vector can still go up to a million.
+149.400000	150.400000	 We do not have any control.
+150.400000	151.400000	 We are not storing all the information.
+151.400000	152.400000	 There can still be a lot of zeros.
+152.400000	153.400000	 Can it come or not?
+153.400000	154.400000	 Okay.
+154.400000	155.400000	 And think.
+155.400000	156.400000	 The values of is, am, are will be very high.
+156.400000	157.400000	 Like this or not?
+157.400000	158.400000	 Because it is being used with every word.
+158.400000	159.400000	 Is it okay or not?
+159.400000	160.400000	 The is, am, are values will be very high.
+278.400000	279.400000	 So, what is this?
+279.400000	280.400000	 The is, am, are values will be very high.
+280.400000	281.400000	 Because it is being used with every word.
+281.400000	282.400000	 Is it okay or not?
+1484.200000	1487.200000	 What was the problem in this?
+1487.200000	1488.200000	 One thing was a problem.
+1488.200000	1490.200000	 It was not maintaining the context.
+1490.200000	1492.200000	 When we were talking to the model.
+1492.200000	1494.200000	 Can you understand one thing?
+1494.200000	1496.200000	 We sat for some time.
+1496.200000	1498.200000	 When NLP came to know how it works.
+1498.200000	1500.200000	 How the model works.
+1500.200000	1501.200000	 Embedding.
+1501.200000	1503.200000	 We were making this model.
+1503.200000	1506.200000	 Embedding and telling them how to pass.
+1506.200000	1508.200000	 Now I will tell you about text generation.
+1508.200000	1509.200000	 I will talk about that.
+1509.200000	1511.200000	 But I won't come to that.
+1511.200000	1514.200000	 This is the embedding we have.
+1514.200000	1516.200000	 After this we have the concept of glove.
+1516.200000	1519.200000	 We were trying to embed the words better.
+1519.200000	1521.200000	 Sir I have a question.
+1521.200000	1523.200000	 Take the example of cat and dog.
+1523.200000	1525.200000	 If they are in this.
+1525.200000	1527.200000	 You said that.
+1527.200000	1529.200000	 If there are two words.
+1529.200000	1531.200000	 The rest of the words are same.
+1531.200000	1532.200000	 Yes.
+1532.200000	1533.200000	 Right.
+1533.200000	1535.200000	 Like you put the cat under the table and dog.
+1535.200000	1537.200000	 Before that you said that.
+1537.200000	1539.200000	 If one neuron is on.
+1539.200000	1541.200000	 The rest of the words are off.
+1541.200000	1543.200000	 So the on is corresponding.
+1543.200000	1545.200000	 So if it is the case of cat and dog.
+1545.200000	1547.200000	 In that specific run.
+1547.200000	1549.200000	 In that execution.
+1549.200000	1551.200000	 Cat and dog will have both neurons.
+1551.200000	1553.200000	 I will tell you.
+1553.200000	1555.200000	 There is one on.
+1555.200000	1557.200000	 But we calculate the error on that.
+1557.200000	1559.200000	 We calculate the error according to that.
+1559.200000	1561.200000	 We take that back.
+1561.200000	1563.200000	 But the input is the same.
+1563.200000	1565.200000	 So the model learns something.
+1565.200000	1567.200000	 That the input is the same.
+1567.200000	1569.200000	 This is the target.
+1571.200000	1573.200000	 So it learns.
+1573.200000	1575.200000	 After many runs.
+1575.200000	1577.200000	 That when I pass the input.
+1577.200000	1579.200000	 It is the same target.
+1579.200000	1581.200000	 So the weight is updated according to that.
+1581.200000	1583.200000	 So the weight will be similar.
+1583.200000	1585.200000	 So like this.
+1585.200000	1587.200000	 So this thing.
+1587.200000	1589.200000	 There is always one problem.
+1589.200000	1591.200000	 Which will be solved after 4 or 5 years.
+1591.200000	1593.200000	 What?
+1593.200000	1595.200000	 The problem we had.
+1595.200000	1597.200000	 We were making embedding.
+1597.200000	1599.200000	 To understand the word.
+1601.200000	1603.200000	 The embedding we were making was fixed.
+1603.200000	1605.200000	 How was it fixed?
+1605.200000	1607.200000	 When we used to pass.
+1607.200000	1609.200000	 Now I have a tie word.
+1609.200000	1611.200000	 The tie word is a vector.
+1611.200000	1613.200000	 So the vector I am assigning here.
+1613.200000	1615.200000	 It will always be the same.
+1615.200000	1617.200000	 Now the tie is used to tie.
+1617.200000	1619.200000	 It is used to match.
+1619.200000	1621.200000	 It is enough like this.
+1621.200000	1623.200000	 Talk about the mouse.
+1623.200000	1625.200000	 Sometimes it is used in computer context.
+1625.200000	1627.200000	 Sometimes it is used like this.
+1627.200000	1629.200000	 I am talking about the rat.
+1629.200000	1631.200000	 It is used in both contexts.
+1631.200000	1633.200000	 Is it like this?
+1633.200000	1635.200000	 It is used in both contexts.
+1635.200000	1637.200000	 So this was the confusion.
+1637.200000	1639.200000	 There was a paper in 2014.
+1639.200000	1641.200000	 In 2015.
+1641.200000	1643.200000	 Glove didn't try to reduce it.
+1643.200000	1645.200000	 But the embedding started to beat it.
+1645.200000	1647.200000	 But it was a little heavy.
+1647.200000	1649.200000	 It is called glove.
+1649.200000	1651.200000	 G-L-O-V.
+1651.200000	1653.200000	 Then came Elmo.
+1653.200000	1655.200000	 Contextual embedding.
+1655.200000	1657.200000	 E-L-M-O.
+1657.200000	1659.200000	 I am not going to explain it to everyone.
+1659.200000	1661.200000	 I am just showing it to you.
+1661.200000	1663.200000	 If someone is interested to read it.
+1663.200000	1665.200000	 That is why I am saying it.
+1665.200000	1667.200000	 He talked about context.
+1667.200000	1669.200000	 But it didn't work.
+1669.200000	1671.200000	 Then came Markit.
+1671.200000	1673.200000	 It started to get attention.
+1673.200000	1675.200000	 In 2013 it got attention.
+1675.200000	1677.200000	 In 2014 Badranal came and got attention.
+1677.200000	1679.200000	 Additive attention.
+1679.200000	1681.200000	 I will go to him too.
+1681.200000	1683.200000	 I will see it from both angles.
+1683.200000	1685.200000	 It doesn't work in one side.
+1685.200000	1687.200000	 It works in 3-4 places.
+1687.200000	1689.200000	 After that Badranal got long attention.
+1689.200000	1691.200000	 Attention is all you need.
+1691.200000	1693.200000	 When it came.
+1693.200000	1695.200000	 Then this context also started to get carried.
+1695.200000	1697.200000	 In the context in which tie is coming.
+1697.200000	1699.200000	 It is coming in two contexts.
+1699.200000	1701.200000	 So tie gets different meaning in both.
+1701.200000	1703.200000	 Now I will talk again.
+1703.200000	1705.200000	 Now I will take it to the screen.
+1705.200000	1707.200000	 I will raise it.
+1707.200000	1709.200000	 It is in session.
+1709.200000	1711.200000	 I don't remember.
+1711.200000	1713.200000	 No.
+1713.200000	1717.200000	 This is to explain it to you.
+1717.200000	1719.200000	 I don't want to put load on you.
+1719.200000	1721.200000	 I want to be in the agenda.
+1721.200000	1723.200000	 But the thing I will ask in session 2.
+1723.200000	1725.200000	 Will be related to this.
+1725.200000	1727.200000	 What will come in the end.
+1727.200000	1729.200000	 I will ask in session 2.
+1729.200000	1731.200000	 It is not in session 1.
+1731.200000	1733.200000	 You should remember this.
+1733.200000	1735.200000	 Now let's talk.
+1737.200000	1739.200000	 We had a neural network.
+1739.200000	1741.200000	 What we had to do.
+1741.200000	1743.200000	 Now we will give input to neural network.
+1743.200000	1745.200000	 We have made the input.
+1745.200000	1747.200000	 Now the model has sensed
+1747.200000	1749.200000	 that it is talking about good.
+1749.200000	1751.200000	 But negative.
+1751.200000	1753.200000	 To do this negative sampling.
+1753.200000	1755.200000	 I have skipped one thing.
+1755.200000	1757.200000	 In the same paper.
+1757.200000	1759.200000	 This was continuous bag of words.
+1759.200000	1761.200000	 It is called continuous bag of words.
+1761.200000	1763.200000	 They have introduced
+1763.200000	1765.200000	 it.
+1765.200000	1767.200000	 The result is called skip graph.
+1767.200000	1769.200000	 What does skip graph do?
+1769.200000	1771.200000	 It passes like this.
+1771.200000	1773.200000	 Where there is avais.
+1773.200000	1775.200000	 Avais will pass the input.
+1775.200000	1777.200000	 And predict.
+1777.200000	1779.200000	 I am predicted.
+1779.200000	1781.200000	 Simply.
+1781.200000	1783.200000	 They said the model is seeing
+1783.200000	1785.200000	 good things.
+1785.200000	1787.200000	 So what do I want?
+1787.200000	1789.200000	 But it should also tell
+1789.200000	1791.200000	 that along with avais.
+1791.200000	1793.200000	 There is no word of avais.
+1797.200000	1799.200000	 So they have also done negative sampling.
+1799.200000	1801.200000	 They have also shown to the model
+1801.200000	1803.200000	 that this word is not with it.
+1803.200000	1805.200000	 When they predict.
+1805.200000	1807.200000	 So they will tell these things.
+1807.200000	1809.200000	 Now I will go to the other stream.
+1809.200000	1811.200000	 I have told you about word embedding.
+1811.200000	1813.200000	 Stream goes like this.
+1813.200000	1815.200000	 I have said that data has come to us.
+1815.200000	1817.200000	 Till 2010.
+1817.200000	1819.200000	 Till then I had said
+1819.200000	1821.200000	 that I was active.
+1821.200000	1823.200000	 ANN.
+1823.200000	1825.200000	 ANN model was training.
+1825.200000	1827.200000	 But
+1827.200000	1829.200000	 ANN is not working on text generation.
+1829.200000	1831.200000	 All the models you are using
+1831.200000	1833.200000	 are text generation models.
+1833.200000	1835.200000	 You know where their work started.
+1835.200000	1837.200000	 In 90s something.
+1837.200000	1839.200000	 The concept of n-gram.
+1839.200000	1841.200000	 My first assignment was on this.
+1841.200000	1845.200000	 What is the concept of n-gram?
+1845.200000	1847.200000	 We still teach.
+1847.200000	1849.200000	 The concept of n-gram is
+1849.200000	1851.200000	 that we take words
+1851.200000	1853.200000	 and make periods.
+1853.200000	1855.200000	 1 gram, 2 gram, 3 gram, 4 gram.
+1855.200000	1857.200000	 When I talk about 2 grams.
+1857.200000	1859.200000	 I will take these two.
+1859.200000	1861.200000	 I and M.
+1861.200000	1863.200000	 How many times they have come together.
+1863.200000	1865.200000	 And second.
+1865.200000	1867.200000	 I total data set.
+1867.200000	1869.200000	 It will tell that after I
+1869.200000	1871.200000	 there is a possibility of M.
+1871.200000	1873.200000	 We can take 3 grams.
+1873.200000	1875.200000	 I am avais.
+1877.200000	1879.200000	 How many times they have come together.
+1879.200000	1881.200000	 I and M total data set.
+1881.200000	1883.200000	 We can take 4 grams.
+1883.200000	1885.200000	 What we do after making grams.
+1885.200000	1887.200000	 We tell the user to generate poetry.
+1887.200000	1889.200000	 The first word user used to enter.
+1889.200000	1891.200000	 I.
+1891.200000	1893.200000	 He used to say that after I
+1893.200000	1895.200000	 there is a possibility of M.
+1895.200000	1897.200000	 You used to see 4-5 words.
+1897.200000	1899.200000	 If you select one word
+1899.200000	1901.200000	 then it becomes a scatter.
+1901.200000	1903.200000	 You used to select randomly from those.
+1903.200000	1905.200000	 There is a chance of coming after that.
+1905.200000	1907.200000	 This creates some language.
+1907.200000	1909.200000	 This work is going on.
+1909.200000	1911.200000	 When this work is going on.
+1911.200000	1913.200000	 At the end it was fixed.
+1913.200000	1915.200000	 Then there is the concept of neural network.
+1915.200000	1917.200000	 When the neural network comes.
+1917.200000	1919.200000	 We can use it for generation.
+1919.200000	1921.200000	 We can use the same neural network for generation.
+1921.200000	1923.200000	 Can we do it or not?
+1923.200000	1925.200000	 This is the same architecture.
+1925.200000	1927.200000	 Can it be used for generation or not?
+1927.200000	1929.200000	 I can use it for generation.
+1929.200000	1931.200000	 If I do not pick weights.
+1931.200000	1933.200000	 Whenever I enter I.M.
+1933.200000	1935.200000	 It turns me into I.S.
+1935.200000	1937.200000	 You can do this to make it better.
+1937.200000	1939.200000	 Do not pick the next word.
+1939.200000	1941.200000	 Take the last word.
+1941.200000	1943.200000	 Then train I.S.
+1943.200000	1945.200000	 Then move the last two words.
+1945.200000	1947.200000	 Make a label.
+1947.200000	1949.200000	 Train it.
+1949.200000	1951.200000	 Keyboard works like this.
+1953.200000	1955.200000	 This is a very old technique.
+1955.200000	1957.200000	 I will tell you.
+1957.200000	1959.200000	 He is doing this.
+1983.200000	1985.200000	 It is not like this.
+1987.200000	1989.200000	 It is not like this every time.
+1991.200000	1993.200000	 One word.
+1993.200000	1995.200000	 It is not like this every time.
+1995.200000	1997.200000	 When the model fails.
+1997.200000	1999.200000	 5-6 grams.
+1999.200000	2001.200000	 It is not like this every time.

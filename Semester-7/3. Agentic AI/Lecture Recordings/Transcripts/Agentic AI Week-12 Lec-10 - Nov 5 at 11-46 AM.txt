@@ -1,0 +1,72 @@
+0.000000	8.000000	 I have come across a lot of papers on this and I will discuss some of them, I have cited 2-3 papers, these are the slides, there are a lot of techniques on this.
+8.000000	20.000000	 The difficulty is not how to manage the memory, the difficulty is how to identify the memory, which category it comes from and which one to explore.
+20.000000	24.000000	 This is a very big challenge for memory. It takes time to understand this.
+24.000000	29.000000	 There are a lot of questions. If you don't know, I have understood that you have not understood the lecture at all in today's class.
+29.000000	37.000000	 For now, after this lecture, this lecture has been divided into two parts. In fact, we will cover two parts.
+37.000000	40.000000	 We will study half today and half in the next lecture.
+40.000000	44.000000	 Do you have any make-up tomorrow? No, I don't have any make-up.
+44.000000	48.000000	 Do you have any make-up tomorrow? No, we have a schedule for Monday.
+48.000000	54.000000	 No, do you have any make-up tomorrow? No, I don't have any make-up tomorrow.
+54.000000	56.000000	 We will invite you to our class.
+56.000000	59.000000	 We will invite you to our class, your make-up will be done there.
+59.000000	61.000000	 We will invite you to our class tomorrow.
+67.000000	69.000000	 No, no, we will invite you to our class tomorrow.
+69.000000	71.000000	 We will invite you to our class tomorrow.
+75.000000	77.000000	 Who are you talking about?
+77.000000	78.000000	 Anzik.
+78.000000	81.000000	 Anzik is for the verification of your degree.
+81.000000	84.000000	 Does the university study or not?
+84.000000	90.000000	 Similarly, you give the degree to the university and they give you the authority to issue your degree.
+90.000000	94.000000	 There are two types of it. One is zero, the other is beta, and the other is zero.
+94.000000	98.000000	 When you start a program, then there is an anzik.
+98.000000	100.000000	 What is the engineering?
+100.000000	104.000000	 One is that you monitor your program thoroughly.
+104.000000	108.000000	 If your program is not going well, then you cancel your license.
+108.000000	110.000000	 Do you see that the university is blacklisted?
+110.000000	111.000000	 You can't study computer science.
+111.000000	113.000000	 You don't get a degree and you don't get a degree.
+113.000000	115.000000	 There is an anzik.
+115.000000	117.000000	 Is there an answer to the question from the students?
+117.000000	119.000000	 Yes, there is an answer to the question from the students.
+119.000000	120.000000	 How are you studying?
+120.000000	121.000000	 How are things going?
+121.000000	124.000000	 How are you telling things?
+124.000000	125.000000	 How are things going?
+125.000000	126.000000	 How is the assessment going?
+126.000000	128.000000	 Is your learning going on or not?
+128.000000	129.000000	 How are things going?
+129.000000	130.000000	 How are sports going?
+130.000000	131.000000	 How are things going?
+132.000000	134.000000	 But there is a show.
+134.000000	136.000000	 What is the show?
+136.000000	140.000000	 There are a lot of students coming from the university.
+140.000000	143.000000	 You tell them that you are asking them about sports.
+144.000000	145.000000	 You tell them that you are asking about sports.
+1652.000000	1653.000000	 I am asking about sports.
+1653.000000	1654.000000	 You tell them that you are asking about sports.
+3546.000000	3558.000000	 He has told us that he is going to make queries and you can store it.
+3615.000000	3616.000000	 The concept of this is that when you talk to him, you see that he writes a lot of big contacts.
+3615.000000	3615.000000	 He has told us that he is going to make queries and you can store it.
+3616.000000	3617.000000	 He writes a lot of big contacts.
+3774.000000	3779.000000	 It is not that efficient.
+3779.000000	3784.000000	 Anyway, you can discuss this in detail.
+3784.000000	3786.000000	 I think your answer is also done.
+3786.000000	3788.000000	 How do KV cash on server side is done?
+3788.000000	3789.000000	 Your answer is also done.
+3789.000000	3790.000000	 How do you do one system call?
+3790.000000	3792.000000	 How do you do KV cash on both sides?
+3792.000000	3795.000000	 One call is done and one system is done on server side.
+3795.000000	3799.000000	 I told you, if you are reading the agent A,
+3799.000000	3801.000000	 then if you have one system call left,
+3801.000000	3802.000000	 then you have to pick up the elective.
+3802.000000	3804.000000	 If you pick up the elective, then you have to pick up the elective.
+3804.000000	3808.000000	 So, kids, I can't say anything.
+3808.000000	3809.000000	 I don't have words.
+3809.000000	3810.000000	 You have to pick up the elective.
+3909.000000	3910.000000	 That starts with RNN.
+3910.000000	3911.000000	 And this ends with RNN.
+3911.000000	3913.000000	 And that ends with TASPORMA.
+3913.000000	3914.000000	 No, no.
+3914.000000	3915.000000	 We have to pick up the elective.
+3915.000000	3916.000000	 And we have to pick up the elective.
+3916.000000	3917.000000	 We have to pick up the elective.

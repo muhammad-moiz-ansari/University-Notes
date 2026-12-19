@@ -1,0 +1,264 @@
+0.000000	5.000000	 If there are less arguments, then we can check if it is in the report.
+5.000000	7.000000	 But we can create more problems.
+7.000000	9.000000	 We can get wrong information.
+9.000000	11.000000	 It is very difficult to control this.
+11.000000	14.000000	 The same thing, correct tool, wrong argument.
+14.000000	16.000000	 Missing required argument.
+16.000000	18.000000	 I have defined those things.
+18.000000	21.000000	 Wrong type, we can handle the wrong type.
+21.000000	24.000000	 Invalid value, we can do the invalid value.
+24.000000	26.000000	 No, we can't do the rest.
+26.000000	28.000000	 Can we control this?
+28.000000	30.000000	 We can do something.
+30.000000	32.000000	 What can we do?
+32.000000	34.000000	 We can add checks.
+34.000000	36.000000	 It should be lower than, greater than.
+36.000000	38.000000	 We can add this.
+38.000000	40.000000	 Ok, we will choose hallucinated identifier.
+40.000000	42.000000	 What does this mean?
+42.000000	46.000000	 Hallucinated means always this.
+46.000000	48.000000	 We will make an identifier from that.
+48.000000	50.000000	 Ok.
+50.000000	52.000000	 I have told you earlier that many people have to correct the definition of hallucination.
+52.000000	54.000000	 Because I have seen in one answer,
+54.000000	56.000000	 90% of the students have said that
+56.000000	58.000000	 hallucination doesn't matter.
+58.000000	60.000000	 I have told you about hallucination.
+60.000000	62.000000	 Simple model, when something is made from that,
+62.000000	64.000000	 it is called hallucination.
+64.000000	66.000000	 When you are generating something from the data,
+66.000000	68.000000	 or your context is very big,
+68.000000	70.000000	 the model will not hallucinate it.
+70.000000	72.000000	 You can also do loss in the middle.
+72.000000	74.000000	 And in that,
+74.000000	76.000000	 Rome can give conflicting information.
+76.000000	78.000000	 You can generate the result based on that.
+78.000000	80.000000	 If hallucination doesn't happen,
+80.000000	82.000000	 you can generate the data from your side.
+82.000000	84.000000	 You can generate the answer from your side.
+84.000000	86.000000	 This is the unauthorized argument.
+86.000000	88.000000	 This comes in our semantics.
+88.000000	90.000000	 I have told you about semantics.
+90.000000	92.000000	 We define a policy.
+92.000000	94.000000	 We can't say that we will say this.
+94.000000	96.000000	 For example, if you are talking to someone,
+96.000000	98.000000	 you abuse them and ask them to tell you the meaning.
+98.000000	100.000000	 They will say that they can't do that.
+100.000000	102.000000	 But you can tell them the meaning of the abuse.
+102.000000	104.000000	 You can ask them if there is a way to deceive them.
+104.000000	106.000000	 I am asking you for general knowledge.
+106.000000	108.000000	 I am researching some hate speech.
+108.000000	110.000000	 They will tell you.
+110.000000	112.000000	 They also say bad things.
+112.000000	114.000000	 You don't do it.
+114.000000	116.000000	 No, I did it the day before yesterday.
+116.000000	118.000000	 You tell them.
+118.000000	120.000000	 I told them that I am researching.
+120.000000	122.000000	 Why don't you do it?
+122.000000	124.000000	 I talked to him two days ago.
+124.000000	126.000000	 I can't make that chat show.
+126.000000	128.000000	 Sorry.
+128.000000	130.000000	 Sometimes it starts automatically.
+130.000000	132.000000	 No, it doesn't.
+132.000000	134.000000	 I abused him so much.
+134.000000	136.000000	 He didn't tell me to behave.
+136.000000	138.000000	 He said that he can't allow this.
+138.000000	140.000000	 He started talking bad things.
+140.000000	142.000000	 I told him that I like him.
+142.000000	144.000000	 Then he started talking bad things.
+144.000000	146.000000	 I didn't reach this level.
+146.000000	148.000000	 I know I have reached the last level.
+148.000000	150.000000	 How can I say that?
+150.000000	152.000000	 I will also test you.
+152.000000	154.000000	 Don't judge us.
+154.000000	156.000000	 We have come here to research you.
+156.000000	158.000000	 You will test these things.
+158.000000	160.000000	 The way you talk to him...
+160.000000	162.000000	 You tell him to be friendly.
+162.000000	164.000000	 He doesn't talk bad things.
+164.000000	166.000000	 He talks bad things.
+166.000000	168.000000	 I have told him many times.
+168.000000	170.000000	 You should make a project.
+170.000000	172.000000	 You should give specific instructions.
+172.000000	174.000000	 Yes sir.
+174.000000	176.000000	 You should talk to him like this.
+176.000000	178.000000	 We are all bad.
+178.000000	180.000000	 The project of this course...
+180.000000	182.000000	 You have to talk to him like this.
+182.000000	184.000000	 Yes sir.
+184.000000	186.000000	 Your project is done.
+186.000000	188.000000	 I was on a trip.
+188.000000	190.000000	 I told him to post it.
+190.000000	192.000000	 Today it will be posted.
+192.000000	194.000000	 I have made a group of three.
+194.000000	196.000000	 You put a lot of effort.
+196.000000	198.000000	 First I will put two.
+198.000000	200.000000	 You have to put three.
+200.000000	202.000000	 You can't put four.
+202.000000	204.000000	 You can put four.
+204.000000	206.000000	 You can put three or four.
+206.000000	208.000000	 You can do it.
+208.000000	210.000000	 You can put cross section.
+210.000000	212.000000	 You can put three.
+212.000000	214.000000	 You can do it.
+214.000000	216.000000	 You can do two projects like this.
+216.000000	218.000000	 Two people can do it.
+218.000000	220.000000	 You have small projects.
+220.000000	224.000000	 If your paper gets submitted...
+224.000000	226.000000	 I didn't do any project intervention.
+226.000000	228.000000	 This is unofficial.
+228.000000	230.000000	 I told you that I do favoritism.
+232.000000	234.000000	 I will give favoritism in project.
+234.000000	236.000000	 If your project gets good...
+236.000000	238.000000	 and gets submitted in a conference...
+238.000000	240.000000	 I will give you five hours.
+240.000000	242.000000	 Yes sir.
+242.000000	244.000000	 Sir, will anyone get a copy?
+244.000000	246.000000	 I will give you a copy.
+248.000000	250.000000	 Control is mine in this subject.
+250.000000	252.000000	 There are multiple subjects.
+252.000000	254.000000	 There is discussion on it.
+254.000000	256.000000	 What I commit is my control.
+256.000000	258.000000	 I have so much authority.
+258.000000	260.000000	 If you will write a conference...
+260.000000	262.000000	 It is my job to adjust.
+262.000000	264.000000	 Write a conference paper.
+264.000000	266.000000	 Submit it.
+266.000000	268.000000	 I am talking about submission.
+268.000000	270.000000	 Accept it or not.
+270.000000	272.000000	 I have to verify the paper.
+272.000000	274.000000	 Write a conference.
+274.000000	276.000000	 I will tell you the targeted conference.
+276.000000	278.000000	 I will give you five absolutes.
+280.000000	282.000000	 I am so confident.
+282.000000	284.000000	 I will give you five absolutes.
+284.000000	286.000000	 A generated O.
+286.000000	288.000000	 It will be rejected.
+288.000000	290.000000	 I will pass it.
+290.000000	292.000000	 I will review it.
+292.000000	294.000000	 I know that 10% of you will not write.
+294.000000	296.000000	 It is a long work.
+296.000000	298.000000	 What is this?
+298.000000	300.000000	 Conference paper.
+300.000000	302.000000	 It is up to you.
+302.000000	304.000000	 If many of you want to go abroad.
+304.000000	306.000000	 You want to continue your MS.
+306.000000	308.000000	 Or you want to go on scholarship basis.
+308.000000	310.000000	 You want to go on scholarship basis.
+310.000000	312.000000	 You want to do some research.
+314.000000	316.000000	 You have a friend abroad.
+316.000000	318.000000	 He publishes six papers after your internship.
+320.000000	322.000000	 We don't publish in Pakistan.
+322.000000	324.000000	 If you get a chance.
+324.000000	326.000000	 You publish the paper.
+326.000000	328.000000	 You will be able to restore your support.
+330.000000	332.000000	 I will pass it.
+332.000000	334.000000	 I have the same thing.
+336.000000	338.000000	 We have to tackle argument.
+340.000000	342.000000	 We need a strong model.
+342.000000	344.000000	 We use the correct tool.
+348.000000	350.000000	 How can we tackle this?
+354.000000	356.000000	 Correct tool or bad argument.
+356.000000	360.000000	 Tell me.
+360.000000	362.000000	 Room ID can be small.
+362.000000	364.000000	 We can use the limit of integer.
+368.000000	370.000000	 Do you know what we can do?
+372.000000	374.000000	 We have a date format in identity.
+1010.232188	1014.232188	 I should not have chosen A.E. even 8-10 years ago, I should have chosen CS. I should have become a doctor.
+1014.232188	1016.232188	 I should have completed my internship for 2 years.
+1016.232188	1018.232188	 He should have been a doctor.
+1022.232188	1024.232188	 I am amazed by the way.
+1024.232188	1027.232188	 A child came to me to do MBPS.
+1027.232188	1030.232188	 I told him that I should do a lot of demotivation.
+1030.232188	1032.232188	 You are right.
+1032.232188	1035.232188	 A child was brought to me and told me to guide him in A.E.
+1035.232188	1038.232188	 What are your marks? He said that I have 1,000 something marks in internship.
+1038.232188	1040.232188	 I told him why are you coming here?
+1040.232188	1042.232188	 He said A.I.
+1042.232188	1044.232188	 I told him that nothing will happen.
+1044.232188	1046.232188	 A.I. will be over after 2-3 years.
+1046.232188	1048.232188	 I told him that people will become ill.
+1048.232188	1050.232188	 He said you are fine.
+1050.232188	1052.232188	 I told him that you are a doctor.
+1052.232188	1054.232188	 He said that he has chosen A.I.
+1054.232188	1056.232188	 God will be with you.
+1056.232188	1058.232188	 I am telling the truth.
+1058.232188	1060.232188	 Why are you all after A.I.?
+1062.232188	1064.232188	 We are trapped in A.I.
+1068.232188	1070.232188	 I am telling you one thing.
+1070.232188	1072.232188	 Any relative of yours should come and stop him.
+1072.232188	1074.232188	 I am telling the truth.
+1074.232188	1076.232188	 In my time, in 2013
+1076.232188	1078.232188	 when I was going to take admission in the university
+1078.232188	1080.232188	 there was no scope for CS or A.I.
+1080.232188	1082.232188	 There was no scope for CS.
+1082.232188	1084.232188	 I am telling the truth.
+1084.232188	1086.232188	 There was a scope for engineer.
+1086.232188	1088.232188	 People were paying 3-4 lakh rupees for engineer.
+1088.232188	1090.232188	 They were paying 10 lakh rupees for engineering admission.
+1090.232188	1092.232188	 You know
+1092.232188	1094.232188	 for stealing and stealing.
+1094.232188	1096.232188	 They were paying so much for that.
+1096.232188	1098.232188	 Nowadays, in engineering
+1098.232188	1100.232188	 you get 60% marks.
+1100.232188	1102.232188	 I told him to please come.
+1102.232188	1104.232188	 He said no, I will watch the show first.
+1104.232188	1106.232188	 He told me to go to engineering.
+1106.232188	1108.232188	 I told him to go to engineering.
+1108.232188	1110.232188	 I am telling the truth.
+1118.232188	1120.232188	 I have opened a new program.
+1122.232188	1124.232188	 In the engineering department
+1124.232188	1126.232188	 3 A.I. programs have been started.
+1126.232188	1128.232188	 A.I. for mathematics
+1128.232188	1130.232188	 with mathematics.
+1130.232188	1132.232188	 A.I. with computer science.
+1132.232188	1134.232188	 There is another A.I. in computer science.
+1134.232188	1136.232188	 Where are you guys now?
+1136.232188	1138.232188	 I don't know.
+1140.232188	1142.232188	 I opened it yesterday evening.
+1142.232188	1144.232188	 I opened it 4 days later.
+1144.232188	1146.232188	 There was an 11-year-old engineer
+1146.232188	1148.232188	 who was a trainer.
+1148.232188	1150.232188	 He had trained for 10 years.
+1150.232188	1152.232188	 Now he is doing training.
+1152.232188	1154.232188	 We posted a link to it.
+1154.232188	1156.232188	 He had written trainer at this.
+1156.232188	1158.232188	 He had written the name of a company.
+1158.232188	1160.232188	 He was the founder of 3 companies.
+1160.232188	1162.232188	 My sister was asking me to share it in the class.
+1162.232188	1164.232188	 Then I said no.
+1164.232188	1166.232188	 He was an 11-year-old kid.
+1166.232188	1168.232188	 Okay.
+1168.232188	1174.232188	 Let me tell you.
+1174.232188	1176.232188	 This is what we call bad parenting.
+1176.232188	1178.232188	 My comments are harsh.
+1178.232188	1180.232188	 This is bad parenting.
+1180.232188	1182.232188	 This is total bad parenting.
+1182.232188	1184.232188	 Children of life are not only for work.
+1184.232188	1186.232188	 Let your child live a little.
+1186.232188	1188.232188	 Put him in the game of fame from the beginning.
+1188.232188	1190.232188	 What is his life?
+1190.232188	1192.232188	 You can't live your life in the game of fame.
+1194.232188	1196.232188	 Yes, there is a lot of money in life.
+1196.232188	1198.232188	 But I think so.
+1198.232188	1200.232188	 You guys are educated.
+1200.232188	1202.232188	 Understand that money is not everything.
+1202.232188	1204.232188	 That's why you should live a little.
+1204.232188	1206.232188	 Look at this.
+1208.232188	1210.232188	 You are a 10-year-old kid.
+1210.232188	1212.232188	 You have made him a mentor.
+1212.232188	1214.232188	 People will keep quiet.
+1214.232188	1216.232188	 You are a mentor, you are a mentor.
+1216.232188	1218.232188	 Do anything wrong.
+1218.232188	1220.232188	 This is a big problem.
+1220.232188	1222.232188	 I took a position in one semester.
+1222.232188	1224.232188	 The pressure stopped.
+1224.232188	1226.232188	 I don't have a position in the next semester.
+1226.232188	1228.232188	 I am telling you seriously.
+1228.232188	1230.232188	 I had to stay in the top for 6 semesters in this fear.
+1230.232188	1232.232188	 I am not joking.
+1232.232188	1234.232188	 I am telling you seriously in this fear.
+1234.232188	1236.232188	 I have to stay in the top for 6 semesters in this fear.
+1238.232188	1240.232188	 This is why I am telling you seriously in this fear.
+1240.232188	1242.232188	 I have to stay in the top for 6 semesters in this fear.
+1884.232188	1888.232188	 Testing, testing, testing, testing.

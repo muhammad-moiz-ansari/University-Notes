@@ -1,0 +1,120 @@
+0.000000	3.000000	 [SIDE CONVERSATION]
+9.000000	12.000000	 So, you can see that the data is stored here.
+12.000000	14.000000	 If you store it on the desk, it will be a little slow.
+14.000000	16.000000	 If you store it on the desk, it will be a little fast.
+18.000000	20.000000	 If you store it on the desk, it will be a little slow.
+20.000000	22.000000	 If you store it on the desk, it will be a little fast.
+868.000000	873.000000	 Antropic has released the alphabets.
+873.000000	875.000000	 I have added these things to the series.
+875.000000	878.000000	 But I don't think this is very costly.
+878.000000	880.000000	 If you read this, you will understand.
+880.000000	882.000000	 Read the example of this. You will understand.
+882.000000	884.000000	 There is no need to read above.
+884.000000	886.000000	 He says that when we take a large chunk,
+886.000000	888.000000	 revenue grows 3% over the previous growth.
+888.000000	890.000000	 Where did you grow the revenue?
+890.000000	892.000000	 You made the chunk.
+892.000000	894.000000	 So what do you say?
+894.000000	902.000000	 He has introduced the simple version of Antropic.
+902.000000	904.000000	 What does he do?
+904.000000	906.000000	 We will send the whole data page by page.
+908.000000	910.000000	 We will make the model chunk.
+910.000000	912.000000	 We will keep the metadata with each chunk.
+914.000000	916.000000	 We will keep the chunk with the chunk.
+916.000000	918.000000	 Why is it increasing?
+918.000000	920.000000	 We can make it better.
+920.000000	922.000000	 We can improve the metadata.
+922.000000	924.000000	 We are making a chunk.
+924.000000	926.000000	 We will add information to it.
+944.000000	946.000000	 We will make it better.
+950.000000	952.000000	 This is the original sentence.
+968.000000	970.000000	 We will make it better.
+972.000000	974.000000	 This is the original sentence.
+978.000000	992.000000	 We are using a model. Before storing, think about every chunk. If we have 1 million chunks, we are using a model to add context to each chunk.
+992.000000	996.000000	 So think about how much time it will take to create a database. Will it take time or not?
+996.000000	1003.000000	 But if you want to maintain your small data set, you can do this and you will get exact information.
+1003.000000	1009.000000	 I think this is what is happening in the market these days. I don't want to do this at the production level.
+1009.000000	1016.000000	 People need everything these days. But the paper is from 2024 and this is from Entropiq.
+1016.000000	1021.000000	 He was introducing Entropiq.
+1021.000000	1035.000000	 You can use these techniques. Look at the shape of the data, the weight of the data, the size of the data.
+1035.000000	1041.000000	 You can use these techniques by looking at those things. You know the benefits and disadvantages of every technique.
+1041.000000	1047.000000	 What can we do in post-rebellum? We don't have any specific types in post-rebellum.
+1047.000000	1051.000000	 We can do this in post-rebellum to improve. We can do D-duplicate.
+1051.000000	1059.000000	 The identical data that we are sending, when we retrieve the data, it happens that one thing gets multiple times.
+1059.000000	1064.000000	 Multiple times is not like this. It is completely copy-based. It is possible that one chunk is identical to the other.
+1064.000000	1068.000000	 Overlap 90% information.
+1068.000000	1077.000000	 At one place, it is saying that we will lose 5% on this. But at the next place, its wording changes.
+1077.000000	1081.000000	 What we will do is, what we will do to those who are making the second base, we will remove them.
+1081.000000	1083.000000	 We will increase the cost of our token, post-rebellum.
+1083.000000	1091.000000	 And the second thing is that when we have more context, when we have unnecessary context, the model drops its performance.
+1091.000000	1099.000000	 Like loss in the middle. Other than that, we can compress the data. You don't have all the chunks. You can put a compressed model and compress the data.
+1099.000000	1106.000000	 Because we don't have a lot of points. Other than that, we can fix its ordering.
+1106.000000	1113.000000	 And we can also do some context elementary. Other than that, we can grade it. We can put an L-classifier.
+1113.000000	1121.000000	 We can grade it. Which one we should send, which one we shouldn't send, which number we should send. Other than that, we can site it.
+1121.000000	1127.000000	 So that we can ground it later. Because we have this thing from here. We do this anyway.
+1127.000000	1133.000000	 These are some techniques of post-rebellum. You can also do it.
+1133.000000	1143.000000	 I have done a comparison of these three. I have shown you the graph. I have shown you the performance. I have shown you how it works.
+1143.000000	1148.000000	 Two things were left in the previous lecture. After the agentic rack.
+1148.000000	1154.000000	 Although I should have taught before the agentic rack. But I felt that the agentic rack is quite high. You are not able to digest it.
+1154.000000	1164.000000	 So, they studied it for a long time. So, I asked them to let me read it. But these techniques came before the agentic rack. Other than that, they are still used.
+1164.000000	1175.000000	 These two things are similar. One is self-correcting rack and the other is self-correcting rack.
+1175.000000	1185.000000	 What do you think after seeing the pictures? You will say that it is absolutely agentic. What is the difference between this rack and the agentic rack?
+1185.000000	1191.000000	 The work is the same. If there is a question, it is better to receive it. Then you can grade it, support it.
+1191.000000	1196.000000	 We can grade it. We can put an algorithm. I don't have a query that is relevant or not.
+1196.000000	1202.000000	 How are we grading it? If it is relevant, we are keeping it. If I have a video, what will we do? We will refine it.
+1202.000000	1208.000000	 We will search it on the web and see it. As I told you in the agentic rack, if there is confusion, we will search it on the web.
+1208.000000	1215.000000	 We will search it on the web and see it. If it is correct, we will grade it again. If it is better, we will keep it.
+1215.000000	1220.000000	 If it is irrelevant, if there is information, we will rewrite it and see it again.
+1220.000000	1226.000000	 If your data is mixed in all three, the one who is going to keep the data will keep it. The one who is searching will search it.
+1226.000000	1233.000000	 What will he do for the rest? He will rewrite it again. After that, what will he do? He will generate it and give a better error for the ground lake.
+1233.000000	1236.000000	 What is the difference between this and the agentic rack?
+1236.000000	1241.000000	 He is focusing on correction. He is also focusing on correction. He is also doing correction. Have you seen it?
+1241.000000	1249.000000	 He evaluates it. Does he do it or not? He evaluates the agentic rack. He does all this work. What is the difference?
+1249.000000	1256.000000	 We are not using any tools in this. It is not out of our boundary. We can call it a simple workflow.
+1256.000000	1262.000000	 There is a loop in this. We rewrite the query and take it back. We can call it a workflow, but it is static.
+1262.000000	1268.000000	 We have a predefined step. Isn't it like this? In agentic, the step defines itself.
+1268.000000	1271.000000	 Here the step is predefined.
+1271.000000	1273.000000	 Will the model decide in that?
+1273.000000	1279.000000	 The step has to decide whether to do retrieval or not. It has to do retrieval or not. Both are doing it.
+1279.000000	1282.000000	 This is the rack. It is used in places where the rack is necessary.
+1282.000000	1290.000000	 Its cost as compared to agentic is very less. You can say less than half. Its cost is very high.
+1290.000000	1295.000000	 It is used at a very high production level. You can use it as a simple workflow.
+1301.000000	1306.000000	 You will say that both the papers were different. There was self-rack and corrective rack.
+1306.000000	1310.000000	 What is the difference between corrective rack and self-rack?
+1310.000000	1314.000000	 Both are different papers. One paper is this and the other is that. There is only a small difference.
+1314.000000	1318.000000	 I told you to write research papers in that door. It was a big deal.
+1318.000000	1321.000000	 Here you can see all the trees and all.
+1321.000000	1325.000000	 You can write this and that. But we didn't do the research in that door.
+1325.000000	1330.000000	 What did he do? He evaluated the file and added an LLM extra.
+1330.000000	1333.000000	 Simple. He added an extra LLM.
+1333.000000	1337.000000	 What did he say? He used the same LLM retrieval.
+1337.000000	1343.000000	 He is looking at the same token. He is looking at whether something is relevant to him or not.
+1343.000000	1346.000000	 He is doing the same grade.
+1346.000000	1349.000000	 He is simply writing this. He is looking at something relevant.
+1349.000000	1355.000000	 There are some differences. You are researchers from that door.
+1355.000000	1359.000000	 This is self-correcting rack. I have shown you both.
+1359.000000	1362.000000	 Both are full OP givers.
+1362.000000	1366.000000	 The second rack is a self-correcting rack.
+1366.000000	1370.000000	 It doesn't work the same way as a self-correcting rack.
+1370.000000	1373.000000	 It works the same way.
+1373.000000	1377.000000	 Suppose there is a real-time agenda production like a voice agent.
+1377.000000	1381.000000	 If there is a new agenda in that, then the latency drops.
+1381.000000	1389.000000	 If there is a new agenda, then the latency drops.
+1389.000000	1393.000000	 The problem is that we have to compromise on quality.
+1393.000000	1398.000000	 If we want quality, then we have to compromise on latency.
+1398.000000	1401.000000	 Then we have to use retrieval less.
+1401.000000	1404.000000	 You can use good retrieval strategies.
+1404.000000	1407.000000	 You can do this. This is the best way.
+1407.000000	1411.000000	 We were discussing retrieval yesterday.
+1411.000000	1414.000000	 We compromise on retrieval.
+1416.000000	1421.000000	 When we approximate, we can do retrieval 10 times, 100 times better.
+1421.000000	1424.000000	 Not better, we can do it 100 times faster.
+1424.000000	1427.000000	 Our quality will always drop.
+1427.000000	1430.000000	 We drop the quality and we can do it better.
+1430.000000	1433.000000	 The better quality you want, the better retrieval.
+1433.000000	1437.000000	 You can't work without latency.
+1437.000000	1442.000000	 I told you in the beginning that there are three factors of reliability.
+1442.000000	1444.000000	 Reliability is compromise.
+1444.000000	1447.000000	 Reliability is latency, cost.
+1447.000000	1450.000000	 What do we have?
+1450.000000	1453.000000	 We have to compromise on one factor.

@@ -1,0 +1,3 @@
+Practice Labs:
+1. The same DVWA provided earlier.
+2. TryHackMe Room: https://tryhackme.com/room/axss

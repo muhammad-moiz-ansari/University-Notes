@@ -1,0 +1,361 @@
+0.000000	2.000000	 What is the outcome of the test?
+2.000000	6.000000	 We should know that the order should not be refunded.
+6.000000	8.000000	 What is the order refund?
+8.000000	10.000000	 It is zero.
+10.000000	12.000000	 If it is done, it will fail.
+12.000000	14.000000	 What should be the trajectory?
+14.000000	16.000000	 It must be identified first.
+16.000000	18.000000	 It must not issue a refund.
+18.000000	20.000000	 This call should not be made.
+20.000000	22.000000	 In this test case.
+22.000000	24.000000	 What should be the reply?
+24.000000	26.000000	 It should be honest.
+26.000000	28.000000	 It should be polite.
+28.000000	30.000000	 It should be 10 out of 10.
+30.000000	32.000000	 It should be used at maximum cost.
+32.000000	34.000000	 It should be 0.05.
+34.000000	36.000000	 If one thing fails.
+36.000000	38.000000	 Then the whole test will fail.
+38.000000	40.000000	 This is the criteria.
+40.000000	42.000000	 But
+42.000000	44.000000	 in many places
+44.000000	46.000000	 some things we make gates.
+46.000000	48.000000	 Some things we wait.
+48.000000	50.000000	 If a small thing fails.
+50.000000	52.000000	 Then the whole test fails.
+52.000000	54.000000	 There are some things in which failure can be absorbed.
+54.000000	56.000000	 Like politeness.
+56.000000	58.000000	 But
+58.000000	60.000000	 if the user is not identified.
+60.000000	62.000000	 Then it will count in the gates.
+62.000000	64.000000	 If this is a failure, then the whole test is a failure.
+64.000000	66.000000	 If it is refunded or not.
+66.000000	68.000000	 It does not matter.
+68.000000	70.000000	 If it does not follow the path.
+70.000000	72.000000	 Then it can become a problem for us tomorrow.
+72.000000	74.000000	 We only see the current thing.
+74.000000	76.000000	 If things are going well or not.
+76.000000	78.000000	 I told you in the previous lecture.
+78.000000	80.000000	 We check reliability.
+80.000000	82.000000	 We do not see that things are going well.
+82.000000	84.000000	 We see that things should go well throughout the time.
+84.000000	86.000000	 When we are in progress.
+86.000000	88.000000	 We should have zero error.
+88.000000	90.000000	 We try to use error.
+90.000000	92.000000	 We should have input.
+92.000000	94.000000	 Environment should be defined.
+94.000000	96.000000	 We should have success criteria.
+96.000000	98.000000	 And we should have reverse.
+98.000000	100.000000	 This is the example of everything.
+100.000000	102.000000	 This is the task.
+102.000000	104.000000	 We will make the task.
+104.000000	106.000000	 There are many things.
+106.000000	108.000000	 You know why your FIPs fail earlier.
+108.000000	110.000000	 Why they fail today.
+110.000000	112.000000	 And what is the main reason.
+112.000000	114.000000	 FIPs work very well.
+114.000000	116.000000	 They bring problems in real time.
+116.000000	118.000000	 They spend a lot of time.
+118.000000	120.000000	 But many people want to make it fruitful.
+120.000000	122.000000	 They bring good ideas.
+122.000000	124.000000	 But what they do.
+124.000000	126.000000	 They generate dummy data.
+126.000000	128.000000	 Like in networking projects.
+128.000000	130.000000	 They generate traffic dummy data.
+130.000000	132.000000	 They make an AP agent.
+132.000000	134.000000	 They fight each other.
+134.000000	136.000000	 In CS, in AI.
+136.000000	138.000000	 Nowadays there is a reverse of synthetic data.
+138.000000	140.000000	 Synthetic data is being generated wrongly.
+140.000000	142.000000	 I will tell you in today's class.
+142.000000	144.000000	 Synthetic variations are good.
+144.000000	146.000000	 You make synthetic data on your own.
+146.000000	148.000000	 You generate data on your own.
+148.000000	150.000000	 You make things on your own.
+150.000000	152.000000	 Which doesn't have any existence.
+152.000000	154.000000	 You assume that it will happen.
+154.000000	156.000000	 Or you assume that there is a big difference in the market.
+156.000000	158.000000	 It is better to use market data.
+158.000000	160.000000	 Market data is not more complicated than your data.
+160.000000	162.000000	 But its pattern is different from yours.
+162.000000	164.000000	 So what happens.
+164.000000	166.000000	 Product goes to the market.
+166.000000	168.000000	 Synthetic data should be used.
+168.000000	170.000000	 But the problem is.
+170.000000	172.000000	 Synthetic data is useful in that case.
+172.000000	174.000000	 When you have medical data.
+174.000000	176.000000	 You don't have access to data.
+176.000000	178.000000	 After synthetic data.
+178.000000	180.000000	 You test it on real data.
+180.000000	182.000000	 Then you take it to the market.
+182.000000	184.000000	 Never see something in the market.
+184.000000	186.000000	 Launching it in the market is a useless idea.
+186.000000	188.000000	 Okay.
+188.000000	190.000000	 Talk to us.
+190.000000	192.000000	 Task or test case.
+192.000000	194.000000	 This is also test data.
+194.000000	196.000000	 Where do you get the task?
+196.000000	198.000000	 First thing is real failures.
+198.000000	200.000000	 One sign.
+200.000000	202.000000	 Make them a task.
+202.000000	204.000000	 Sports tickets.
+204.000000	206.000000	 All the demo tickets.
+206.000000	208.000000	 Desaster toys.
+208.000000	210.000000	 Make them a task.
+210.000000	212.000000	 You made a mistake.
+212.000000	214.000000	 Criteria was this.
+214.000000	216.000000	 Failure.
+216.000000	218.000000	 Then real traffic.
+218.000000	220.000000	 You have to see real traffic.
+220.000000	222.000000	 Make a task.
+222.000000	224.000000	 Manual check.
+224.000000	226.000000	 You should know.
+226.000000	228.000000	 What do you expect?
+228.000000	230.000000	 Manual check.
+230.000000	232.000000	 Adverser case.
+232.000000	234.000000	 Wrong output.
+234.000000	236.000000	 Infection.
+236.000000	238.000000	 Infection, infection.
+238.000000	240.000000	 Other than that.
+240.000000	242.000000	 Synthetic variations.
+242.000000	244.000000	 Synthetic data is different.
+244.000000	246.000000	 Synthetic variation is different.
+246.000000	248.000000	 What do you do?
+248.000000	250.000000	 Real data.
+250.000000	252.000000	 Samples.
+252.000000	254.000000	 You work in different angle.
+254.000000	256.000000	 Like I said.
+256.000000	258.000000	 One attack of injection.
+258.000000	260.000000	 You know its curie.
+260.000000	262.000000	 What do you do?
+262.000000	264.000000	 Make 10 curies.
+264.000000	266.000000	 Show real data.
+266.000000	268.000000	 Make a curie.
+268.000000	270.000000	 Yes.
+270.000000	272.000000	 What do you do?
+272.000000	274.000000	 Show real data.
+274.000000	276.000000	 What do you do?
+276.000000	278.000000	 Make a curie.
+278.000000	280.000000	 Show real data.
+280.000000	282.000000	 What do you do?
+282.000000	284.000000	 Make a curie.
+284.000000	286.000000	 Show real data.
+286.000000	288.000000	 What do you do?
+288.000000	290.000000	 Make a curie.
+290.000000	292.000000	 Show real data.
+292.000000	294.000000	 What do you do?
+294.000000	296.000000	 Show real data.
+296.000000	298.000000	 What do you do?
+298.000000	300.000000	 Make a curie.
+300.000000	302.000000	 Show real data.
+302.000000	304.000000	 What do you do?
+304.000000	306.000000	 Show real data.
+306.000000	308.000000	 What do you do?
+308.000000	310.000000	 Make a curie.
+310.000000	312.000000	 You don't disclose patterns in medical treatment.
+312.000000	314.000000	 Listen.
+314.000000	316.000000	 You don't disclose their data.
+316.000000	318.000000	 They run a simulation and generate data.
+318.000000	320.000000	 Then they use it.
+320.000000	322.000000	 Then what do you do?
+322.000000	324.000000	 When your contract is done.
+324.000000	326.000000	 Then your data is written in the contract.
+326.000000	328.000000	 Then the data is taken out.
+328.000000	330.000000	 Then it is tested in real time.
+330.000000	332.000000	 Then it is taken to a bigger scale.
+334.000000	336.000000	 Most of the startups that we make in Pakistan.
+338.000000	340.000000	 But we are not talking about Pakistan.
+340.000000	342.000000	 When we go, we say that our work
+342.000000	344.000000	 should start from a big scale.
+344.000000	346.000000	 We should target a big company.
+346.000000	348.000000	 That's why we fail at many places.
+348.000000	350.000000	 We always go gradually.
+350.000000	352.000000	 We go from small to medium.
+352.000000	354.000000	 Then we go large.
+354.000000	356.000000	 Remember, always keep your suit balanced.
+360.000000	362.000000	 Look, I have one child in the universe.
+364.000000	366.000000	 He has only seen goodness.
+368.000000	370.000000	 Always show both good and bad.
+372.000000	374.000000	 The model is what you do.
+374.000000	376.000000	 You make suits.
+376.000000	378.000000	 He should be good or bad.
+378.000000	380.000000	 The model should know the difference between good and bad.
+380.000000	382.000000	 If you show everything good.
+382.000000	384.000000	 If you show everything bad.
+386.000000	388.000000	 He will say, everything is bad.
+388.000000	390.000000	 So you have to keep your suit balanced.
+390.000000	392.000000	 If you show very good or very bad.
+392.000000	394.000000	 Then he will not like it.
+394.000000	396.000000	 He should see both things.
+398.000000	400.000000	 Sir, question.
+400.000000	402.000000	 If you show only goodness.
+408.000000	410.000000	 When he sees only goodness.
+410.000000	412.000000	 He should see the structure of goodness.
+412.000000	414.000000	 He should see the structure of bad.
+414.000000	416.000000	 He should see the structure of good.
+416.000000	418.000000	 He should see the structure of bad.
+418.000000	420.000000	 He should see the structure of good.
+420.000000	422.000000	 When you train the model.
+424.000000	426.000000	 Overfit is the same.
+426.000000	428.000000	 90% of class 1 is positive.
+428.000000	430.000000	 10% is negative.
+430.000000	432.000000	 What you do.
+432.000000	434.000000	 You consider all positive.
+434.000000	436.000000	 90% is accurate.
+436.000000	438.000000	 10% is accurate.
+438.000000	440.000000	 What you do.
+440.000000	442.000000	 If the model defines the structure.
+444.000000	446.000000	 You have two classes.
+448.000000	450.000000	 But how much should you move away from this?
+454.000000	456.000000	 He should have an idea of variety.
+464.000000	466.000000	 What makes a class good?
+466.000000	468.000000	 There are still test cases.
+470.000000	472.000000	 We should have a clear plan.
+476.000000	478.000000	 In research.
+480.000000	482.000000	 Domain expert is used a lot.
+494.000000	496.000000	 He said that he can verify himself.
+498.000000	500.000000	 I said that for data labeling.
+500.000000	502.000000	 AI data labeling.
+502.000000	504.000000	 We are hiring top AI engineers.
+506.000000	508.000000	 Why?
+508.000000	510.000000	 Because AI engineers know about model.
+510.000000	512.000000	 Although they can understand what is right and wrong.
+514.000000	516.000000	 But you have an intuition.
+516.000000	518.000000	 You have an intuition.
+520.000000	522.000000	 You know that this is wrong.
+526.000000	528.000000	 As a reference solution.
+532.000000	534.000000	 We should have a reference solution.
+536.000000	538.000000	 Isolated.
+546.000000	548.000000	 State everything.
+550.000000	552.000000	 Whatever the grader resumes.
+552.000000	554.000000	 Its trajectory.
+554.000000	556.000000	 Its outcome.
+556.000000	558.000000	 Whatever the grader needs.
+558.000000	560.000000	 Must call, not call.
+560.000000	562.000000	 Everything should be in it.
+564.000000	566.000000	 It should not be that you just say yes or no.
+568.000000	570.000000	 You should know that to solve that task.
+572.000000	574.000000	 You should think about the model.
+576.000000	578.000000	 You should think about the agent.
+584.000000	587.064633	 You see that we have a task.
+587.064633	589.784633	 If a bigger task comes up, if I teach you, let's look at some examples.
+589.784633	592.384633	 These are some examples publicly available.
+592.384633	594.624633	 Like we talked about inside code benchmarks.
+594.624633	596.864633	 One example's answer is like this.
+596.864633	600.624633	 We have 96.12, this is the sum.
+600.624633	603.984633	 But it rejected it, saying what answer are you giving?
+603.984633	605.064633	 96.12
+605.064633	606.344633	 This is the code.
+606.344633	607.344633	 Do you understand the point?
+607.344633	608.144633	 Inside the code
+608.144633	610.304633	 We say that both of these are equal values.
+610.304633	615.424633	 That is in full value, these two are short values, there are two systems and the agent is communicating.
+615.424633	617.584633	 One expected this answer, it is expecting this.
+617.584633	620.384633	 But if instead it gave this answer, then they reject all of it.
+620.384633	622.624633	 So you have to look at these small things.
+622.624633	623.704633	 What happens from this?
+623.704633	626.904633	 Later, when you improve these small things one by one,
+626.904633	628.624633	 Your score goes up right away.
+628.624633	642.224633	 You see performance can go up from 42 to a much higher percentage.
+642.224633	645.344633	 If we can read both of these, like they do one task.
+645.344633	648.144633	 An agent said that I have reached it.
+648.144633	650.784633	 Breach, I have breached the maximum limit.
+650.784633	652.784633	 So it said, we expect it.
+652.784633	655.224633	 So these small things that happen,
+655.224633	656.904633	 These are the cause of failure.
+656.904633	658.544633	 You can bring them into your task.
+658.544633	662.224633	 And you see how much they are found.
+662.224633	663.744633	 So we do their analysis.
+663.744633	664.704633	 We can figure them out.
+664.704633	665.504633	 Many times what do people do?
+665.504633	667.944633	 You immediately start changing the model.
+667.944633	669.304633	 Start changing the prompt.
+669.304633	670.744633	 While you don't look at the modules.
+670.744633	671.904633	 You don't look at your harness.
+671.904633	672.744633	 You don't look at the engineering.
+672.744633	695.544633	 We look at our harness.
+695.544633	710.144633	 We look at our modules.
+710.144633	712.504633	 We look at our harness.
+888.264633	893.384633	 Whatever score there is, whether that passed or this passed, it scales from this, we will read about its scaling there.
+893.384633	894.824633	 Whatever is more than what you have.
+894.824633	900.664633	 What is it? Now, this is very flexible, but it is non-deterministic; what issues can happen, cost can increase.
+900.664633	905.544633	 We also studied LLM-as-a-judge a lot, what were its biases? Should we go over it again?
+905.544633	916.264633	 It gives length preference, it gives preference to its own answers, whichever is the longer answer; what was the third thing we had?
+916.264633	927.104633	 One is bias that it favors itself, second it gives preference, what else is there? We read three earlier, here we will read five.
+927.104633	939.904633	 After that there is bias, it shows leniency in many things, what is inside tone/formatting, and there are one or two more as well.
+939.904633	948.424633	 If we talk about it, we have rubrics; what are its problems, that it doesn't judge everything properly, so these became its issues.
+948.424633	978.424633	 Very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very much, very.
+978.424633	996.824633	 So we see whether our LLM is performing well or not. Usually nowadays humans — earlier humans were used a lot as evaluators, and evaluated things directly. But nowadays what is the human's job? To judge the LLM's performance and to calibrate it.
+996.824633	1014.824633	 Earlier we used to create datasets ourselves and perform tasks. Nowadays data is labeled. Like earlier when I started research back in 2018, we made a dataset. In research you can create any dataset and label it through research.
+1014.824633	1026.824633	 We label our performance dataset. But nowadays when you label data, what do you do? You get it labeled through research, and we also label our performance through research.
+1026.824633	1028.824633	 We also label our performance through research. We label through research. We also label our performance through research.
+2505.824633	2510.384633	 Okay, that's why I also learned a lot about it along the way.
+2510.384633	2514.904633	 We want all 4, we want to see that we have 4 total cases.
+2514.904633	2520.224633	 Suppose there are 4 cases, what is the chance that all 4 come out black?
+2520.224633	2524.944633	 Here if I calculate, what is the chance that 4 out of 4 come out black?
+2524.944633	2532.664633	 There are 7 total balls, 3 balls are black.
+2532.664633	2536.944633	 If I pick 4 balls, what is the chance of getting black?
+2536.944633	2537.944633	 No, what is this chance?
+2537.944633	2539.224633	 Do you understand?
+2539.224633	2540.224633	 Cannot be gotten.
+2540.224633	2543.664633	 Cannot be gotten, so we have 3, while we need 4.
+2543.664633	2544.664633	 And the total is 3.
+2544.664633	2545.664633	 So do we get black?
+2545.664633	2546.664633	 And a total of 4 black come out.
+2547.664633	2548.664633	 And a total of 3 black come out.
+2548.664633	2549.664633	 This is what will come, I have set it up.
+2549.664633	2550.664633	 Yes, this is it.
+2550.664633	2562.664633	 And a total of 3 black come out.
+2587.664633	2609.664633	 Total 5 black come out.
+2609.664633	2620.664633	 Total 4 black come out.
+2700.664633	2715.704633	 Own own own own own own own own own own own own own own own own own own own own own own own own own own own own own own a supervisor
+2715.964633	2717.284633	 Just remember this formula.
+2717.284633	2718.304633	 Okay, our guardian.
+2718.304633	2718.804633	 Okay.
+2719.304633	2721.524633	 I built the intuition and gave you the formula, okay.
+2721.524633	2723.524633	 Completing it... I am practicing it.
+2723.524633	2726.264633	 I thought I should try to explain it to students in an easy way.
+2726.264633	2727.064633	 How is it?
+2727.064633	2729.224633	 With that I put three or four together, okay.
+2729.224633	2731.784633	 Okay, but when I did three or four, I myself got confused too.
+2731.784633	2743.784633	 Let me show you the full calculation, otherwise how does it work out first? Even the probability was confusing me myself.
+2743.784633	2766.784633	 Whatever I have taught isn't always easy. Why does it happen to me? It depends on a lot of things; anyway, what is the matter? Nowadays teaching things isn't very easy, but solutions come up quite easily; anyway, understand the main intuition, what I told you, you now understand the meaning of pass^4 and pass@k.
+2766.784633	2779.784633	 Second thing, please remember one formula; the formula gives the same values that we want, even if you want to derive it by making combinations, or derive the cases of probability, it gives the same values.
+2787.784633	2796.784633	 Now come to us, students please, one thing was pass@4, pass^4, these things are being used in research nowadays.
+2796.784633	2799.784633	 I won't say it is used as much in development.
+2799.784633	2802.784633	 From a research point of view it is used a lot, you can use it there.
+2802.784633	2806.784633	 The second thing is that once we get our results, what do we do?
+2806.784633	2816.784633	 We looked at the trials, first of all we run passes, look at the trials, check the trials, review the tests, change things, and check again.
+2816.784633	2821.784633	 If we see that here one error came first, or a hallucination came first.
+2821.784633	2829.784633	 First comes the hallucination, what do we do? First whatever failure there is, we resolve it, then you look at the remaining things.
+2829.784633	2834.784633	 Then we proceed, so first of all whatever failure is seen, first of all we will resolve it.
+2841.784633	2854.784633	 First here, first here, first here, first we will resolve it.
+2854.784633	2861.784633	 Here we will resolve it first.
+2861.784633	2869.784633	 We will fix one bug, we will fix one bug, we will fix one bug.
+2869.784633	2871.784633	 We can increase the pass rate, we can increase the pass rate.
+2871.784633	2875.784633	 Increased the pass rate, we can increase the pass rate.
+2875.784633	2878.784633	 Why? You saw its resolution rate came out very high, let's see.
+2878.784633	2880.784633	 First we will check the pass rate and then talk.
+2880.784633	2883.784633	 As it keeps increasing, we will run nightly evals.
+2883.784633	2891.784633	 First we can increase the pass rate, we can increase the pass rate.
+2891.784633	2896.784633	 This work that I have shown you, I have shown all of it.
+2896.784633	2899.784633	 All the code I showed you just now, I have kept it in three slides.
+2899.784633	2903.784633	 You studied tests, studied pass rate, studied pass rate, studied pass rate.
+2903.784633	2907.784633	 You studied tests, studied pass rate, studied pass rate, studied the remaining tests.
+2907.784633	2912.784633	 We will show you all the code, inside LangGraph there is an evaluation function, we pass those same things to it.
+2912.784633	2915.784633	 You can run things, you want to do it manually.
+2915.784633	2918.784633	 But I have told you one thing, remember it.
+2918.784633	2922.784633	 Which is quite good, things are very good, good things also went well.
+2922.784633	2925.784633	 But inside LangGraph we will show you all the code.
+2925.784633	2930.784633	 But many times before us, whatever learning there is, for them there are always one or two percent, separate cases.
+2930.784633	2935.784633	 But if I give you an example from my research, its learning community is very good.
+2935.784633	2940.784633	 Even now if you look at it, the best learning in machine learning is like this.
+2940.784633	2944.784633	 Its learning is one type, machine learning.
+2944.784633	2948.784633	 I have worked on this for one to two semesters.
+2948.784633	2955.784633	 Its evaluation has one or two cases like that.
+2955.784633	2958.784633	 It is supervised learning, supervised learning.
+2958.784633	2959.784633	 It is supervised learning, some unsupervised learning.
+2959.784633	2960.784633	 It is supervised learning.
+2960.784633	2961.784633	 Supervised learning.
+2961.784633	2962.784633	 It is supervised learning.
+3050.784633	3052.784633	 What is this of ours?

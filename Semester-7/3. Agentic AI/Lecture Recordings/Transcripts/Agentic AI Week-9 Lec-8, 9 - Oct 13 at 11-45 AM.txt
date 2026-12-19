@@ -1,0 +1,436 @@
+0.000000	5.360000	 We will pick up the documents in small size so that we can pick up the documents in more context
+5.360000	9.520000	 You don't get it? This is a simple thing to talk about
+9.520000	12.240000	 Sir, Alucinate is still done in this way
+12.240000	17.600000	 No, if you are doing Alucinate with Rack then your system problem is not good or your model is totally useless
+17.600000	19.200000	 Oh, then model
+19.200000	23.360000	 Exactly, it depends on the model, the model is totally useless, the model that your instructions don't accept
+23.360000	26.640000	 Your basic instructions don't accept, your model is useless
+26.640000	29.600000	 Because basic instructions are accepted by every model these days
+29.600000	32.720000	 There are small models, you can say there is a 2 billion model
+32.720000	36.400000	 There is a 0.8 billion model, I have tested it, it meets your small instructions
+36.400000	37.600000	 It doesn't accept that
+37.600000	40.640000	 Sir, it is mostly an issue in system problem
+40.640000	43.840000	 Exactly, it is mostly an issue in system problem, okay
+43.840000	45.520000	 There is an issue in the model
+45.520000	48.480000	 Okay
+48.480000	52.800000	 This is the child, it has a lot of flow
+52.800000	58.800000	 Documents will come, we will load them, we will split them, we will embed them, store them in vectorDB
+58.800000	62.320000	 Understand, you have no control in this, in these steps
+62.320000	67.920000	 Okay, I will go to the steps, I will tell you the theory, which step we have control over and which step we have no control over
+67.920000	72.480000	 The main thing is that we have document load, after loading the document, we will distribute the text
+72.480000	79.440000	 Then we will generate embedding model, embedding model will be embedding, vectorDB will be stored, retriever, model and generation
+79.440000	85.920000	 Talk about performance, the performance of Rack depends on which things, it doesn't depend on this, it depends on document load
+85.920000	90.560000	 Usually it does, but usually a lot of load is used for this, okay, we need text
+90.560000	96.720000	 The text that is provided by text, we don't have a very efficient loader, it is very heavy
+96.720000	98.720000	 We need text, we get text, okay
+98.720000	105.520000	 Text splitter, here there is a big difference in performance, how do you split it
+105.520000	110.640000	 Because splitting means making chunks of it, but text is coming or not, how to take care of text
+110.640000	115.840000	 Embedding model, the embedding model that you select, it has a big impact on it, okay
+115.840000	121.680000	 You have selected the embedding model, is it giving the correct meaning to your sentence in vector form
+121.680000	126.960000	 If it is not giving, it will not accept it, means it is doing a lot of difference between the synonyms
+126.960000	130.560000	 Okay, it is not training them that way, it is not making a vector from that way
+130.560000	133.520000	 The vector should be close to the synonym, it is not generating it
+133.520000	136.480000	 So your model is fail, your Rack is fail, okay
+136.480000	141.040000	 After that, talk about vector database, this is very important for us, okay
+141.040000	146.800000	 There are some vector database that we store in this, obviously their speed is slow, okay
+146.800000	149.920000	 And there are some that we store in RAM, okay
+149.920000	152.720000	 Their speed is fast, okay
+152.720000	160.880000	 There are some that store the metadata completely, that this is the vector, this is the text, this paragraph is in this page
+160.880000	165.120000	 Sorry, in this PDF, in this page, in this paragraph, in this line number
+165.120000	167.680000	 So that we get proper evidence, okay
+167.680000	171.600000	 There are some that do not store the metadata completely, they store a few things and do not store the metadata completely
+171.600000	174.240000	 Because their information is limited to store, okay
+174.240000	177.520000	 Storing metadata is limited, but nowadays they are almost doing it, okay
+177.520000	182.000000	 So you must have heard about the name of the database that we store, the name of VectorDB
+182.000000	188.720000	 There is Pimpon, other than that, there is Glomadb, there is FAIS, and other than that, there is 1+BG Vector, okay
+188.720000	193.520000	 It is quite a lot, okay, I have used three of them, the last three I told you, I have heard about Pimpon from kids, okay
+193.520000	196.800000	 They say they come, so I have used these three, I know the difference between these three
+196.800000	201.280000	 I know where to use which, so today in the class we will also see which DB you should use
+201.280000	204.160000	 How you can improve your performance, okay, we will react to that
+204.160000	208.080000	 Then there is retrieval, people say retrieval has a big role, okay
+208.080000	214.800000	 And retrieval is that the way your data is seen, the shape of the store, you must search for retrieval
+214.800000	219.680000	 Do you understand, okay, multiply that and see if the database is in your unstructured format
+219.680000	223.600000	 It is not in the right transfecture, it is not in the tree format, retrieval will be slow, okay
+223.600000	229.120000	 So it is not like that, retrieval has a big role and DB is like that, okay, you will improve your performance, no problem
+229.120000	238.400000	 This is my personal opinion, okay, these three things decide how your performance is, okay, it is too much
+238.400000	242.000000	 Model also decides, model is the brain, it is reasoning, it answers it, okay
+242.000000	246.480000	 But for the sake of orchestration, not for the reasoning, for the engine's purpose I am telling you
+246.480000	250.160000	 That how you use these three things in the right transfecture
+253.200000	255.920000	 I will show you in chunks how it is done, okay
+255.920000	259.920000	 I will talk to you later, you can use this text loader, Langchain provides a lot of text loader
+259.920000	266.960000	 To load PDFs, you have simple, you can take text loader, you can load the text and you will get it in this format, okay
+266.960000	272.960000	 By the way, I personally used Langchain three months ago when I was doing research on a small system
+272.960000	276.560000	 On the lock, okay, so I made a react system with knowledge graph, okay
+276.560000	279.760000	 So the PDF loaders of this Langchain are not of much use
+279.760000	283.600000	 So I used my PDFs and other libraries, their loaders are doing a good job
+283.600000	287.120000	 Lastly, whatever things are very good in Langchain, okay
+287.120000	289.760000	 You can mix things and run it, okay
+289.760000	292.560000	 Don't be totally dependent on this Langchain, okay
+292.560000	296.160000	 So my performance model was going zero, okay
+296.160000	298.240000	 I thought I made all the pipelines right, okay
+298.240000	300.560000	 I saw the text, it has Chinese written in it
+300.560000	303.600000	 I said I didn't pick it up, Chinese, as it is made, samples are made
+303.600000	306.640000	 Later I found out that my PDF loader is bad, okay
+306.640000	309.200000	 I changed it
+309.200000	312.640000	 You have to load your PDF, you have to store the documents in your list, okay
+312.640000	316.400000	 You have the PDF loader, you can load different loads, you can load more data from CSC
+316.400000	320.240000	 From Word, from Web, from JSON, from text, you can load more data from everything, kids
+320.240000	322.880000	 The loader has become very fast, okay
+322.880000	326.560000	 Then the main thing, I told you, text splitter, okay
+326.560000	328.720000	 How to split the text, okay
+328.720000	332.160000	 Although I will tell you a little bit about this, okay
+332.160000	334.480000	 We will read a little bit next week because
+334.480000	340.240000	 By changing the type of text splitter, the REC name changes, okay, REC becomes a new type, okay
+340.240000	343.040000	 But I will give you a little overview of what text splitter is
+343.040000	347.120000	 Look kids, let's suppose I have 1000 PDFs, okay
+347.120000	348.960000	 What do I have to do, I have to question, why I don't have to do it
+348.960000	351.680000	 I talk about the data set of law, like I was researching
+351.680000	357.680000	 I say that under article 22, these things, tell me if this thing is allowed, okay
+357.680000	362.160000	 What will it do, in PDFs you will see that articles 22 come under which law
+362.160000	365.040000	 Which law comes under which law, okay, categories of law, okay
+365.040000	367.840000	 It will go into that lock, it will search PDF in it
+367.840000	370.240000	 It will go into that PDF, it will search pages in it
+370.240000	372.160000	 After searching pages, it will search paragraphs
+372.160000	374.880000	 After searching paragraphs, it will search that sentence
+374.880000	376.560000	 Then it will fetch it from that
+376.560000	379.520000	 It happens like this, okay, I am telling you, it happens like this
+379.520000	382.400000	 What does text splitter do, how do we split it
+382.400000	386.880000	 If you think what I am doing, I am storing only one embedding of every PDF
+386.880000	389.680000	 I am storing one embedding of the entire PDF, okay
+389.680000	394.160000	 So when I talk about extracting text from it, it will pick up the entire PDF
+394.160000	396.480000	 It will not pick up the main specific thing, okay
+396.480000	401.200000	 We need to split text in such a way that the data I have
+401.200000	404.240000	 Okay, it should be divided context-wise
+404.240000	406.880000	 If one context is coming, then it becomes one document
+406.880000	409.200000	 If the second context is starting, then it becomes another document, okay
+409.200000	412.640000	 You have to divide it like this, neither it should be a very big sentence
+412.640000	415.680000	 Because if it is a very big sentence, embedding is a small vector
+415.680000	417.840000	 Let's suppose it is a vector of 100, okay
+417.840000	420.720000	 It is also a vector of embedding, how much information it can store
+420.720000	422.000000	 Do you understand, okay
+422.000000	426.640000	 So according to the size of your embedding vector, you set the size of the sentence, okay
+426.640000	430.800000	 The size of the embedding vector will tell you the performance of your model, okay
+430.800000	437.040000	 And secondly, if the size of your text is big, then you should know that your window size should be enough
+437.040000	439.040000	 So that you can store it, okay
+439.040000	441.840000	 Look at your model, the context of your model is as big as the window, okay
+441.840000	444.640000	 You have to look at the factor of these things, do you understand what I am saying
+444.640000	448.160000	 So, you have to look at the factor of these things, do you understand what I am saying
+506.160000	508.160000	 Sir, is it done?
+508.160000	510.160000	 I don't know, we are trying to do it in such a way
+512.160000	514.160000	 I didn't think of it
+516.160000	518.160000	 Not yet, not yet, not yet
+518.160000	520.160000	 Okay, kids, what I had told you, we have to divide the chance like this
+524.160000	526.160000	 We have better semantic meaning
+526.160000	528.160000	 We have better context, because it is within the limit
+528.160000	530.160000	 Okay, apart from that, we have more precise retrieval
+1200.160000	1201.371688	 Thank you.
+1200.860957	1207.860957	 You can use it as a close source or use it as a model for Olamas. You can use it as a
+1207.860957	1212.860957	 link to import Olamas. You can use it as a hugging page. The hugging page was the most
+1212.860957	1215.860957	 popular in the market. It was only for Olamas. It was not there. It was only for Olamas.
+1215.860957	1218.860957	 They are the only ones who have a hugging page. But nowadays, Olamas are more popular. There
+1218.860957	1223.860957	 are many different models. Like Coin. People are able to use it well. It gives you user
+1223.860957	1232.860957	 funding. It also gives you its API. It also gives you a desktop. It also gives you an
+1232.860957	1237.860957	 app. You can install it and select a model for Olamas. You cannot chat with it. It also
+1237.860957	1243.860957	 gives you text management. You can use it as a hugging page. I have given you an example
+1243.860957	1247.860957	 of a hugging page. There is no difference. If you import Olamas here, you can use it with
+1247.860957	1254.860957	 Olamas.
+1679.860957	1684.860957	 .
+2824.860957	2826.837270	 Thank you.
+9.520000	24.960000	 [SIDE CONVERSATION]
+328.720000	343.720000	 I am going to show you two things in the land graph, memory management and human dilute because we have seen the flow, so you can see how the flow is managed, let's see the state management.
+365.720000	388.720000	 I told you that we make nodes and edges in this and I told you that we make conditional edges but you should have a function with conditional edge, you should have a function of node type.
+388.720000	398.720000	 We don't need to specifically define the node that we make, we don't need to use runnable, we don't need to use undefined, we can call a simple function a node, you can define it.
+398.720000	419.720000	 As I told you that it will start here and calculate, we will pass some argument to it, we will initialize it, as we are doing here, we are passing people and costs.
+419.720000	432.720000	 As I told you that it will start here and calculate, we will pass some argument to it, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it.
+456.720000	469.720000	 As I told you that it will start here and calculate, we will initialize it, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it.
+469.720000	490.720000	 As I told you that it will start here and calculate, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it.
+509.720000	528.720000	 As I told you that it will start here and calculate, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it.
+528.720000	540.720000	 As I told you that it will start here and calculate, we will initialize it, as we are doing here, we will initialize it.
+540.720000	564.720000	 As I told you that it will start here and calculate, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it, as we are doing here, we will initialize it, as we are doing here, as we are doing here, we will initialize it.
+564.720000	566.720000	 I am teaching you how to change the route.
+566.720000	570.720000	 I am teaching you how to work with proper agents.
+570.720000	574.720000	 Lastly, we have standards, which is also important.
+574.720000	576.720000	 We also have reviews, which is also important.
+576.720000	579.720000	 We made a graph, we compiled it.
+579.720000	581.720000	 We have this same compiled graph.
+581.720000	583.720000	 We pass some arguments.
+583.720000	585.720000	 I have shown you the method.
+585.720000	587.720000	 You can pass it like this.
+587.720000	589.720000	 You can invoke it, you can request it.
+592.720000	594.720000	 Does it start in 3D?
+594.720000	596.720000	 Yes, it starts in 3D.
+596.720000	598.720000	 This is the graph form.
+598.720000	600.720000	 I am putting oil on it.
+600.720000	602.720000	 I have put some fuel on it.
+602.720000	604.720000	 Otherwise, it would have been a show.
+604.720000	616.720000	 I will invoke it and show it.
+616.720000	621.720000	 Did you pass it in the last class?
+621.720000	623.720000	 I didn't pass it.
+623.720000	625.720000	 I will take it out.
+625.720000	631.720000	 My quote is very long.
+631.720000	633.720000	 I have shown it in my class yesterday.
+633.720000	635.720000	 The total is connected to each other.
+635.720000	637.720000	 I have made only one note of it.
+637.720000	639.720000	 By the way, I have made it separately.
+639.720000	641.720000	 I will share it with you.
+641.720000	643.720000	 This is the graph.
+643.720000	663.720000	 I have shown it in my class yesterday.
+663.720000	665.720000	 I have made it separately.
+665.720000	667.720000	 I have shown it in my class yesterday.
+863.720000	865.677063	 Thank you.
+864.979033	869.479033	 I think I showed you that you can use this with mcb call
+869.479033	871.479033	 I showed you this in the Ben Graph
+871.479033	874.479033	 I will show you this code on the show
+874.479033	876.479033	 how to use it with mcb call
+876.479033	880.479033	 mcb call was happening in this
+880.479033	882.479033	 everything else works the same
+882.479033	884.479033	 we get the scheme from the tool binding
+884.479033	886.479033	 we bind it with the model
+886.479033	888.479033	 it doesn't matter
+888.479033	890.479033	 like we were using the tool before
+890.479033	892.479033	 we are using the same tool now
+892.479033	895.479033	 like in the EG file, I shifted the tool to mcb server
+895.479033	897.479033	 that's it
+897.479033	899.479033	 I told you about the benefit in the last class
+899.479033	901.479033	 because your question also came
+901.479033	903.479033	 I am repeating it because it is very important
+903.479033	905.479033	 you said that the functions are attached
+905.479033	907.479033	 with the resources
+907.479033	909.479033	 why don't we call those functions tools
+909.479033	911.479033	 you said why don't we call them tools
+911.479033	913.479033	 I answered that
+913.479033	919.479033	 because the functions that are applied on the resources
+919.479033	921.479033	 I said there are three things
+921.479033	923.479033	 one is the tools
+923.479033	925.479033	 second is the resources
+925.479033	927.479033	 and the third is the prompts
+927.479033	929.479033	 I said that with the resources
+929.479033	931.479033	 there are also resource templates
+931.479033	933.479033	 I showed you this in the last class
+933.479033	935.479033	 what was the resource template
+935.479033	937.479033	 first tell me about it
+937.479033	941.479033	 we had the resources
+941.479033	943.479033	 we were looking at it directly
+943.479033	945.479033	 we were looking at the data
+945.479033	947.479033	 we used to change the name of Ali
+947.479033	949.479033	 we used to change the variable
+949.479033	951.479033	 but we made a small function for the template
+951.479033	953.479033	 do you remember
+953.479033	955.479033	 calling was the same
+955.479033	957.479033	 calling was easy
+957.479033	959.479033	 we were calling with a slash
+959.479033	961.479033	 but there was a function defined
+961.479033	963.479033	 on the back end
+963.479033	965.479033	 so we call it like this
+965.479033	967.479033	 you said there was a question
+967.479033	969.479033	 like there is a function in the tools
+969.479033	971.479033	 why don't we call them tools
+971.479033	973.479033	 so I answered it
+973.479033	975.479033	 don't you remember
+975.479033	977.479033	 questions like this come in the paper
+977.479033	979.479033	 not in the slides
+979.479033	983.479033	 you were not in the class
+983.479033	985.479033	 like this
+985.479033	987.479033	 I said
+987.479033	989.479033	 we have the resources
+989.479033	991.479033	 the functions related to it
+991.479033	993.479033	 we link it with the resources
+993.479033	995.479033	 because we have
+995.479033	997.479033	 database functions
+997.479033	999.479033	 which we can perform
+999.479033	1001.479033	 when we expose the mcp server
+1001.479033	1003.479033	 we don't share the core
+1003.479033	1005.479033	 like google has exposed
+1005.479033	1007.479033	 you can see its functionality
+1007.479033	1009.479033	 you can add post
+1009.479033	1011.479033	 add retrieve
+1011.479033	1013.479033	 you can calculate the cost
+1015.479033	1017.479033	 you can calculate
+1017.479033	1019.479033	 you can take these factors
+1019.479033	1021.479033	 have they ever told you how to calculate the cost
+1021.479033	1023.479033	 they don't show you anything
+1023.479033	1025.479033	 the mcp server is implemented
+1025.479033	1027.479033	 so when we get from there
+1027.479033	1029.479033	 whenever we call the mcp server
+1029.479033	1031.479033	 we look at the dot list tool
+1031.479033	1033.479033	 all the tools are there
+1033.479033	1035.479033	 we do dot resources
+1035.479033	1037.479033	 we have the resources
+1037.479033	1039.479033	 which we can access from the database
+1039.479033	1041.479033	 although those are also functions
+1041.479033	1043.479033	 if all the tools were there
+1043.479033	1045.479033	 we would have to find
+1045.479033	1047.479033	 the function for the database
+1047.479033	1049.479033	 now I will have the resources
+1049.479033	1051.479033	 I will have the tools
+1051.479033	1053.479033	 so it will be easier for me
+1053.479033	1055.479033	 and it will be easier for the mcp server
+1055.479033	1057.479033	 it will be in the data extractor format
+1057.479033	1059.479033	 remember I answered this
+1059.479033	1061.479033	 don't you remember
+1061.479033	1063.479033	 keep it in your mind
+1063.479033	1065.479033	 nobody asked about you
+1065.479033	1067.479033	 I remember a few things
+1067.479033	1075.479033	 I have given a lot of examples
+1075.479033	1077.479033	 I have used math agent
+1077.479033	1079.479033	 weather agent
+1079.479033	1081.479033	 report agent
+1081.479033	1083.479033	 one thing I want to show you
+1083.479033	1085.479033	 here in the room
+1085.479033	1087.479033	 I have given a lot of examples
+1169.479033	1171.479033	 you must have seen
+1171.479033	1173.479033	 when you are talking to GPT
+1175.479033	1177.479033	 he generates info
+1177.479033	1179.479033	 he says I want access to this
+1179.479033	1181.479033	 when you tell him to compile an email
+1181.479033	1183.479033	 he doesn't send it
+1183.479033	1185.479033	 he compiles it
+1185.479033	1187.479033	 and then he says allow me to send it
+1187.479033	1189.479033	 he doesn't send it
+1189.479033	1191.479033	 you choose in it
+1191.479033	1193.479033	 and then GPT sends it
+1193.479033	1195.479033	 you think if GPT is in the back end
+1195.479033	1197.479033	 let's suppose
+1197.479033	1199.479033	 I don't know what is going on in the back end
+1199.479033	1201.479033	 let's suppose I am using LEN graph
+1201.479033	1203.479033	 the flow of the graph is running
+1203.479033	1205.479033	 I have stopped the flow of the graph
+1205.479033	1207.479033	 how will it resume from there
+1207.479033	1209.479033	 will it have to read the whole formula again
+1209.479033	1211.479033	 exactly
+1211.479033	1212.713221	 we are saving things in the state
+1207.860957	1209.860957	 they will have to read the whole thing?
+1209.860957	1211.860957	 Exactly.
+1211.860957	1213.860957	 We can save things in the state.
+1213.860957	1215.860957	 There are two things here.
+1215.860957	1217.860957	 We generate interrupts.
+1217.860957	1219.860957	 Interrupts can be imported by us.
+1219.860957	1221.860957	 After generating interrupts, we update the state.
+1221.860957	1223.860957	 It will stop there after passing.
+1223.860957	1225.860957	 It is a code to resume it.
+1225.860957	1227.860957	 Let me show you both of the things.
+1227.860957	1235.860957	 I have a state-giver.
+1235.860957	1237.860957	 There is an approval node.
+1237.860957	1239.860957	 In the approval node,
+1239.860957	1241.860957	 I have to use the interrupts that were imported.
+1241.860957	1243.860957	 In the interrupts,
+1243.860957	1245.860957	 I have to send an email.
+1245.860957	1247.860957	 I have a state-giver.
+1247.860957	1249.860957	 I have to use the draft.
+1249.860957	1251.860957	 I have to pass this.
+1251.860957	1253.860957	 I have two things.
+1253.860957	1255.860957	 If it is approved, it will be sent.
+1257.860957	1259.860957	 I have the right route of approval.
+1261.860957	1263.860957	 Now, when I have
+1263.860957	1265.860957	 to take you to the code,
+1265.860957	1267.860957	 I have made a graph.
+1267.860957	1269.860957	 I will get both clients.
+1269.860957	1271.860957	 I will get the checkpoints.
+1271.860957	1273.860957	 I have a graph reader.
+1273.860957	1275.860957	 I have approval.
+1275.860957	1277.860957	 I have send and cancel.
+1277.860957	1279.860957	 I have these nodes.
+1279.860957	1281.860957	 If I have send and cancel,
+1281.860957	1283.860957	 I will get both.
+1283.860957	1285.860957	 I have put an interrupt there.
+1285.860957	1287.860957	 You can also input there.
+1287.860957	1289.860957	 You have to be stuck there.
+1289.860957	1291.860957	 The system will run your code.
+1291.860957	1293.860957	 Your code will stop there.
+1295.860957	1297.860957	 Then there is no problem.
+1297.860957	1299.860957	 It will run again.
+1299.860957	1301.860957	 It will resume.
+1301.860957	1303.860957	 I will show you how.
+1303.860957	1305.860957	 This is an in-memory saver.
+1305.860957	1307.860957	 I will explain it later.
+1309.860957	1311.860957	 In this,
+1311.860957	1313.860957	 I will save the configuration
+1313.860957	1315.860957	 of the email memory.
+1315.860957	1317.860957	 I will save the state
+1317.860957	1319.860957	 where the interrupts will be generated.
+1319.860957	1321.860957	 I will import it.
+1321.860957	1323.860957	 I have made a graph.
+1325.860957	1327.860957	 I have
+1329.860957	1331.860957	 I have the same function.
+1341.860957	1343.860957	 The interrupts will be generated.
+1343.860957	1345.860957	 I have to store it in a state.
+1345.860957	1347.860957	 I have the same function.
+1347.860957	1351.860957	 So I will send it to you, this product is working and it will come and stay with us, the review will also come and stay with us.
+1363.860957	1367.860957	 So I will send it to you, this product is working and it will come and stay with us.
+1459.860957	1463.860957	 So GPT, I think so. This is my thought, whatever can be said.
+1463.860957	1465.860957	 If he was using Langraft, he would have done the same thing.
+1465.860957	1467.860957	 He would have stopped, he would have done the same thing.
+1467.860957	1469.860957	 After that he would have run the same state again.
+1469.860957	1477.860957	 I have uploaded the lecture.
+1477.860957	1481.860957	 This is the total that I have sent, I have printed it.
+1481.860957	1483.860957	 I have shared the code with you.
+1483.860957	1485.860957	 You will go and run this code yourself.
+1485.860957	1489.860957	 I told you in the last class that I have made 5 agents.
+1489.860957	1491.860957	 I have multiple servers in this.
+1491.860957	1493.860957	 We will run it and see.
+1493.860957	1495.860957	 You will run it and see if you get any error or any problem.
+1495.860957	1497.860957	 You can discuss it in the class.
+1497.860957	1499.860957	 These are the things in the total code.
+1499.860957	1501.860957	 Orchestration, I think I have already taught you this.
+1501.860957	1503.860957	 What is orchestration? I told you.
+1503.860957	1505.860957	 What is the definition of orchestration?
+1505.860957	1507.860957	 It won't be fun like this.
+1507.860957	1511.860957	 Believe it or not, shout and shout in the course and tell me what orchestration is.
+1511.860957	1517.860957	 Components, tools, agents.
+1517.860957	1519.860957	 And there is one more thing in this.
+1519.860957	1521.860957	 Agent to agent communication also comes.
+1521.860957	1523.860957	 I told you.
+1523.860957	1525.860957	 Sir, it doesn't come in multi-agent.
+1525.860957	1527.860957	 It comes in multi-agent orchestration.
+1527.860957	1529.860957	 What do I know in the industry?
+1529.860957	1531.860957	 In the industry, orchestration is the same as multi-agent.
+1531.860957	1533.860957	 The agent is talking to each other.
+1533.860957	1535.860957	 Which is communication.
+1535.860957	1537.860957	 The definition of main orchestration is
+1537.860957	1541.860957	 it's a communication between memory
+1541.860957	1543.860957	 and the agent's components.
+1543.860957	1545.860957	 Model, the design engine.
+1545.860957	1547.860957	 Memory, tool.
+1547.860957	1549.860957	 And what else?
+1549.860957	1551.860957	 Knowledge base.
+1551.860957	1553.860957	 These are the things.
+1553.860957	1555.860957	 This is communication.
+1555.860957	1557.860957	 But if it is increased further,
+1557.860957	1559.860957	 agent to agent communication is also brought into orchestration.
+1559.860957	1561.860957	 It is multi-agent.
+1561.860957	1563.860957	 But let's count it.
+1565.860957	1567.860957	 This is orchestration.
+1567.860957	1569.860957	 These are MCP tools.
+1569.860957	1571.860957	 I have given you an idea of MCP.
+1571.860957	1573.860957	 I think so.
+1573.860957	1575.860957	 I have taught you in detail
+1575.860957	1577.860957	 as much as I could.
+1577.860957	1579.860957	 I have taught you how to implement it.
+1579.860957	1581.860957	 I have taught you how to make a server.
+1581.860957	1583.860957	 I have taught you how to run both.
+1583.860957	1585.860957	 There are two things in this.
+1585.860957	1587.860957	 Land graph intro.
+1587.860957	1589.860957	 I have shown you the sequential way.
+1589.860957	1591.860957	 I have also shown you
+1591.860957	1593.860957	 how to put those conditional loops.
+1593.860957	1595.860957	 This is the last thing.
+1595.860957	1597.860957	 I have shown you how to provide functionality
+1597.860957	1599.860957	 in the land graph.
+1599.860957	1601.860957	 By the way, you can implement it yourself.
+1601.860957	1603.860957	 But if you get functionality in it,
+1603.860957	1605.860957	 you can use it.
+1605.860957	1607.860957	 You can play with multiple agents
+1607.860957	1609.860957	 and change the code.
+1609.860957	1611.860957	 And your assignment 2 will also be multi-agent system.
+1611.860957	1613.860957	 It will come to you.
+1613.860957	1617.860957	 And its date won't come.
+1617.860957	1619.860957	 So do it on time.
+1619.860957	1621.860957	 When you wake up, there is nothing.
+1621.860957	1623.860957	 Nothing.
+1623.860957	1627.860957	 Let's move on to the next slide.
+1629.860957	1631.860957	 After that, we will start the next topic.
+1631.860957	1633.860957	 It took a lot of time to start this topic.
+1633.860957	1635.860957	 Yes.
+1635.860957	1637.860957	 [INAUDIBLE]
+1649.860957	1651.860957	 Peace be upon you all.
+1670.860957	1672.860957	 [Indistinct chatter]

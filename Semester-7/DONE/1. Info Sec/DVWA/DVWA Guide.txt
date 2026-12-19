@@ -1,0 +1,44 @@
+Overview:
+
+We’ll use Damn Vulnerable Web Application (DVWA) (a deliberately insecure PHP/MariaDB site) to practice SQL injection in a safe, local sandbox. It’s purpose is hands-on learning, it intentionally includes both documented and undocumented flaws so security learners, developers, and students can explore techniques, test tools, and understand defenses in a controlled classroom context.
+
+In this lab, you’ll run DVWA locally (demo stack: XAMPP 7.3.1 on Ubuntu 25.10, but any OS is fine) and execute curated SQLi payloads from the attached .sql file. I’ve provided an updated DVWA and my.cnf so features like stacked queries and out-of-band behaviors can also be observed.
+
+Lab Setup:
+
+1. Install XAMPP (7.3.1 recommended). On Ubuntu it typically installs to /opt/lampp.
+2. Replace MySQL config. Download the attached my.cnf and copy it to: /opt/lampp/etc/my.cnf (overwrite).
+3. Get DVWA package (GCR). Download the DVWA archive shared in Classroom and extract to: /opt/lampp/htdocs/dvwa
+4. Start services. Open XAMPP Control Panel and start Apache and MySQL.
+5. Initialize DVWA. Open http://localhost/dvwa, it will take you to the setup page, click Create / Reset Database.
+6. Log in. Refresh and sign in with credentails (admin, password).
+7. Set security level. DVWA Security Level = Low.
+8. You’re ready. Use the attached DVWA_SQLi_Lab.sql to run the payloads discussed in class.
+
+Attack Catalogue (what you’ll practice)
+
+1. Simple / In-band
+   - Simple (Boolean logic with AND/OR)
+   - ORDER BY / identifier probing
+   - UNION-based extraction
+
+2. Inferential
+   - Error-based (Blind / In-band signaling via errors)
+   - Boolean-based (Blind true/false probes)
+   - Time-based (Blind delays, e.g., SLEEP)
+
+3. Out-of-Band (enabled via provided DVWA + my.cnf)
+   - DB-triggered exfiltration via file I/O and process execution side-effects
+   - Second-order injection (payload stored safely first, executes later when reused)
+
+4. Special cases
+   - Stacked/piggy-backed queries (enabled via provided DVWA + my.cnf)
+
+The .sql file maps each payload to the relevant DVWA page (SQLi / SQLi Blind / custom second-order page where provided).
+
+Ethical Considerations:
+
+- Perform activities only on your local DVWA/XAMPP or authorized lab VMs. Do not (I repeat Do not, Do not, Do not) scan campus networks, peers’ machines, institutional services, or public sites. Treat every non-lab target as out of scope unless you have written authorization.
+- Use test data only. Don’t upload logs with secrets to public repos.
+- Use tools (e.g., sqlmap) only against your lab environment. No malware. Process execution must be benign (whoami, uname, canary files).
+- Unauthorized testing can violate laws and policies. You are responsible for compliance.
